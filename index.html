@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aquários do André — Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,400&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#040a12; --surface:#0a1622; --text:#e8f4f2; --mid:#8ba8a4;
+  --mono:'JetBrains Mono',monospace; --disp:'Bebas Neue',sans-serif; --body:'Crimson Pro',serif;
+  --amz:#c9a84c; --high:#5bbf85; --reef:#00c8b4;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  font-family:var(--body); background:var(--bg); color:var(--text);
+  min-height:100vh; padding:2.5rem 1.2rem 4rem;
+  background-image:
+    radial-gradient(900px 500px at 12% -8%, #c9a84c12, transparent),
+    radial-gradient(900px 500px at 88% 108%, #00c8b414, transparent);
+}
+.wrap{max-width:1120px;margin:0 auto;}
+header{text-align:center;margin-bottom:2.6rem;}
+.kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--mid);margin-bottom:.5rem;}
+h1{font-family:var(--disp);font-size:clamp(2.6rem,7vw,4.6rem);letter-spacing:.06em;line-height:.95;
+   background:linear-gradient(120deg,var(--amz),var(--high),var(--reef));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+.sub{color:var(--mid);font-size:1.05rem;margin-top:.6rem;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:1.4rem;}
+.card{
+  position:relative; display:flex; flex-direction:column;
+  background:linear-gradient(160deg,var(--surface),#06101a);
+  border:1px solid #ffffff14; border-radius:18px; overflow:hidden;
+  text-decoration:none; color:var(--text); min-height:340px;
+  transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c);}
+.card:hover{transform:translateY(-6px);border-color:var(--c);box-shadow:0 18px 40px -12px #000a, 0 0 40px -8px var(--c);}
+.card-top{padding:1.6rem 1.6rem .8rem;}
+.card-icon{font-size:2.6rem;line-height:1;margin-bottom:.7rem;display:block;}
+.card-title{font-family:var(--disp);font-size:2rem;letter-spacing:.05em;line-height:1;}
+.card-sci{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--c);margin-top:.35rem;}
+.card-desc{color:var(--mid);font-size:.96rem;line-height:1.5;padding:.4rem 1.6rem 1rem;flex:1;}
+.card-status{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#ffffff10;border-top:1px solid #ffffff10;}
+.cs{background:#06101a;padding:.7rem 1rem;}
+.cs-k{font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);}
+.cs-v{font-size:.92rem;font-weight:600;margin-top:.15rem;}
+.card-foot{display:flex;justify-content:space-between;align-items:center;padding:.9rem 1.6rem;border-top:1px solid #ffffff10;}
+.tag{font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;
+     padding:.28rem .7rem;border-radius:999px;background:var(--c)1f;color:var(--c);border:1px solid var(--c)55;}
+.go{font-family:var(--mono);font-size:.72rem;color:var(--c);}
+@media(max-width:480px){.card-status{grid-template-columns:1fr 1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">Botucatu · SP · 2026</div>
+  <h1>AQUÁRIOS DO ANDRÉ</h1>
+  <p class="sub">Três projetos, três mundos. Toque num card para abrir o guia completo.</p>
+</header>
+<div class="grid" id="grid"></div>
+</div>
+<script>
+const tanks = [
+  {
+    href:"aquario_guia.html", c:"var(--amz)", icon:"🌿",
+    title:"AMAZÔNICO 200L", sci:"Amazon Valley · Low Tech",
+    desc:"Biótopo amazônico de baixa tecnologia, sem CO₂. Sump lateral, hardscape de troncos e cavernas. O cardume de rodóstomos é a alma do tanque.",
+    fase:"Fauna fechada", animais:"63 no aquário", tag:"Doce / Low-Tech", go:"abrir guia ›"
+  },
+  {
+    href:"aquariohigh-tec/guia-aquario-plantado-72L.html", c:"var(--high)", icon:"🫧",
+    title:"PLANTADO 72L", sci:"Nature Aquarium · High Tech",
+    desc:"Plantado high-tech com CO₂ injetado e luz forte. O protagonista é a flora — plantas vermelhas, carpete e musgos. Peixes são coadjuvantes.",
+    fase:"Povoado", animais:"38 + flora", tag:"Doce / High-Tech", go:"abrir guia ›"
+  },
+  {
+    href:"aquariomarinho/reef_64l_andre.html", c:"var(--reef)", icon:"🪸",
+    title:"REEF NANO 64L", sci:"LPS Reef · Sem Sump",
+    desc:"Nano reef marinho em ciclagem. Primeira forma de vida: a macroalga Atomic Broccoli. A fauna de corais será construída após o ciclo — a próxima grande etapa do projeto.",
+    fase:"Ciclagem · 2ª sem", animais:"1 macroalga", tag:"Marinho / Reef", go:"abrir guia ›"
+  },
+  {
+    href:"linha-do-tempo.html", c:"#b98fd4", icon:"⏳",
+    title:"LINHA DO TEMPO", sci:"Projeção · 10 Anos",
+    desc:"Como os três aquários envelhecem ao longo de uma década: longevidade de cada espécie, quando cada uma parte, mudanças de comportamento e a queda natural do bioload.",
+    fase:"Projeção", animais:"3 aquários", tag:"Planejamento", go:"ver projeção ›"
+  },
+  {
+    href:"licoes-aprendidas.html", c:"#e88888", icon:"📋",
+    title:"LIÇÕES APRENDIDAS", sci:"Erros · Causas · Correções",
+    desc:"Registro cronológico dos erros cometidos nos três aquários — o que aconteceu, a causa identificada e a lição extraída. Sem dramatizar, sem minimizar.",
+    fase:"Em revisão contínua", animais:"3 aquários", tag:"Diagnóstico", go:"ver registro ›"
+  }
+];
+document.getElementById('grid').innerHTML = tanks.map(t => `
+  <a class="card" href="${t.href}" style="--c:${t.c}">
+    <div class="card-top">
+      <span class="card-icon">${t.icon}</span>
+      <div class="card-title">${t.title}</div>
+      <div class="card-sci">${t.sci}</div>
+    </div>
+    <div class="card-desc">${t.desc}</div>
+    <div class="card-status">
+      <div class="cs"><div class="cs-k">Fase</div><div class="cs-v">${t.fase}</div></div>
+      <div class="cs"><div class="cs-k">Estado</div><div class="cs-v">${t.animais}</div></div>
+    </div>
+    <div class="card-foot">
+      <span class="tag">${t.tag}</span>
+      <span class="go">${t.go}</span>
+    </div>
+  </a>`).join('');
+</script>
+</body>
+</html>

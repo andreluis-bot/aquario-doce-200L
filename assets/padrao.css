@@ -1,0 +1,284 @@
+/* ============================================================
+   PADRÃO VISUAL UNIFICADO — Guias dos Aquários (André)
+   Carregado APÓS o CSS de cada guia. Unifica nav, títulos,
+   dock flutuante, painel de status e detalhes estruturais,
+   preservando a identidade de cor de cada aquário.
+   ============================================================ */
+
+/* ---------- Tokens por tema ---------- */
+body[data-tema="amazonico"] {
+  --pd-acc: #c9a84c;
+  --pd-acc-soft: #c9a84c22;
+  --pd-acc2: #4af0c8;
+  --pd-bg: #020d1a;
+  --pd-surface: #041828;
+  --pd-card: #062436;
+  --pd-border: #0a3040;
+  --pd-text: #e8f4f2;
+  --pd-mid: #8ba8a4;
+}
+body[data-tema="hightec"] {
+  --pd-acc: #5bbf85;
+  --pd-acc-soft: #5bbf8522;
+  --pd-acc2: #d4813a;
+  --pd-bg: #0b1a14;
+  --pd-surface: #13281e;
+  --pd-card: #1a3328;
+  --pd-border: #1e3d2c;
+  --pd-text: #f0f7f2;
+  --pd-mid: #7aaa8f;
+}
+body[data-tema="reef"] {
+  --pd-acc: #00c8b4;
+  --pd-acc-soft: #00c8b422;
+  --pd-acc2: #ff6b35;
+  --pd-bg: #020d1a;
+  --pd-surface: #041828;
+  --pd-card: #062436;
+  --pd-border: #0a3040;
+  --pd-text: #e8f4f2;
+  --pd-mid: #8ba8a4;
+}
+
+/* ---------- Base unificada ---------- */
+::selection { background: var(--pd-acc); color: var(--pd-bg); }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: var(--pd-bg); }
+::-webkit-scrollbar-thumb {
+  background: var(--pd-border);
+  border-radius: 5px;
+  border: 2px solid var(--pd-bg);
+}
+::-webkit-scrollbar-thumb:hover { background: var(--pd-acc); }
+
+html { scroll-behavior: smooth; }
+
+/* ---------- Navegação padronizada ---------- */
+.nav {
+  position: sticky !important;
+  top: 0;
+  z-index: 900;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  background: color-mix(in srgb, var(--pd-bg) 82%, transparent) !important;
+  border-bottom: 1px solid var(--pd-border) !important;
+  padding: 0.55rem 0.9rem !important;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: center;
+}
+.nav .nav-btn, .nav a {
+  font-family: var(--font-mono, 'JetBrains Mono', monospace) !important;
+  font-size: 0.68rem !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pd-mid) !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  border-radius: 999px !important;
+  padding: 0.32rem 0.7rem !important;
+  cursor: pointer;
+  text-decoration: none !important;
+  transition: all 0.18s ease;
+  line-height: 1.2;
+}
+.nav .nav-btn:hover, .nav a:hover {
+  color: var(--pd-acc) !important;
+  border-color: var(--pd-border) !important;
+  background: var(--pd-acc-soft) !important;
+}
+.nav .nav-btn.active {
+  color: var(--pd-bg) !important;
+  background: var(--pd-acc) !important;
+  border-color: var(--pd-acc) !important;
+  font-weight: 600;
+}
+.nav .nav-title {
+  font-family: var(--font-display, 'Bebas Neue', sans-serif) !important;
+  font-size: 1rem !important;
+  letter-spacing: 0.12em;
+  color: var(--pd-acc) !important;
+  margin-right: 0.6rem;
+}
+
+/* ---------- Títulos de seção padronizados ---------- */
+.section-title, .section h2 {
+  font-family: var(--font-display, 'Bebas Neue', sans-serif) !important;
+  letter-spacing: 0.10em !important;
+  position: relative;
+}
+.section-title::after, .section h2::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 3px;
+  margin-top: 0.4rem;
+  background: linear-gradient(90deg, var(--pd-acc), transparent);
+  border-radius: 2px;
+}
+.section-label {
+  font-family: var(--font-mono, monospace) !important;
+  color: var(--pd-acc) !important;
+  letter-spacing: 0.22em !important;
+  text-transform: uppercase;
+  font-size: 0.68rem !important;
+}
+
+/* ---------- Tabelas padronizadas ---------- */
+table { border-collapse: collapse; }
+table th {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pd-acc);
+}
+table tr:hover td { background: var(--pd-acc-soft); }
+
+/* ---------- DOCK FLUTUANTE (idêntico nos 3 guias) ---------- */
+.pd-dock {
+  position: fixed;
+  right: 1.1rem;
+  bottom: 1.1rem;
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  align-items: flex-end;
+}
+.pd-dock-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: var(--pd-text);
+  background: color-mix(in srgb, var(--pd-card) 88%, transparent);
+  border: 1px solid var(--pd-border);
+  border-radius: 999px;
+  padding: 0.55rem 0.85rem;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 6px 22px rgba(0,0,0,0.45);
+  transition: all 0.18s ease;
+  text-decoration: none;
+}
+.pd-dock-btn:hover {
+  border-color: var(--pd-acc);
+  color: var(--pd-acc);
+  transform: translateX(-3px);
+}
+.pd-dock-btn.pd-calc {
+  background: var(--pd-acc);
+  color: var(--pd-bg);
+  border-color: var(--pd-acc);
+  font-weight: 700;
+}
+.pd-dock-btn.pd-calc:hover { filter: brightness(1.15); transform: scale(1.05); }
+
+/* ---------- PAINEL STATUS ATUAL (informação essencial no topo) ---------- */
+.pd-status {
+  max-width: 1100px;
+  margin: 1.2rem auto 2rem;
+  padding: 1.3rem 1.5rem;
+  background: linear-gradient(135deg, var(--pd-card), var(--pd-surface));
+  border: 1px solid var(--pd-acc);
+  border-radius: 14px;
+  box-shadow: 0 0 40px var(--pd-acc-soft);
+}
+.pd-status-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+.pd-status-title {
+  font-family: var(--font-display, sans-serif);
+  font-size: 1.45rem;
+  letter-spacing: 0.12em;
+  color: var(--pd-acc);
+}
+.pd-status-date {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.7rem;
+  color: var(--pd-mid);
+}
+.pd-status-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+.pd-stat {
+  background: var(--pd-bg);
+  border: 1px solid var(--pd-border);
+  border-radius: 10px;
+  padding: 0.65rem 0.8rem;
+}
+.pd-stat-k {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pd-mid);
+  margin-bottom: 0.25rem;
+}
+.pd-stat-v {
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--pd-text);
+  line-height: 1.35;
+}
+.pd-stat-v small { color: var(--pd-mid); font-weight: 400; font-size: 0.78rem; }
+.pd-next {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  background: var(--pd-acc-soft);
+  border-left: 3px solid var(--pd-acc);
+  border-radius: 0 8px 8px 0;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.92rem;
+  margin-bottom: 0.9rem;
+}
+.pd-next b { color: var(--pd-acc); }
+.pd-shortcuts { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.pd-chip {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.68rem;
+  letter-spacing: 0.05em;
+  color: var(--pd-text);
+  background: var(--pd-bg);
+  border: 1px solid var(--pd-border);
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+.pd-chip:hover { border-color: var(--pd-acc); color: var(--pd-acc); }
+
+/* Selo de fauna/flora atual vs. removida */
+.pd-badge {
+  display: inline-block;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-radius: 4px;
+  padding: 0.15rem 0.45rem;
+  vertical-align: middle;
+}
+.pd-badge.no-aquario { background: #2e7d4f33; color: #6fe0a0; border: 1px solid #2e7d4f; }
+.pd-badge.planejado { background: #c9a84c22; color: #c9a84c; border: 1px solid #c9a84c66; }
+.pd-badge.removido { background: #ff6b3522; color: #ff8a5e; border: 1px solid #ff6b3566; }
+
+@media (max-width: 700px) {
+  .pd-dock { right: 0.7rem; bottom: 0.7rem; }
+  .pd-dock-btn span.pd-label { display: none; }
+  .pd-status { margin: 0.8rem; padding: 1rem; }
+}

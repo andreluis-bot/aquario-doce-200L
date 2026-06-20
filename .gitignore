@@ -1,0 +1,36 @@
+# Dependências Node
+node_modules/
+
+# Backups e arquivos temporários
+*.BACKUP_*.html
+*.bak
+*.backup
+backup_*/
+backup_pre_refactor_*/
+temp_*/
+scratch/
+temp_changelog.txt
+temp_manutencao.txt
+
+# Scripts de manutenção / injeção internos
+apply_changes.py
+apply_hightec_changes.py
+build_plantado.py
+convert_tables.py
+fix_plantado_layout_v3.py
+inject.py
+inject_images.py
+inject_missing_plants.py
+inject_plant_links.py
+recover_layout.py
+refactor.py
+update_guia.py
+upgrade_aesthetics.py
+screenshot.js
+
+# Docker (infra local, não necessária no repo)
+Dockerfile
+docker-compose.yml
+
+# Logs
+*.log

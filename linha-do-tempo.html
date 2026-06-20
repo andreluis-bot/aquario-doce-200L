@@ -1,0 +1,193 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linha do Tempo · 10 Anos · Aquários do André</title>
+<style>
+:root{--g:#c9a84c;--h:#5bbf85;--r:#00c8b4;--bg:#070d12;--card:#0e1822;--bd:#1b2a36;--tx:#e8f0ee;--mid:#8aa0a0;--dim:#5a6e6e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font-family:'Inter',system-ui,sans-serif;line-height:1.6;padding:0 0 80px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{text-align:center;padding:60px 20px 30px;background:radial-gradient(ellipse at top,rgba(91,191,133,.08),transparent 70%)}
+h1{font-size:clamp(28px,5vw,44px);font-weight:800;letter-spacing:-.5px;background:linear-gradient(120deg,var(--g),var(--h),var(--r));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px}
+.sub{color:var(--mid);font-size:16px;max-width:620px;margin:0 auto}
+.intro{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:22px 26px;margin:30px 0;font-size:15px;color:var(--mid)}
+.intro b{color:var(--tx)}
+h2.sec{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--h);margin:50px 0 18px;font-family:monospace;font-weight:600;border-bottom:1px solid var(--bd);padding-bottom:10px}
+/* timeline marcos */
+.tl{position:relative;margin:20px 0 40px;padding-left:30px}
+.tl::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--g),var(--h),var(--r))}
+.tlrow{position:relative;margin-bottom:22px}
+.tldot{position:absolute;left:-29px;top:3px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--h);display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--h)}
+.tlyear{font-family:monospace;font-size:12px;color:var(--g);letter-spacing:1px}
+.tltitle{font-size:18px;font-weight:700;margin:2px 0 5px}
+.tldesc{color:var(--mid);font-size:14px}
+/* tabela projeção */
+.tblwrap{overflow-x:auto;margin:18px 0;border:1px solid var(--bd);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:13px}
+th,td{padding:9px 11px;text-align:center;border-bottom:1px solid var(--bd)}
+th{background:rgba(255,255,255,.03);font-family:monospace;font-size:11px;letter-spacing:.5px;color:var(--mid);position:sticky;top:0}
+td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:var(--card);font-weight:600;min-width:160px}
+.cell-full{color:var(--h);font-weight:700}
+.cell-mid{color:var(--g)}
+.cell-low{color:#d98c5f}
+.cell-zero{color:var(--dim)}
+.aqtag{display:inline-block;font-size:9px;padding:1px 6px;border-radius:4px;margin-left:6px;font-family:monospace;vertical-align:middle}
+.t200{background:#c9a84c22;color:var(--g)}
+.t72{background:#5bbf8522;color:var(--h)}
+.treef{background:#00c8b422;color:var(--r)}
+/* cards de espécie */
+.spgrid{display:grid;gap:14px;margin:20px 0}
+.spcard{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px 20px;border-left:3px solid var(--h)}
+.spcard.a200{border-left-color:var(--g)}
+.spcard.a72{border-left-color:var(--h)}
+.spcard.areef{border-left-color:var(--r)}
+.spname{font-size:17px;font-weight:700}
+.spsci{font-family:monospace;font-size:11px;color:var(--dim);margin-bottom:10px}
+.sprow{display:grid;grid-template-columns:80px 1fr;gap:10px;margin:6px 0;font-size:13.5px}
+.splbl{font-family:monospace;font-size:10px;letter-spacing:.5px;text-transform:uppercase;color:var(--mid);padding-top:2px}
+.spmarco{margin-top:10px;padding-top:10px;border-top:1px solid var(--bd);font-size:13px;color:var(--g)}
+.bar{display:flex;height:8px;border-radius:4px;overflow:hidden;margin-top:8px;background:#0a1218}
+.barseg{height:100%}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:11px;color:var(--mid);margin:10px 0 0;font-family:monospace}
+.legend span{display:flex;align-items:center;gap:5px}
+.dotl{width:10px;height:10px;border-radius:2px;display:inline-block}
+.back{display:inline-block;margin:30px 0 0;color:var(--h);text-decoration:none;font-family:monospace;font-size:13px;border:1px solid var(--bd);padding:8px 16px;border-radius:8px}
+.floating-buttons{position:fixed;bottom:30px;right:30px;display:flex;flex-direction:column;gap:15px;z-index:1000}
+.float-btn{width:50px;height:50px;border-radius:50%;background:var(--bg);border:1px solid var(--h);color:var(--h);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:22px;transition:all .3s ease;box-shadow:0 4px 15px rgba(0,0,0,.5);cursor:pointer}
+.float-btn:hover{background:var(--h);color:var(--bg);transform:translateY(-4px);box-shadow:0 8px 20px rgba(91,191,133,.3)}
+.note{background:rgba(201,168,76,.06);border:1px solid rgba(201,168,76,.2);border-radius:10px;padding:14px 18px;font-size:13.5px;color:var(--mid);margin:16px 0}
+.note b{color:var(--g)}
+</style></head><body>
+<header><div class="wrap">
+<h1>Uma Década de Vida</h1>
+<p class="sub">Projeção de 10 anos dos três aquários: como a fauna envelhece, quando cada espécie parte, como o comportamento muda e por que o bioload diminui naturalmente com o tempo.</p>
+</div></header>
+<div class="wrap">
+
+<div class="intro">
+<b>Como ler esta projeção.</b> Os números assumem <b>ausência de perdas por doença, acidente ou agressão</b> — é a expectativa por longevidade natural de cada espécie. Na prática haverá variação, mas a forma da curva é confiável: cardumes de vida curta partem primeiro, longevos resistem. <b>Isto não é mórbido — é planejamento.</b> Saber que os Ramirezi de variedade partem no ano 2-3 evita o susto e a culpa indevida; saber que o Acará viverá quase uma década ajuda a valorizá-lo. O <b>bioload cai sozinho com os anos</b>, então o aquário fica progressivamente mais folgado.
+</div>
+
+<h2 class="sec">Os marcos da década — o que esperar e observar</h2>
+<div class="tl"><div class="tlrow"><div class="tldot">6m</div><div class="tlyear">6 meses</div><div class="tltitle">Assentamento</div><div class="tldesc">Fauna se aclimata e estabelece territórios. CO₂ do 72L em rampa. Vigie agressão dos ciclídeos e o pulo dos Kuhli (tanque aberto). Bioload real ainda baixo — peixes juvenis pesam pouco.</div></div><div class="tlrow"><div class="tldot">1a</div><div class="tlyear">1 ano</div><div class="tltitle">Plenitude jovem</div><div class="tldesc">Auge das cores. Cardumes coesos e vibrantes. Plantas do 72L preenchidas, primeira poda pesada. Possíveis primeiras desovas (altispinosus, Acará). Sistemas maduros e estáveis.</div></div><div class="tlrow"><div class="tldot">2a</div><div class="tlyear">2 anos</div><div class="tltitle">Primeira despedida</div><div class="tldesc">⚠ Os Ramirezi de variedades e os caramujos chegam ao fim do ciclo natural — são os de vida mais curta. Não é falha sua: é a biologia. Bioload começa a aliviar. Acará Koi já é adulto e dominante.</div></div><div class="tlrow"><div class="tldot">3a</div><div class="tlyear">3 anos</div><div class="tltitle">Maturidade</div><div class="tldesc">Sistema biologicamente maduro e tolerante. Cory Hastatus do 72L começa a ralear. SAEs já grandes — reavalie o do 72L (espaço). Menos surtos de alga.</div></div><div class="tlrow"><div class="tldot">4a</div><div class="tlyear">4 anos</div><div class="tltitle">Transição</div><div class="tldesc">Cardumes principais (Rodóstomo, Cardinal) começam a ralear visivelmente. O aquário fica mais calmo e 'mais vazio'. Bioload cai bem — folga real aparece.</div></div><div class="tlrow"><div class="tldot">5a</div><div class="tlyear">5 anos</div><div class="tltitle">Meia-idade</div><div class="tldesc">Metade dos cardumes originais partiu. Os longevos (Acará, SAE, Ancistrus, Kuhli, altispinosus) dominam. Decida se quer renovar cardumes ou deixar seguir o curso.</div></div><div class="tlrow"><div class="tldot">6a</div><div class="tlyear">6 anos</div><div class="tltitle">Veteranos</div><div class="tldesc">Poucos peixes de cardume restam. O Acará Koi reina no topo. Bioload baixo, água muito estável. Repovoar ou manter como 'aquário de veteranos'?</div></div><div class="tlrow"><div class="tldot">7a</div><div class="tlyear">7 anos</div><div class="tltitle">Os duradouros</div><div class="tldesc">Rodóstomos e Cardinais nos últimos exemplares. Cory Schwartzi e Garra partindo. Restam os de vida longa. Menos manutenção de bioload.</div></div><div class="tlrow"><div class="tldot">8a</div><div class="tlyear">8 anos</div><div class="tltitle">Os anciões</div><div class="tldesc">Praticamente só longevos: Acará (forte aos 8), SAE, Ancistrus, Kuhli imortais. Cardinais nos últimos. Sistema enxuto e sereno.</div></div><div class="tlrow"><div class="tldot">9a</div><div class="tlyear">9 anos</div><div class="tltitle">Crepúsculo</div><div class="tldesc">Acará Koi entra na velhice. SAE e Ancistrus no limite. Kuhli seguem firmes. Aquário contemplativo, de poucos e velhos amigos.</div></div><div class="tlrow"><div class="tldot">10a</div><div class="tlyear">10 anos</div><div class="tltitle">Uma década</div><div class="tldesc">Sobrevivem os campeões: provavelmente os Kuhli (10+ anos) e talvez o Acará no fim da vida. Uma década de história. Hora de decidir o próximo ciclo.</div></div></div>
+
+<h2 class="sec">200L Amazônico <span class="aqtag t200">âmbar</span> — projeção de indivíduos vivos</h2>
+<div class="tblwrap"><table><tr><th>Espécie</th><th>Hoje</th><th>6m</th><th>1a</th><th>2a</th><th>3a</th><th>4a</th><th>5a</th><th>6a</th><th>7a</th><th>8a</th><th>9a</th><th>10a</th></tr><tr><td>Tetra Rodóstomo</td><td class="cell-full">30</td><td class="cell-full">30</td><td class="cell-full">30</td><td class="cell-full">30</td><td class="cell-full">30</td><td class="cell-mid">25</td><td class="cell-mid">18</td><td class="cell-low">12</td><td class="cell-low">5</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td></tr><tr><td>Cory Schwartzi</td><td class="cell-full">6</td><td class="cell-full">6</td><td class="cell-full">6</td><td class="cell-full">6</td><td class="cell-full">6</td><td class="cell-mid">4</td><td class="cell-mid">3</td><td class="cell-low">2</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td></tr><tr><td>Mikrogeophagus altispinosus</td><td class="cell-full">2</td><td class="cell-full">2</td><td class="cell-full">2</td><td class="cell-full">2</td><td class="cell-full">2</td><td class="cell-mid">1</td><td class="cell-mid">1</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td></tr><tr><td>Ramirezi (variedades)</td><td class="cell-full">4</td><td class="cell-full">4</td><td class="cell-full">4</td><td class="cell-mid">2</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td></tr><tr><td>Acará Koi Marble</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-zero">0</td><td class="cell-zero">0</td></tr><tr><td>SAE</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td></tr><tr><td>Kuhli</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-mid">2</td><td class="cell-mid">2</td><td class="cell-mid">2</td></tr><tr style="border-top:2px solid var(--bd)"><td style="color:var(--tx)">TOTAL vivos</td><td style="font-weight:700;color:var(--tx)">47</td><td style="font-weight:700;color:var(--tx)">47</td><td style="font-weight:700;color:var(--tx)">47</td><td style="font-weight:700;color:var(--tx)">45</td><td style="font-weight:700;color:var(--tx)">43</td><td style="font-weight:700;color:var(--tx)">35</td><td style="font-weight:700;color:var(--tx)">27</td><td style="font-weight:700;color:var(--tx)">19</td><td style="font-weight:700;color:var(--tx)">10</td><td style="font-weight:700;color:var(--tx)">3</td><td style="font-weight:700;color:var(--tx)">2</td><td style="font-weight:700;color:var(--tx)">2</td></tr></table></div>
+<div class="note"><b>Leitura do 200L:</b> começa com 47 peixes e, por volta do ano 5-6, cai para ~20-27. Os Ramirezi de variedade e Neritinas saem primeiro (ano 2-3). O Acará Koi, os Kuhli, o SAE e o Ancistrus são os que atravessam a década. O bioload, que hoje projeta ~107% (apertado), <b>cai naturalmente para confortável</b> a partir do ano 4.</div>
+
+<h2 class="sec">72L High Tech <span class="aqtag t72">esmeralda</span> — projeção de indivíduos vivos</h2>
+<div class="tblwrap"><table><tr><th>Espécie</th><th>Hoje</th><th>6m</th><th>1a</th><th>2a</th><th>3a</th><th>4a</th><th>5a</th><th>6a</th><th>7a</th><th>8a</th><th>9a</th><th>10a</th></tr><tr><td>Cardinal Tetra</td><td class="cell-full">20</td><td class="cell-full">20</td><td class="cell-full">20</td><td class="cell-full">20</td><td class="cell-full">20</td><td class="cell-full">18</td><td class="cell-mid">14</td><td class="cell-mid">10</td><td class="cell-low">6</td><td class="cell-low">2</td><td class="cell-zero">0</td><td class="cell-zero">0</td></tr><tr><td>Cory Hastatus</td><td class="cell-full">12</td><td class="cell-full">12</td><td class="cell-full">12</td><td class="cell-full">12</td><td class="cell-mid">10</td><td class="cell-mid">6</td><td class="cell-low">2</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td></tr><tr><td>SAE (72L)</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-full">1</td><td class="cell-zero">0</td><td class="cell-zero">0</td><td class="cell-zero">0</td></tr><tr><td>Kuhli (72L)</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-full">3</td><td class="cell-mid">2</td><td class="cell-mid">2</td><td class="cell-mid">2</td></tr><tr style="border-top:2px solid var(--bd)"><td style="color:var(--tx)">TOTAL vivos</td><td style="font-weight:700;color:var(--tx)">36</td><td style="font-weight:700;color:var(--tx)">36</td><td style="font-weight:700;color:var(--tx)">36</td><td style="font-weight:700;color:var(--tx)">36</td><td style="font-weight:700;color:var(--tx)">34</td><td style="font-weight:700;color:var(--tx)">28</td><td style="font-weight:700;color:var(--tx)">20</td><td style="font-weight:700;color:var(--tx)">14</td><td style="font-weight:700;color:var(--tx)">10</td><td style="font-weight:700;color:var(--tx)">4</td><td style="font-weight:700;color:var(--tx)">2</td><td style="font-weight:700;color:var(--tx)">2</td></tr></table></div>
+<div class="note"><b>Leitura do 72L:</b> o Cory Hastatus tem vida curta (~4 anos) e ralea cedo; os Cardinais seguram até ~5-6 anos. Os Kuhli são os sobreviventes finais. Se entrar o casal de Apisto/Ram Black, ele se encaixa como o foco dos anos 1-4. <b>O protagonista, porém, é a flora</b> — que com poda e replantio pode durar indefinidamente.</div>
+
+<h2 class="sec">Reef 64L <span class="aqtag treef">ciano</span> — uma lógica diferente</h2>
+<div class="note" style="background:rgba(0,200,180,.06);border-color:rgba(0,200,180,.25)"><b style="color:var(--r)">O reef não segue a curva dos outros.</b> Hoje tem apenas a macroalga Atomic Broccoli (que não "envelhece" — é podada e propagada). A fauna real do reef ainda será construída <b>após a ciclagem</b> — sua próxima etapa. Corais, quando entrarem, têm dinâmica própria: crescem e se propagam por anos/décadas se os parâmetros (Ca/KH/Mg) forem mantidos. O reef é um projeto que <b>cresce</b> com o tempo, ao contrário dos aquários doces que partem do auge e raleiam.</div>
+
+<h2 class="sec">Como cada espécie envelhece — comportamento</h2>
+<p style="color:var(--mid);font-size:14px;margin-bottom:6px">A barra colorida ao fim de cada card mostra os 10 anos: <span style="color:var(--h)">verde</span> = cardume cheio, <span style="color:var(--g)">âmbar</span> = ralo, <span style="color:#d98c5f">laranja</span> = últimos, escuro = partiram.</p>
+
+<h3 style="margin:24px 0 4px;color:var(--g);font-size:16px">200L Amazônico</h3>
+<div class="spgrid"><div class="spcard a200">
+<div class="spname">Tetra Rodóstomo</div>
+<div class="spsci">Hemigrammus rhodostomus · expectativa ~5.5a · 30 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Cardume nervoso e veloz, focinho vermelho vivo. Indicador de estresse: quando o vermelho some, algo está errado na água.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>O vermelho do focinho fica mais opaco, nado mais lento, alguns ficam para trás do cardume. O grupo encolhe e perde a coesão.</div></div>
+<div class="spmarco">📍 Pico de beleza entre 1-3 anos. A partir do ano 4 o cardume começa a ralear.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:#d98c5f"></div><div class="barseg" style="width:10%;background:#d98c5f"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div></div>
+</div><div class="spcard a200">
+<div class="spname">Cory Schwartzi</div>
+<div class="spsci">Corydoras schwartzi · expectativa ~5a · 6 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Vasculham o fundo em grupo, sobem para 'piscar' ar na superfície. Barbilhões íntegros.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Menos ativos, barbilhões podem encurtar com o tempo (sinal de substrato áspero ou idade). Sobem menos.</div></div>
+<div class="spmarco">📍 Estáveis até ~4 anos. Cardume de fundo discreto, raramente o primeiro a partir.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:#d98c5f"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div></div>
+</div><div class="spcard a200">
+<div class="spname">Mikrogeophagus altispinosus</div>
+<div class="spsci">Ramirezi-boliviano · expectativa ~4.5a · 2 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Casal robusto, peneira areia, defende um território no fundo. Cores douradas que intensificam com a maturidade.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Mais sedentário, território menor. Pode formar casal e desovar entre 1-3 anos se houver fêmea.</div></div>
+<div class="spmarco">📍 Dominam os ramirezi menores no início. São os ciclídeos que mais duram no 200L.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div></div>
+</div><div class="spcard a200">
+<div class="spname">Ramirezi (variedades)</div>
+<div class="spsci">M. ramirezi (véu/electric/gold) · expectativa ~2a · 4 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Coloridos e vistosos, exibição lateral entre machos. Frágeis — linhagens ornamentais.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Declínio rápido após ~1,5 ano. São os PRIMEIROS a partir — vida curta é característica da variedade, não falha sua.</div></div>
+<div class="spmarco">📍 ⚠ Os primeiros a sair do sistema (ano 2-3). Prepare-se emocionalmente — é o ciclo natural deles.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div></div>
+</div><div class="spcard a200">
+<div class="spname">Acará Koi Marble</div>
+<div class="spsci">Pterophyllum scalare · expectativa ~9a · 1 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Juvenil tímido, ainda pequeno. Cresce rápido no primeiro ano. Padrão marble único.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Torna-se o GIGANTE e patriarca do aquário. Mais territorial, nado majestoso e lento. Vê peixes muito pequenos como petisco.</div></div>
+<div class="spmarco">📍 O morador mais longevo do 200L. Vai testemunhar várias gerações partirem. Atinge tamanho adulto no ano 1-2.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div></div>
+</div><div class="spcard a200">
+<div class="spname">SAE</div>
+<div class="spsci">Crossocheilus oblongus · expectativa ~8a · 1 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Magro, hiperativo, raspa algas o dia todo. Come BBA com voracidade.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Engorda, fica preguiçoso e territorial, perde interesse em alga (passa a preferir ração). Pode encrenca com o fundo.</div></div>
+<div class="spmarco">📍 Vira um peixe diferente com a idade: de faxineiro a 'valentão aposentado'. Vigie a partir do ano 3.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div></div>
+</div><div class="spcard a200">
+<div class="spname">Kuhli</div>
+<div class="spsci">Pangio kuhlii · expectativa ~10a · 3 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Enguias noturnas, escondidas de dia. Saem em grupo à noite para vasculhar.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Praticamente imutáveis — são os METUSALÉNS do aquário. Mudam pouco, vivem muito.</div></div>
+<div class="spmarco">📍 Provavelmente os últimos sobreviventes em 10 anos, junto com o Acará.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:var(--g)"></div></div>
+</div></div>
+<h3 style="margin:24px 0 4px;color:var(--h);font-size:16px">72L High Tech</h3>
+<div class="spgrid"><div class="spcard a72">
+<div class="spname">Cardinal Tetra</div>
+<div class="spsci">Paracheirodon axelrodi · expectativa ~6a · 20 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Cardume azul-e-vermelho elétrico em meia-água. Espelham os Hastatus.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Cores menos vibrantes, cardume ralea. Os mais resistentes passam dos 5 anos.</div></div>
+<div class="spmarco">📍 Coração visual do 72L por ~5 anos. Declínio gradual a partir do ano 5.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:#d98c5f"></div><div class="barseg" style="width:10%;background:#d98c5f"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div></div>
+</div><div class="spcard a72">
+<div class="spname">Cory Hastatus</div>
+<div class="spsci">Corydoras hastatus · expectativa ~4a · 12 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Menor cory do mundo, nada em meia-água como tetra — atípico. Cardume de 12 é lindo.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Vida mais curta entre os cories. Cardume encolhe a partir do ano 3 — natural para a espécie.</div></div>
+<div class="spmarco">📍 ⚠ Vida curta (~4 anos). Aproveite o cardume denso enquanto dura; ralea cedo.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:#d98c5f"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div></div>
+</div><div class="spcard a72">
+<div class="spname">SAE (72L)</div>
+<div class="spsci">Crossocheilus oblongus · expectativa ~8a · 1 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Faxineiro anti-BBA hiperativo, magro e veloz.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Engorda e fica o maior corpo do nano. Pode ficar apertado em 54L úteis — candidato a remanejo no ano 3-4.</div></div>
+<div class="spmarco">📍 ⚠ Cresce demais para o nano. Reavalie espaço a partir do ano 3.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div><div class="barseg" style="width:10%;background:#16222c"></div></div>
+</div><div class="spcard a72">
+<div class="spname">Kuhli (72L)</div>
+<div class="spsci">Pangio kuhlii · expectativa ~10a · 3 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Vasculhadores noturnos do fundo plantado.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Imutáveis e longevos. Sobrevivem a quase todos.</div></div>
+<div class="spmarco">📍 Os mais longevos do 72L. ⚠ Tanque aberto: risco de pulo persiste a vida toda.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:var(--g)"></div><div class="barseg" style="width:10%;background:var(--g)"></div></div>
+</div></div>
+<h3 style="margin:24px 0 4px;color:var(--r);font-size:16px">Reef 64L</h3>
+<div class="spgrid"><div class="spcard areef">
+<div class="spname">Macroalga Atomic Broccoli</div>
+<div class="spsci">Macroalga ornamental · expectativa ~perene · 1 indiv.</div>
+<div class="sprow"><div class="splbl">Jovem</div><div>Muda pequena, consome nitrogenados da ciclagem. Cresce com luz.</div></div>
+<div class="sprow"><div class="splbl">Idoso</div><div>Pode crescer muito e precisar de podas regulares. Praticamente perene se bem cuidada.</div></div>
+<div class="spmarco">📍 Não 'envelhece' como peixe — é podada e propagada. Base do futuro refúgio do reef.</div>
+<div class="bar"><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div><div class="barseg" style="width:10%;background:var(--h)"></div></div>
+</div></div>
+
+<h2 class="sec">O que observar ao longo dos anos</h2>
+<div class="note">
+<b>1. Não confunda ciclo natural com falha.</b> Quando um Ramirezi de variedade partir no ano 2, não foi erro seu — é a longevidade da linhagem. Saber disso de antemão tira a culpa.<br><br>
+<b>2. O bioload trabalha a seu favor com o tempo.</b> Cada partida alivia a carga. Um aquário "apertado" hoje será "confortável" em 4-5 anos sem você fazer nada.<br><br>
+<b>3. Os comportamentos mudam.</b> O SAE faxineiro vira valentão aposentado; o Acará tímido vira patriarca territorial; os cardumes perdem coesão ao ralear. Isso é normal.<br><br>
+<b>4. Decisões de repovoamento.</b> Por volta do ano 4-5 você decidirá: renovar os cardumes (devolvendo vida e cor) ou deixar o sistema virar um "aquário de veteranos" sereno. Não há resposta certa — é sua escolha.<br><br>
+<b>5. Os imortais.</b> Kuhli (10+ anos), Acará (~9), SAE e Ancistrus (~8) são os que provavelmente verão a década inteira. Eles são a memória viva do projeto.
+</div>
+
+<a href="index.html" class="back">← Voltar ao Hub</a>
+</div>
+<div class="floating-buttons">
+<a class="float-btn" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" title="Voltar ao Topo">⬆️</a>
+<a class="float-btn" href="index.html" title="Página Principal">🏠</a>
+</div>
+</body></html>

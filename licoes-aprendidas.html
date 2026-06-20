@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lições Aprendidas · Aquários do André</title>
+<style>
+:root{--g:#c9a84c;--h:#5bbf85;--r:#00c8b4;--e:#e88;--bg:#070d12;--card:#0e1822;--bd:#1b2a36;--tx:#e8f0ee;--mid:#8aa0a0;--dim:#5a6e6e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font-family:'Inter',system-ui,sans-serif;line-height:1.6;padding:0 0 80px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{text-align:center;padding:60px 20px 30px;background:radial-gradient(ellipse at top,rgba(232,136,136,.08),transparent 70%)}
+h1{font-size:clamp(28px,5vw,44px);font-weight:800;letter-spacing:-.5px;background:linear-gradient(120deg,var(--e),var(--g),var(--h));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px}
+.sub{color:var(--mid);font-size:16px;max-width:640px;margin:0 auto}
+.intro{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:22px 26px;margin:30px 0;font-size:15px;color:var(--mid)}
+.intro b{color:var(--tx)}
+h2.sec{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--e);margin:50px 0 18px;font-family:monospace;font-weight:600;border-bottom:1px solid var(--bd);padding-bottom:10px}
+.aqtag{display:inline-block;font-size:9px;padding:1px 6px;border-radius:4px;margin-left:6px;font-family:monospace;vertical-align:middle}
+.t200{background:#c9a84c22;color:var(--g)}
+.t72{background:#5bbf8522;color:var(--h)}
+.treef{background:#00c8b422;color:var(--r)}
+.tl{position:relative;margin:20px 0 40px;padding-left:30px}
+.tl::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--e),var(--g),var(--h))}
+.tlrow{position:relative;margin-bottom:22px}
+.tldot{position:absolute;left:-29px;top:3px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--e);display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;color:var(--e)}
+.tldate{font-family:monospace;font-size:12px;color:var(--g);letter-spacing:1px}
+.tltitle{font-size:18px;font-weight:700;margin:2px 0 5px}
+.tldesc{color:var(--mid);font-size:14px}
+.tldesc b{color:var(--tx)}
+.sev{display:inline-block;font-size:9px;padding:2px 7px;border-radius:4px;font-family:monospace;letter-spacing:.5px;margin-left:8px;vertical-align:middle}
+.sev-alta{background:#e8888822;color:var(--e)}
+.sev-media{background:#c9a84c22;color:var(--g)}
+.sev-baixa{background:#5bbf8522;color:var(--h)}
+.note{background:rgba(91,191,133,.06);border:1px solid rgba(91,191,133,.2);border-radius:10px;padding:14px 18px;font-size:13.5px;color:var(--mid);margin:16px 0}
+.note b{color:var(--h)}
+.note.warn{background:rgba(232,136,136,.06);border-color:rgba(232,136,136,.2)}
+.note.warn b{color:var(--e)}
+.back{display:inline-block;margin:30px 0 0;color:var(--h);text-decoration:none;font-family:monospace;font-size:13px;border:1px solid var(--bd);padding:8px 16px;border-radius:8px}
+.floating-buttons{position:fixed;bottom:30px;right:30px;display:flex;flex-direction:column;gap:15px;z-index:1000}
+.float-btn{width:50px;height:50px;border-radius:50%;background:var(--bg);border:1px solid var(--h);color:var(--h);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:22px;transition:all .3s ease;box-shadow:0 4px 15px rgba(0,0,0,.5);cursor:pointer}
+.float-btn:hover{background:var(--h);color:var(--bg);transform:translateY(-4px);box-shadow:0 8px 20px rgba(91,191,133,.3)}
+</style></head><body>
+<header><div class="wrap">
+<h1>Lições Aprendidas</h1>
+<p class="sub">Registro honesto dos erros cometidos nos três aquários — o que aconteceu, por quê, e o que ficou de aprendizado. Não é pra carregar culpa, é pra não repetir.</p>
+</div></header>
+<div class="wrap">
+
+<div class="intro">
+<b>Por que esta página existe.</b> Aquarismo tem curva de aprendizado real, e parte dela custa vidas de peixe — isso é desconfortável de admitir, mas faz parte. Esta página existe pra transformar cada erro em conhecimento registrado, na mesma lógica da Linha do Tempo: <b>encarar os fatos sem dramatizar e sem minimizar.</b> Cada item tem data, o que aconteceu, a causa identificada (quando se sabe) e a lição extraída.
+</div>
+
+<h2 class="sec">200L Amazônico <span class="aqtag t200">âmbar</span></h2>
+<div class="tl">
+
+<div class="tlrow">
+<div class="tldot">!</div>
+<div class="tldate">13/06/2026</div>
+<div class="tltitle">Perda de 1 Rodóstomo <span class="sev sev-baixa">baixa</span></div>
+<div class="tldesc"><b>O que aconteceu:</b> 1 Tetra Rodóstomo morto, causa não determinada com certeza — provável individual/origem (peixe já debilitado na compra), água zerada nos testes. <b>Lição:</b> nem toda morte é sistêmica; perdas isoladas com parâmetros OK podem ser apenas indivíduo fraco desde a origem.</div>
+</div>
+
+<div class="tlrow">
+<div class="tldot">!</div>
+<div class="tldate">14/06/2026</div>
+<div class="tltitle">Transferência de altispinosus para o 72L sem aclimatação <span class="sev sev-alta">alta</span></div>
+<div class="tldesc"><b>O que aconteceu:</b> 2 Mikrogeophagus altispinosus movidos do 200L (pH 7,5) direto para o 72L (pH 6,8) sem aclimatação, para escapar da intimidação do Ramirezi "Koi". Os 2 morreram em 15/06 por choque osmótico. <b>Causa raiz:</b> decisão tomada sob pressão (resolver conflito territorial rápido) sem considerar a incompatibilidade química entre os dois sistemas. <b>Lição:</b> regra permanente agora — nenhum animal do 200L pode ir para o 72L. Conflito territorial nunca deve ser resolvido por uma transferência não planejada entre tanques com química diferente.</div>
+</div>
+
+<div class="tlrow">
+<div class="tldot">!</div>
+<div class="tldate">16/06/2026</div>
+<div class="tltitle">Mais 1 Rodóstomo perdido <span class="sev sev-baixa">baixa</span></div>
+<div class="tldesc"><b>O que aconteceu:</b> mais 1 Tetra Rodóstomo morto, parâmetros medidos estáveis. <b>Resposta:</b> TPA de precaução de 30L feita no mesmo dia, mesmo sem causa aparente — adoção do protocolo "morte → TPA", independente do que os testes mostrem. <b>Lição:</b> parâmetro bom no teste não significa ausência de problema; TPA preventiva é barata comparada ao risco de ignorar um sinal.</div>
+</div>
+
+<div class="tlrow">
+<div class="tldot">!</div>
+<div class="tldate">16/06/2026</div>
+<div class="tltitle">Kuhli Loach entalada no sump <span class="sev sev-baixa">resolvido</span></div>
+<div class="tldesc"><b>O que aconteceu:</b> durante a TPA de 30L, ao remover um perlon degradado da câmara 1, uma Kuhli Loach apareceu e fugiu para debaixo dos compartimentos de mídia do sump, inacessível sem desmontagem completa. Caminho mais provável: fresta de alimentação de água do sump (passagem pelo corpo da bomba é mecanicamente improvável, grade de proteção impede). Decisão inicial: não desmontar — risco à colônia bacteriana maior que o risco à Kuhli, espécie tolerante a espaços confinados/pouco oxigenados. <b>Desfecho (mesmo dia):</b> após mais de 30 minutos de tentativas, a Kuhli reapareceu no sump e foi capturada com rede e devolvida ao tanque principal — foi direto se esconder nas pedras, comportamento normal de retorno. <b>Lição:</b> Kuhli é especialista em encontrar frestas; não existe sump 100% à prova de fuga para essa espécie, mas a vedação das entradas de água reduz a frequência. Paciência e rede, sem desmontar o sistema, resolveram sem nenhum custo à colônia bacteriana ou ao peixe.</div>
+</div>
+
+</div>
+
+<h2 class="sec">72L Plantado High Tech <span class="aqtag t72">esmeralda</span></h2>
+<div class="tl">
+
+<div class="tlrow">
+<div class="tldot">!</div>
+<div class="tldate">13–14/06/2026</div>
+<div class="tltitle">Introdução noturna de Cardinal Tetra sem aclimatação osmótica <span class="sev sev-alta">alta</span></div>
+<div class="tldesc"><b>O que aconteceu:</b> 20 Cardinal Tetra introduzidos à noite, em tanque 100% aberto, após 7h de transporte, sem aclimatação iônica/osmótica. 6 morreram em 13-14/06 por choque osmótico. <b>Causa raiz:</b> pressa em soltar o cardume após o transporte longo, sem o protocolo correto de aclimatação por gotejamento. <b>Lição:</b> nunca introduzir peixe sensível à noite; aclimatação osmótica por gotejamento (40-60min) é obrigatória, principalmente após transporte longo; recusar embalagem sem O₂ na compra.</div>
+</div>
+
+<div class="tlrow">
+<div class="tldot">!</div>
+<div class="tldate">14/06/2026</div>
+<div class="tltitle">Recebimento de altispinosus sem planejar a química do destino <span class="sev sev-alta">alta</span></div>
+<div class="tldesc"><b>O que aconteceu:</b> 2 Mikrogeophagus altispinosus chegaram do 200L (pH 7,5 → 6,8) como solução de emergência para conflito territorial, sem aclimatação. Ambos morreram em 15/06. <b>Lição:</b> ver entrada espelhada no 200L — a causa é a mesma decisão, registrada nos dois aquários porque afeta ambos.</div>
+</div>
+
+<div class="tlrow">
+<div class="tldot">!</div>
+<div class="tldate">15/06/2026</div>
+<div class="tltitle">Mortalidade cumulativa — 2 Cardinal + 2 altispinosus <span class="sev sev-alta">alta</span></div>
+<div class="tldesc"><b>O que aconteceu:</b> mais 2 Cardinal Tetra mortos (choque cumulativo da introdução de 13/06) e os 2 altispinosus recém-chegados, por choque osmótico. TPA de emergência de 20L realizada no mesmo dia. <b>Lição:</b> efeitos de uma introdução malfeita podem se arrastar por dias, não aparecem todos de uma vez.</div>
+</div>
+
+<div class="tlrow">
+<div class="tldot">!</div>
+<div class="tldate">15–16/06/2026</div>
+<div class="tltitle">Mortalidade não explicada do cardume de Cardinal — 20 → 4 <span class="sev sev-alta">alta</span></div>
+<div class="tldesc"><b>O que aconteceu:</b> do cardume original de 20 Cardinal Tetra, restam apenas 4 confirmados vivos em 16/06. Parte das mortes não teve corpo encontrado — em tanque com Cory, Kuhli e SAE, decomposição rápida e possível predação de indivíduos já debilitados tornam isso esperado, não um mistério sobrenatural. <b>Causa raiz: ainda não identificada com certeza</b> — parâmetros medidos seguem estáveis. Mortalidade total estimada em 80% do cardume original. <b>Lição em aberto:</b> esta é a situação mais grave do projeto até agora. Nenhum animal novo entra neste aquário até a causa ser entendida ou o sistema demonstrar estabilidade sustentada.</div>
+</div>
+
+<div class="tlrow">
+<div class="tldot">!</div>
+<div class="tldate">16/06/2026</div>
+<div class="tltitle">Mais 1 Cory Hastatus encontrada morta <span class="sev sev-media">média</span></div>
+<div class="tldesc"><b>O que aconteceu:</b> mais 1 Cory Hastatus morta, contagem de sobreviventes em processo de confirmação. <b>Lição:</b> mortalidade não está restrita ao cardume de Cardinal — reforça que o problema pode ser do sistema como um todo, não de uma espécie específica.</div>
+</div>
+
+</div>
+
+<div class="note warn">
+<b>⚠ Estado atual do 72L (16/06):</b> este é o único dos três aquários em estado crítico. Comportamento atípico também observado — Kuhli subindo até o topo da coluna d'água, o que não é normal para a espécie e pode indicar baixo oxigênio dissolvido ou deterioração da água não capturada nos testes de rotina. Investigação em andamento.
+</div>
+
+<h2 class="sec">Reef 64L <span class="aqtag treef">ciano</span></h2>
+<div class="tl">
+
+<div class="tlrow">
+<div class="tldot">!</div>
+<div class="tldate">— 2026</div>
+<div class="tltitle">Compra de VeroSal Peixes por engano <span class="sev sev-media">média</span></div>
+<div class="tldesc"><b>O que aconteceu:</b> sal VeroSal Peixes comprado por engano — não é formulado para reef, resultando em Ca e KH mais baixos que o ideal (Ca 225, crítico) desde o início da ciclagem. <b>Plano de correção:</b> esgotar o sal atual na fase peixe-only (sem suplementação de Ca enquanto houver amônia, por risco de precipitação) e trocar para Ocean Tech Reef Salt antes da fase de corais. <b>Lição:</b> confirmar a formulação específica do sal (reef vs. peixe-only) antes da compra, não depois de já estar em uso no sistema.</div>
+</div>
+
+</div>
+
+<h2 class="sec">Padrões que se repetem</h2>
+<div class="note">
+<b>1. Pressa em situação de conflito ou logística gera decisões ruins.</b> As duas piores perdas (Cardinal 13/06, altispinosus 14-15/06) vieram de decisões tomadas para resolver um problema imediato (transporte longo, território disputado) sem dar o tempo correto de aclimatação.<br><br>
+<b>2. Aclimatação não é opcional, é o passo mais barato e mais pulado.</b> Todo choque osmótico registrado até agora teria sido evitado com 40-60min de gotejamento.<br><br>
+<b>3. Corpo não encontrado não é "talvez vivo".</b> Em tanque com fauna de fundo (Cory, Kuhli, SAE), assumir morte mesmo sem confirmação visual é a leitura mais realista.<br><br>
+<b>4. Parâmetro bom no teste não fecha o caso.</b> O 72L tem mortalidade grave com parâmetros medidos estáveis — reforça que testes de rotina não capturam tudo (oxigênio dissolvido, picos transitórios, decomposição localizada).<br><br>
+<b>5. Confirmar specs antes de comprar.</b> O VeroSal Peixes no reef é o mesmo tipo de erro do Cardinal sem aclimatação: decisão tomada rápido, sem checar o detalhe que importava.
+</div>
+
+<a href="index.html" class="back">← Voltar ao Hub</a>
+</div>
+<div class="floating-buttons">
+<a class="float-btn" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" title="Voltar ao Topo">⬆️</a>
+<a class="float-btn" href="index.html" title="Página Principal">🏠</a>
+</div>
+</body></html>
