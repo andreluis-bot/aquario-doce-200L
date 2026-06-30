@@ -36,7 +36,9 @@ h2.sec{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--e)
 .floating-buttons{position:fixed;bottom:30px;right:30px;display:flex;flex-direction:column;gap:15px;z-index:1000}
 .float-btn{width:50px;height:50px;border-radius:50%;background:var(--bg);border:1px solid var(--h);color:var(--h);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:22px;transition:all .3s ease;box-shadow:0 4px 15px rgba(0,0,0,.5);cursor:pointer}
 .float-btn:hover{background:var(--h);color:var(--bg);transform:translateY(-4px);box-shadow:0 8px 20px rgba(91,191,133,.3)}
-</style></head><body>
+</style>
+<link rel="stylesheet" href="assets/padrao.css">
+</head><body data-tema="hub">
 <header><div class="wrap">
 <h1>Lições Aprendidas</h1>
 <p class="sub">Registro honesto dos erros cometidos nos três aquários — o que aconteceu, por quê, e o que ficou de aprendizado. Não é pra carregar culpa, é pra não repetir.</p>
@@ -173,4 +175,5 @@ h2.sec{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--e)
 <a class="float-btn" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" title="Voltar ao Topo">⬆️</a>
 <a class="float-btn" href="index.html" title="Página Principal">🏠</a>
 </div>
+<script src="assets/padrao.js" defer></script>
 </body></html>

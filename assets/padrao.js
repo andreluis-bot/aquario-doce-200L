@@ -30,22 +30,35 @@
     var old = document.querySelector('.floating-buttons');
     if (old) old.remove();
 
+    // Botão de calculadora só aparece em páginas que têm calculadora
+    var hasCalc = ['abrirCalc', 'abrirCalc72', 'abrirCalcReef'].some(function (f) {
+      return typeof window[f] === 'function';
+    }) || !!document.getElementById('calculadoras');
+
     var dock = document.createElement('div');
     dock.className = 'pd-dock';
-    dock.innerHTML =
+    var html =
       '<a class="pd-dock-btn" href="/index.html" title="Hub dos aquários">' +
       '🏠<span class="pd-label">Hub</span></a>' +
       '<a class="pd-dock-btn" href="/linha-do-tempo.html" title="Linha do tempo · 10 anos">' +
       '⏳<span class="pd-label">10 anos</span></a>' +
+      '<a class="pd-dock-btn" href="/licoes-aprendidas.html" title="Lições aprendidas">' +
+      '📋<span class="pd-label">Lições</span></a>' +
       '<button class="pd-dock-btn" id="pdTopo" title="Voltar ao topo">' +
-      '⬆<span class="pd-label">Topo</span></button>' +
-      '<button class="pd-dock-btn pd-calc" id="pdCalc" title="Calculadoras">' +
-      '🧮<span class="pd-label">Calculadoras</span></button>';
+      '⬆<span class="pd-label">Topo</span></button>';
+    if (hasCalc) {
+      html +=
+        '<button class="pd-dock-btn pd-calc" id="pdCalc" title="Calculadoras">' +
+        '🧮<span class="pd-label">Calculadoras</span></button>';
+    }
+    dock.innerHTML = html;
     document.body.appendChild(dock);
     document.getElementById('pdTopo').onclick = function () {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     };
-    document.getElementById('pdCalc').onclick = goCalc;
+    if (hasCalc) {
+      document.getElementById('pdCalc').onclick = goCalc;
+    }
   }
 
   if (document.readyState === 'loading') {

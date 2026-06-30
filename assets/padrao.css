@@ -39,6 +39,18 @@ body[data-tema="reef"] {
   --pd-text: #e8f4f2;
   --pd-mid: #8ba8a4;
 }
+/* Tema neutro para páginas transversais (hub): linha-do-tempo, lições */
+body[data-tema="hub"] {
+  --pd-acc: #7c9cf0;
+  --pd-acc-soft: #7c9cf022;
+  --pd-acc2: #5bbf85;
+  --pd-bg: #070d12;
+  --pd-surface: #0e1822;
+  --pd-card: #0e1822;
+  --pd-border: #1b2a36;
+  --pd-text: #e8f0ee;
+  --pd-mid: #8aa0a0;
+}
 
 /* ---------- Base unificada ---------- */
 ::selection { background: var(--pd-acc); color: var(--pd-bg); }
