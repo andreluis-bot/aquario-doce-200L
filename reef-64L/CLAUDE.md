@@ -6,23 +6,74 @@ Tanque: Ocean Tech 64L, sem sump. Filtração interna YBF-500 + skimmer AquaExce
 Proprietário: André Luis, Botucatu SP.
 
 ## Status atual
-CUC + primeiros peixes. 26/06/2026: fauna com peixes iniciada.
+Fase de recuperação pós-crise. Atualizado 30/06/2026.
 
 **CUC (atualizado 28/06):**
-- 1 Turbo (3 removidos mortos em 28/06 — sem sinal de vida; de 4 iniciais)
-- 1 Paguro (3 removidos mortos em 28/06 — sem sinal de vida; de 4 iniciais)
+- 1 Turbo (3 removidos mortos em 28/06; de 4 iniciais)
+- 1 Paguro (3 removidos mortos em 28/06; de 4 iniciais)
 - 1 macroalga Atomic Broccoli
 
-**Peixes (26/06 → crise 27/06):**
-- 1 Blênio Verde — **Breno** · vivo, quase imóvel, em monitoramento
-- 1 casal Ocellaris Snowflake — **MORTOS 27/06** (menos de 24h após entrada)
+**Peixes (situação 30/06):**
+- 1 Blênio Verde — **Breno** · ativo, saiu da toca, comendo normalmente
+- 1 Ocellaris Snowflake — **SOBREVIVENTE** · recuperando; ficou tombado no pico, está melhorando
+  (Correção: inicialmente dado por morto em 27/06. 1 morto confirmado, 1 sobreviveu.)
+
+**Equipamentos adquiridos 30/06:**
+- Ammonia Alert (Seachem) — monitor contínuo passivo de NH₃ livre, instalado no aquário
+- AquaTank AquaPure 125g — filtragem sintética premium, polímero microporoso regenerável,
+  EQUIVALENTE NACIONAL DO PURIGEN (trata até 500L). (Antes registrado por engano como
+  "Purigen" — é o mesmo saquinho.) Bag pendurada na frente da SAÍDA DE ÁGUA do filtro YBF-500
+  (wavemaker DESLIGADA desde 30/06) — o retorno dá corrente suave que movimenta a resina sem
+  estressar o peixe. MOTIVO: o YBF-500 não tem espaço livre p/ a mídia → bag externa é a
+  solução de curto prazo, até o pico de amônia passar, apoiando skimmer + Prime.
+  NOTA TÉCNICA: adsorve DOC (precursor da amônia). O marketing diz "remove amônia/nitrito/
+  nitrato" — EXAGERO: não remove os íons inorgânicos diretamente, só o precursor orgânico →
+  ajuda indireta (reduz carga orgânica) e NÃO estagna a ciclagem do biofiltro. Quem segura
+  o NH₃ tóxico é Prime + biofiltro. Compatível c/ Prime. Vigiar cor da bag (branco→marrom =
+  saturando) → regenerar.
+  SUPERDIMENSIONADO: 125g tratam 500L = 0,25 g/L; p/ 64L bastam ~16g (≈8× a mais). PLANO
+  (próxima manutenção do YBF-500, NÃO durante a crise): integrar uma FRAÇÃO pequena (~16–25g)
+  dentro do filtro como solução permanente — cabe sem sacrificar espuma. Num biofiltro jovem
+  NÃO remover mídia biológica; se precisar de vão, ordem: perlon → espuma mecânica → nunca a
+  biológica. Guardar o restante da resina seco p/ rodízio/regeneração.
+
+## Situação 30/06/2026
+- 1 Ocellaris sobreviveu à crise (correção do registro de 27/06).
+- EVOLUÇÃO Ocellaris (noite 30/06): começou a NADAR circundando a pedra (melhora real) com
+  wavemaker desligada. Ao RELIGAR a wavemaker, voltou a se esconder → corrente ainda o estressa.
+  DECISÃO (30/06): wavemaker DESLIGADA; bag do AquaPure movida p/ a frente da saída de água do
+  filtro (retorno dá corrente suave que movimenta a resina sem estressar o peixe).
+  ⚠ O₂ NOTURNO: com a wave desligada, o O₂ de madrugada vem só do retorno do filtro + skimmer.
+  Foi O₂ baixo de madrugada que matou o 1º Ocellaris (27/06). Se notar peixe ofegante/na
+  superfície ao amanhecer → airstone suave à noite (seguro barato; não precisa da wave p/ isso).
+  Wavemaker 2000 L/h num 64L = ~31× volume/h = forte demais p/ enfermaria. Religar no papel
+  normal só quando ele firmar no meio da coluna por dias.
+  NOTA (utilidade da wavemaker): está apontada p/ o vidro onde fica a bag de AquaPure → a corrente
+  movimenta os grânulos dentro da bag, o que MELHORA o contato água-resina (evita canalização).
+  Útil p/ a resina, mas NÃO precisa de jato forte — corrente suave (retorno do YBF-500 ou wavemaker
+  no mínimo) já basta. A wavemaker não é inútil no projeto (é peça do reef); só está forte demais e
+  no lugar errado p/ a fase de enfermaria. Lembrar: nem wavemaker nem AquaPure "reduzem amônia".
+- OCORRÊNCIA skimmer (30/06): ao religar a wavemaker, o skimmer (regulado em 9) TRANSBORDOU.
+  CAUSA = mudança de regime hidrodinâmico (microbolhas + mais orgânico levado ao skimmer), NÃO
+  o AquaPure (resina sólida não causa overflow). Contido baixando a bomba do skimmer 9→4.
+  AÇÃO: recalibrar o skimmer COM a wavemaker ligada, subindo gradual 4→6→8 conforme estabilizar
+  (ponto de equilíbrio novo pode ser 7–8, não 9). Reposicionar wavemaker p/ não jogar bolha na
+  tomada do skimmer.
+- Breno ativo e comendo — bom sinal clínico.
+- TAN 0,25–0,50 persistente — residual real baixo OU ruído de resolução da escala (Labcon é
+  método indofenol, não Nessler — lê TAN corretamente com Prime; sem falso positivo).
+- NO₂ = 0 → biofiltro íntegro.
+- Ammonia Alert instalado → guia desmame gradual do Prime (½ → ¼ → 1/8, condicionado ao Alert).
+- Wavemaker desligado — corrente estressava Ocellaris em recuperação. Religar quando subir ao
+  meio da coluna d'água. Opção: religar em baixa potência apontado para o vidro.
+- Não introduzir nada vivo por 15–20 dias. Alimentar grão a grão.
+- Medir TAN sempre ANTES da dose de Prime.
+- Critério de saída do Prime: TAN ≈ 0 estável por 5–7 dias após alimentação normal, NO₂ = 0.
 
 ## Situação 28/06/2026
-- CUC morto retirado (3 Turbo + 3 Paguro). Nenhum encontrado vivo dentro da fauna.
-- 1 Paguro maior colocado sobre pedra para verificar vida → sumiu em fenda. Não mexer nas pedras.
+- CUC morto retirado (3 Turbo + 3 Paguro).
 - 2ml Prime dosado por precaução pós-remoção.
-- Parâmetros: NH₃ total 0,25 (estável igual ontem pós-TPA — suspeita de leitura do Prime), NO₂ zero.
-- Ração: mínimo de ração marinha + Poytara tropical (afunda). Aspirar hoje se não consumida.
+- Parâmetros: NH₃ total 0,25 (residual real baixo ou ruído de escala), NO₂ zero.
 - Substrato: 5kg Colombo (confirmado).
 - Plano de TPA: ~29–30/06 → 15L (sal atual); ~05–07/07 → 8L (sal atual); ~13–15/07 → primeira TPA com Oceantech Reef Active (10–12L recomendado).
 
@@ -40,10 +91,10 @@ Progressão planejada de sal, alinhada à fase do tanque:
 Lógica: subir parâmetros agora (Ocean Tech) → estabilizar depois (Tropic Marin + All for Reef).
 
 ## Crise — 27/06/2026
-Casal Ocellaris morto por spike de amônia noturno. 3 peixes introduzidos
-simultaneamente sobrecarregaram o biofiltro jovem (apenas 6 dias de CUC).
-O₂ cai à noite sem fotossíntese → palhaços colapsaram antes do amanhecer.
-Breno sobreviveu por ser intertidal e mais resistente à hipóxia.
+Spike de amônia noturno. 3 peixes introduzidos simultaneamente sobrecarregaram o
+biofiltro jovem (apenas 6 dias de CUC). O₂ cai à noite sem fotossíntese → colapso.
+1 Ocellaris morto confirmado. 1 Ocellaris sobreviveu (ficou tombado; recuperação
+confirmada em 30/06 — estava vivo). Breno sobreviveu por ser intertidal.
 TPA emergencial: 30L removidos, reposição em lotes de 10L. Prime ~2mL dosado.
 Lição (Erro #03): introduzir peixes um a um. Aguardar 3–4 semanas entre
 introduções. Ter Prime disponível como resposta imediata.
@@ -88,7 +139,8 @@ LPS Reef Nano — corais de polipação longa como objetivo principal.
 - `inforeef.png` — informações de referência do reef
 
 ## Relação com outros projetos
-Este projeto está fisicamente na pasta `aquario_doce-200L/aquariomarinho/`
-mas é um projeto independente do aquário plantado 200L.
+Este projeto está fisicamente na pasta `aquarios/reef-64L/` (era
+`aquario_doce-200L/aquariomarinho/` até a reorganização de 30/06/2026),
+mas é um projeto independente do aquário plantado 200L (`aquarios/amazonico-200L/`).
 O aquário marinho principal (nano reef 60x30x36cm com sump) está em
 `/home/andre/projetos/aquario_marinho/`.
