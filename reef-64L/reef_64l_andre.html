@@ -1162,15 +1162,15 @@
 <div class="pd-status">
   <div class="pd-status-head">
     <div class="pd-status-title">⚡ STATUS ATUAL</div>
-    <div class="pd-status-date">Atualizado 14/06/2026 · v2.2</div>
+    <div class="pd-status-date">Atualizado 27/06/2026 · v3.2</div>
   </div>
   <div class="pd-status-grid">
-    <div class="pd-stat"><div class="pd-stat-k">Fase</div><div class="pd-stat-v">Ciclagem · 2ª semana<br/><small>aguardando NH₃/NO₂ zerarem</small></div></div>
+    <div class="pd-stat"><div class="pd-stat-k">Fase</div><div class="pd-stat-v" style="color:#e88">🔴 Crise — Ocellaris perdidos<br/><small>Breno vivo · em observação</small></div></div>
     <div class="pd-stat"><div class="pd-stat-k">Volume</div><div class="pd-stat-v">64L · sem sump<br/><small>YBF-500 · 60×30×36</small></div></div>
-    <div class="pd-stat"><div class="pd-stat-k">No aquário</div><div class="pd-stat-v">1 macroalga<br/><small>Atomic Broccoli Vermelha (R$50)</small></div></div>
+    <div class="pd-stat"><div class="pd-stat-k">No aquário</div><div class="pd-stat-v">CUC + Breno<br/><small>4 Turbo · 4 Paguros · Atomic Broccoli · Breno (quase imóvel, monitorando)</small></div></div>
     <div class="pd-stat"><div class="pd-stat-k">Alvos</div><div class="pd-stat-v">Sal 1.025 · 25°C<br/><small>KH 8–9 · Ca 420 · Mg 1300</small></div></div>
   </div>
-  <div class="pd-next"><span>🎯</span><div><b>Próxima ação:</b> manter ciclagem (luz no mínimo para a macroalga, 25°C, salinidade estável). A macroalga tolera a ciclagem e até ajuda consumindo nitrogenados — é o único "ser vivo" seguro nesta fase. Equipe de limpeza só quando amônia e nitrito zerarem. <b>Próxima etapa do projeto: trabalhar o marinho a fundo após a ciclagem.</b></div></div>
+  <div class="pd-next" style="border-color:#c0392b;background:rgba(192,57,43,.15)"><span>🔴</span><div><b>27/06 — CRISE: casal Ocellaris Snowflake morto · spike de amônia:</b> Na madrugada de 27/06 — menos de 24h após a introdução — o primeiro Ocellaris foi encontrado morto. O segundo ainda nadava, mas em estado de estresse severo. <strong>Amônia tóxica detectada</strong>. TPA de emergência: 30L removidos, reposição em lotes de 10L (30 min cada). Prime dosado (~2mL para ~44L). O segundo Ocellaris não resistiu — casal perdido completamente em menos de 24h.<br/><br/><strong>Breno (Blênio Verde) vivo mas quase imóvel</strong> — monitorando. O skimmer apresentou espuma suja (sinal positivo: está trabalhando).<br/><br/><strong>Causa provável:</strong> introdução simultânea de 3 peixes num tanque jovem com biofiltro ainda imaturo → spike de amônia noturno → O₂ baixo ao amanhecer (sem fotossíntese) → colapso dos palhaços, mais sensíveis que o Blênio intertidal.<br/><br/><strong>Protocolo ativo:</strong> continuar reposição dos 20L restantes · medir NH₃ após repor · Prime ativo por 24h · não introduzir mais fauna.</div></div>
   <div class="pd-shortcuts">
     <button class="pd-chip" onclick="abrirCalcReef()">🧮 Calculadoras</button>
     <button class="pd-chip" onclick="show('fauna', null)">🐠 Fauna &amp; Corais</button>
@@ -1894,58 +1894,174 @@
   <div class="section-label">04 — Fotossíntese</div>
   <h2 class="section-title">ILUMI<em>NAÇÃO</em></h2>
 
-  <p class="text-muted" style="max-width:680px;margin-bottom:32px;">
-    A ForFish Nano Reef tem canais independentes de azul (UV/Royal Blue) e branco. O ciclo abaixo simula o fotoperiodo natural de um recife tropical com rampa gradual — fundamental para LPS e zoantídeos.
+  <p class="text-muted" style="max-width:680px;margin-bottom:16px;">
+    A ForFish Nano Reef tem <strong>4 canais independentes configuráveis</strong>. O ciclo abaixo simula o fotoperíodo natural de um recife tropical com rampa gradual — fundamental para LPS e zoantídeos.
   </p>
 
+  <!-- GUIA DOS 4 CANAIS CORRETOS -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:28px;">
+    <div style="background:rgba(80,40,200,.14);border:1px solid rgba(100,60,220,.35);border-radius:8px;padding:14px;">
+      <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:2px;color:#9070e0;text-transform:uppercase;margin-bottom:6px;">Canal 1 · RB + UV + V</div>
+      <div style="font-size:12px;color:var(--white-muted);margin-bottom:6px;">Royal Blue ~450nm · UV ~380nm · Violet ~415nm</div>
+      <div style="font-size:13px;color:var(--white-primary);line-height:1.6;"><strong>Canal dominante do reef.</strong> RB é o principal driver de fotossíntese das zooxantelas. UV e V disparam proteínas fluorescentes nos corais (GFP/RFP — o brilho visível). Sem coral, UV/V são decorativos; RB já alimenta o Atomic Broccoli. Manter sempre como o canal de maior % do setup.</div>
+    </div>
+    <div style="background:rgba(0,100,200,.14);border:1px solid rgba(0,120,220,.35);border-radius:8px;padding:14px;">
+      <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:2px;color:#4090e0;text-transform:uppercase;margin-bottom:6px;">Canal 2 · Ocean Blue</div>
+      <div style="font-size:12px;color:var(--white-muted);margin-bottom:6px;">~470–490nm (ciano-azul)</div>
+      <div style="font-size:13px;color:var(--white-primary);line-height:1.6;">Preenche o espectro entre o RB (450nm) e o Cool White. Cria a aparência de "oceano profundo" — o glow azul característico de reef. Fotossintético e seguro em proporção com o Canal 1. Em excesso junto com o Canal 3 pode tornar o tanque visualmente esbranquiçado demais.</div>
+    </div>
+    <div style="background:rgba(180,180,140,.08);border:1px solid rgba(200,200,160,.25);border-radius:8px;padding:14px;">
+      <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:2px;color:#d0d090;text-transform:uppercase;margin-bottom:6px;">Canal 3 · Cool White</div>
+      <div style="font-size:12px;color:var(--white-muted);margin-bottom:6px;">~5500–6500K · espectro amplo</div>
+      <div style="font-size:13px;color:var(--white-primary);line-height:1.6;">PAR geral e renderização de cor natural para visualização humana. <strong style="color:var(--coral-orange);">⚠ Perigoso em excesso:</strong> muito Cool White sem azul = coral percebe luz tropical rasa de baixa intensidade, expulsa zooxantelas e branqueia. Máx 30–35% para LPS. Mínimo para CUC/macroalga — branco estimula algas oportunistas.</div>
+    </div>
+    <div style="background:rgba(180,50,30,.12);border:1px solid rgba(180,50,30,.3);border-radius:8px;padding:14px;">
+      <div style="font-family:var(--font-mono);font-size:9px;letter-spacing:2px;color:#e08060;text-transform:uppercase;margin-bottom:6px;">Canal 4 · Warm Red</div>
+      <div style="font-size:12px;color:var(--white-muted);margin-bottom:6px;">~620–660nm</div>
+      <div style="font-size:13px;color:var(--white-primary);line-height:1.6;">Fotossíntese suplementar (Clorofila a absorve ~680nm). Realça pigmentação laranja/rosa/vermelho nos corais. <strong>Muito útil para o Atomic Broccoli</strong> (alga vermelha — usa Clorofila a + ficoeritrina). Manter proporção Canal1:Canal4 ≥ 3:1. Excesso + nutrientes elevados = alga verde.</div>
+    </div>
+  </div>
+
+  <p style="color:var(--white-muted);font-size:12.5px;margin-bottom:10px;">
+    Ciclo de referência para <strong>Fase 3 · LPS</strong> (alvo final). C1 e C2 sobem juntos; C3 segue atrás; C4 acompanha C1 na proporção ~3,5:1.
+  </p>
   <div class="light-schedule">
     <div class="light-row">
       <div class="light-cell header">Horário</div>
-      <div class="light-cell header">Azul</div>
-      <div class="light-cell header">Branco</div>
+      <div class="light-cell header">C1 RB+UV+V</div>
+      <div class="light-cell header">C2 Ocean Blue</div>
+      <div class="light-cell header">C3 Cool White</div>
+      <div class="light-cell header">C4 Warm Red</div>
       <div class="light-cell header">Fase</div>
     </div>
     <div class="light-row">
       <div class="light-cell" style="font-family:var(--font-mono);font-size:13px;color:var(--gold-accent);">07h00–09h00</div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:30px;"></div><span>20%</span></div></div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-white" style="width:7px;"></div><span>5%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:30px;background:#7050cc;"></div><span>20%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:20px;"></div><span>13%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-white" style="width:5px;"></div><span>3%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar" style="width:8px;background:#c06040;border-radius:3px;height:8px;"></div><span>5%</span></div></div>
       <div class="light-cell"><span class="phase-label">AMANHECER — rampa suave</span></div>
     </div>
     <div class="light-row">
       <div class="light-cell" style="font-family:var(--font-mono);font-size:13px;color:var(--gold-accent);">09h00–12h00</div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:80px;"></div><span>60%</span></div></div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-white" style="width:40px;"></div><span>30%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:68px;background:#7050cc;"></div><span>45%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:48px;"></div><span>32%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-white" style="width:25px;"></div><span>17%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar" style="width:20px;background:#c06040;border-radius:3px;height:8px;"></div><span>13%</span></div></div>
       <div class="light-cell"><span class="phase-label">MANHÃ</span></div>
     </div>
     <div class="light-row">
       <div class="light-cell" style="font-family:var(--font-mono);font-size:13px;color:var(--gold-accent);">12h00–17h00</div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:100px;"></div><span>70%</span></div></div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-white" style="width:55px;"></div><span style="color:var(--coral-orange)">40% ⚠️ máx</span></div></div>
-      <div class="light-cell"><span class="phase-label">PICO — máx recomendado LPS</span></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:105px;background:#7050cc;"></div><span>70%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:75px;"></div><span>50%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-white" style="width:45px;"></div><span style="color:var(--coral-orange)">30% ⚠️</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar" style="width:30px;background:#c06040;border-radius:3px;height:8px;"></div><span>20%</span></div></div>
+      <div class="light-cell"><span class="phase-label">PICO — referência LPS</span></div>
     </div>
     <div class="light-row">
       <div class="light-cell" style="font-family:var(--font-mono);font-size:13px;color:var(--gold-accent);">17h00–19h00</div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:65px;"></div><span>50%</span></div></div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-white" style="width:20px;"></div><span>15%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:55px;background:#7050cc;"></div><span>37%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:38px;"></div><span>25%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-white" style="width:18px;"></div><span>12%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar" style="width:15px;background:#c06040;border-radius:3px;height:8px;"></div><span>10%</span></div></div>
       <div class="light-cell"><span class="phase-label">ENTARDECER</span></div>
     </div>
     <div class="light-row">
       <div class="light-cell" style="font-family:var(--font-mono);font-size:13px;color:var(--gold-accent);">19h00–21h00</div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:30px;"></div><span>20%</span></div></div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-white" style="width:0px;"></div><span>0%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:25px;background:#7050cc;"></div><span>17%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:15px;"></div><span>10%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><span style="color:var(--white-dim);">0%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><span style="color:var(--white-dim);">0%</span></div></div>
       <div class="light-cell"><span class="phase-label">PÔR DO SOL / LUA AZUL</span></div>
     </div>
     <div class="light-row">
       <div class="light-cell" style="font-family:var(--font-mono);font-size:13px;color:var(--gold-accent);">21h00–22h00</div>
-      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:12px;"></div><span>10%</span></div></div>
-      <div class="light-cell"><div class="bar-wrap"><span>0%</span></div></div>
-      <div class="light-cell"><span class="phase-label">LUA — efeito visual noturno</span></div>
+      <div class="light-cell"><div class="bar-wrap"><div class="bar bar-blue" style="width:12px;background:#7050cc;"></div><span>8%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><span style="color:var(--white-dim);">0%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><span style="color:var(--white-dim);">0%</span></div></div>
+      <div class="light-cell"><div class="bar-wrap"><span style="color:var(--white-dim);">0%</span></div></div>
+      <div class="light-cell"><span class="phase-label">LUA — C1 mínimo, visual</span></div>
     </div>
     <div class="light-row">
       <div class="light-cell" style="font-family:var(--font-mono);font-size:13px;color:var(--white-dim);">22h00–07h00</div>
       <div class="light-cell" style="color:var(--white-dim);">0%</div>
       <div class="light-cell" style="color:var(--white-dim);">0%</div>
+      <div class="light-cell" style="color:var(--white-dim);">0%</div>
+      <div class="light-cell" style="color:var(--white-dim);">0%</div>
       <div class="light-cell"><span class="phase-label" style="color:var(--white-dim);">NOITE OBRIGATÓRIA — mín 8h</span></div>
+    </div>
+  </div>
+
+  <!-- ESTUDO DE ILUMINAÇÃO OTIMIZADO — PROGRESSÃO DE FASES -->
+  <div class="highlight-box" style="margin-top:24px;margin-bottom:24px;">
+    <div class="highlight-title">💡 Estudo de Iluminação Otimizado — Progressão de Fases (ForFish Nano Reef)</div>
+    <p style="color:var(--white-muted);font-size:13.5px;line-height:1.7;margin-bottom:16px;">
+      O ciclo documentado na tabela acima (70% azul / 40% branco) é o <strong>alvo final para LPS estabelecidos</strong>. Rodar esse ciclo agora — com apenas CUC e macroalga — causaria surto de algas filamentosas e cianobactérias.
+      A tabela abaixo define a intensidade correta para cada fase do reef. <strong>Regra de subida: nunca mais de +10% por semana. Coral novo → voltar 2 semanas à fase anterior.</strong>
+    </p>
+    <table style="width:100%;border-collapse:collapse;font-size:12px;">
+      <thead>
+        <tr style="border-bottom:2px solid var(--border-subtle);">
+          <th style="padding:9px 8px;text-align:left;color:var(--teal-bright);font-family:var(--font-mono);font-size:8px;letter-spacing:1.5px;text-transform:uppercase;">Fase</th>
+          <th style="padding:9px 8px;text-align:center;color:#9070e0;font-family:var(--font-mono);font-size:8px;letter-spacing:1px;text-transform:uppercase;">C1<br>RB+UV+V</th>
+          <th style="padding:9px 8px;text-align:center;color:#4090e0;font-family:var(--font-mono);font-size:8px;letter-spacing:1px;text-transform:uppercase;">C2<br>Ocean Blue</th>
+          <th style="padding:9px 8px;text-align:center;color:#d0d090;font-family:var(--font-mono);font-size:8px;letter-spacing:1px;text-transform:uppercase;">C3<br>Cool White</th>
+          <th style="padding:9px 8px;text-align:center;color:#e08060;font-family:var(--font-mono);font-size:8px;letter-spacing:1px;text-transform:uppercase;">C4<br>Warm Red</th>
+          <th style="padding:9px 8px;text-align:left;color:var(--teal-bright);font-family:var(--font-mono);font-size:8px;letter-spacing:1px;text-transform:uppercase;">Fotoperíodo · Moonlight</th>
+          <th style="padding:9px 8px;text-align:left;color:var(--teal-bright);font-family:var(--font-mono);font-size:8px;letter-spacing:1px;text-transform:uppercase;">Notas</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid rgba(255,255,255,.06);background:rgba(0,200,180,.06);">
+          <td style="padding:9px 8px;color:var(--teal-bright);font-weight:600;white-space:nowrap;">0 · AGORA ✓<br><small style="font-weight:400;color:var(--white-muted);font-size:11px;">CUC + Atomic Broccoli</small></td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:var(--white-primary);font-weight:700;">30%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:var(--white-primary);">20%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:var(--white-muted);">8%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:#e08060;font-weight:700;">12%</td>
+          <td style="padding:9px 8px;font-family:var(--font-mono);color:var(--white-primary);font-size:11px;">09:00–19:00<br><span style="color:var(--white-muted);">19:30–21:00 · C1 5% C2 5%</span></td>
+          <td style="padding:9px 8px;color:var(--white-muted);font-size:11.5px;">Sem corais: UV/V do C1 decorativos, RB alimenta Atomic Broccoli. C2 adiciona glow. C3 mínimo — Cool White em excesso detona algas oportunistas. C4 útil para a alga vermelha (ficoeritrina).</td>
+        </tr>
+        <tr style="border-bottom:1px solid rgba(255,255,255,.06);">
+          <td style="padding:9px 8px;color:var(--white-primary);font-weight:600;white-space:nowrap;">1 · Pré-coral<br><small style="font-weight:400;color:var(--white-muted);font-size:11px;">Palhaços · blênio · neon goby</small></td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:var(--white-primary);font-weight:700;">45%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:var(--white-primary);">30%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:var(--white-muted);">15%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:#e08060;font-weight:700;">15%</td>
+          <td style="padding:9px 8px;font-family:var(--font-mono);color:var(--white-primary);font-size:11px;">08:00–19:00<br><span style="color:var(--white-muted);">19:30–21:00 · C1 8% C2 8%</span></td>
+          <td style="padding:9px 8px;color:var(--white-muted);font-size:11.5px;">Peixes precisam de ciclo dia/noite claro. C2 sobe junto com C1 — glow azul mais visível. C3 ainda contido. C4 sustenta macroalga e prepara pigmentação para quando os corais chegarem.</td>
+        </tr>
+        <tr style="border-bottom:1px solid rgba(255,255,255,.06);background:rgba(201,168,76,.04);">
+          <td style="padding:9px 8px;color:#c9a84c;font-weight:600;white-space:nowrap;">2 · Corais moles<br><small style="font-weight:400;color:var(--white-muted);font-size:11px;">Mushrooms · zoanthids · palythoa</small></td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:#9070e0;font-weight:700;">60%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:var(--white-primary);">40%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:#d0d090;">22%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:#e08060;font-weight:700;">18%</td>
+          <td style="padding:9px 8px;font-family:var(--font-mono);color:var(--white-primary);font-size:11px;">08:00–19:00<br><span style="color:var(--white-muted);">20:00–21:30 · C1 10% C2 8%</span></td>
+          <td style="padding:9px 8px;color:var(--white-muted);font-size:11.5px;">UV/V do C1 agora ativam fluorescência em zoantídeos. Mushrooms preferem posição baixa com C1 alto. C3 sobe pouco — mantenha C1+C2 sempre dominantes. Introduzir 1 coral por vez.</td>
+        </tr>
+        <tr style="background:rgba(180,80,40,.05);">
+          <td style="padding:9px 8px;color:var(--coral-orange);font-weight:600;white-space:nowrap;">3 · LPS<br><small style="font-weight:400;color:var(--white-muted);font-size:11px;">Hammer · torch · frogspawn</small></td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:#9070e0;font-weight:700;">70%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:#4090e0;font-weight:700;">50%</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:var(--coral-orange);">30% ⚠</td>
+          <td style="padding:9px 8px;text-align:center;font-family:var(--font-mono);color:#e08060;font-weight:700;">20%</td>
+          <td style="padding:9px 8px;font-family:var(--font-mono);color:var(--white-primary);font-size:11px;">07:00–19:00<br><span style="color:var(--white-muted);">Ciclo completo acima</span></td>
+          <td style="padding:9px 8px;color:var(--white-muted);font-size:11.5px;">C1 e C2 dominam — fluorescência máxima e PAR real. C3 limitado a 30% ⚠ (acima = branqueamento sem aviso). C4 realça polipação laranja/rosa. Posicionar LPS no centro-baixo onde C1+C2 chegam direto.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:12px;color:var(--white-muted);margin-top:12px;">
+      ⚙️ <strong>Regra de proporção:</strong> C1 sempre &gt; C2 &gt; C3 e C4. C3 (Cool White) nunca ultrapassa C1 — esse é o erro mais comum que causa branqueamento em reef. Se aparecer alga verde com nutrientes ok → reduzir C3 e C4 primeiro.
+    </p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+      <div class="alert alert-info" style="margin:0;">
+        <div class="alert-label">🦐 CUC noturno</div>
+        Turbos e Paguros são mais ativos à noite. O moonlight (5–10% azul) até 21:00 dá referência sem estimular fotossíntese significativa nas algas.
+      </div>
+      <div class="alert alert-warn" style="margin:0;">
+        <div class="alert-label">⚠ Coral novo → resetar fase</div>
+        Qualquer coral recém-introduzido: voltar 2 semanas ao nível da fase anterior. Subir +10% azul/semana até o setpoint. LPS estressado fecha o polipo — não aumentar luz em polipo fechado.
+      </div>
     </div>
   </div>
 
@@ -2058,6 +2174,31 @@
     </div>
   </div>
 
+  <div style="background:rgba(192,57,43,.08);border:2px solid rgba(192,57,43,.4);border-radius:12px;padding:20px 22px;margin:28px 0 24px">
+    <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:2px;color:#e88;text-transform:uppercase;margin-bottom:12px">⚠ CONCEITO CRÍTICO — Como o peixe produz amônia · aprendido na crise de 27/06</div>
+    <div style="font-size:14px;color:rgba(255,255,255,.8);line-height:1.85">
+      <strong style="color:#e88">A amônia não vem só do cocô do peixe.</strong> Esse é o engano mais perigoso do aquarismo iniciante.<br><br>
+      O peixe produz amônia principalmente pelas <strong>brânquias</strong> — diretamente na água, o tempo todo, sem parar. É o resíduo do metabolismo celular básico: o corpo quebra proteína para gerar energia, e o subproduto nitrogenado é excretado pelas brânquias como amônia. Esse processo representa <strong>60–70% de toda a amônia gerada pelo peixe</strong>.<br><br>
+      Fezes e urina são fontes menores, e ainda precisam se decompor antes de virar amônia disponível na água.<br><br>
+      <strong>O peixe em jejum ainda polui o aquário.</strong> Peixe estressado polui ainda mais — o cortisol do estresse acelera o metabolismo. Por isso três peixes novos e estressados, mesmo sem ter comido nada, foram capazes de gerar um spike de amônia suficiente para matar numa noite.<br><br>
+      <strong style="color:#e88">Em nano reef de 64L, cada peixe é uma torneira de amônia aberta 24 horas — comendo ou não.</strong> É por isso que o limite de peixes é tão rígido e a introdução precisa ser uma por vez, com semanas de intervalo.
+    </div>
+  </div>
+
+  <div style="background:rgba(201,168,76,.08);border:2px solid rgba(201,168,76,.35);border-radius:12px;padding:20px 22px;margin:0 0 24px">
+    <div style="font-family:var(--font-mono);font-size:10px;letter-spacing:2px;color:#c9a84c;text-transform:uppercase;margin-bottom:12px">⚠ ATENÇÃO — Prime + Kit Nessler = falso positivo · apontado pelo Gemini durante a crise de 27/06</div>
+    <div style="font-size:14px;color:rgba(255,255,255,.8);line-height:1.85">
+      <strong style="color:#c9a84c">Kits de amônia à base de reagente Nessler mostram falso positivo após dosagem de Prime.</strong><br><br>
+      O Prime (e outros detoxificadores com metabissulfito de sódio) reage com o reagente Nessler e produz uma leitura de amônia mesmo quando a amônia real está zerada ou muito baixa. O efeito pode durar <strong>24–48h</strong> após a dosagem — exatamente a janela em que o kit deveria ser o juiz da recuperação.<br><br>
+      <strong>Na crise de 27/06:</strong> a leitura de 0,25 ppm de NH₃ total nas medições de 27–28/06, com NO₂=0, é muito provavelmente um <strong>falso positivo do Prime</strong>. O NO₂ zerado indica que o biofiltro está funcionando e processando amônia normalmente — se houvesse amônia real elevada, o NO₂ subiria junto.<br><br>
+      <strong>Como interpretar durante crise com Prime:</strong><br>
+      — NO₂=0 → biofiltro ativo, amônia sendo processada → o 0,25 provavelmente é artefato do kit<br>
+      — NO₂ subindo → biofiltro sobrecarregado → a leitura de NH₃ é real e grave<br>
+      — Sem Prime há 48h+ → próxima medição é confiável<br><br>
+      <strong style="color:#c9a84c">Alternativa:</strong> Seachem tem kits próprios de amônia (Alert e MultiTest) que funcionam com Prime. O API Marine (método salicilato) também é menos afetado. Se possível, ter um segundo kit de método diferente para confirmar durante crises.
+    </div>
+  </div>
+
   <h3 style="margin-top:36px;margin-bottom:14px;font-family:var(--font-mono);font-size:13px;letter-spacing:2px;color:var(--teal-bright);text-transform:uppercase">Histórico Labcon — Ciclagem</h3>
   <div style="background:rgba(0,200,180,.04);border:1px solid rgba(0,200,180,.15);border-radius:12px;padding:14px 6px;margin-bottom:24px;overflow-x:auto">
   <table style="border-collapse:collapse;width:100%;min-width:820px;font-size:12px">
@@ -2091,7 +2232,7 @@
         <td colspan="8" style="padding:7px 8px;text-align:center;color:rgba(255,255,255,.35)">—</td>
         <td style="padding:7px 8px;font-size:11px">Overshoot. TPA 20L corretiva.</td>
       </tr>
-      <tr style="background:rgba(0,200,180,.08);font-weight:600">
+      <tr style="border-bottom:1px solid rgba(255,255,255,.05)">
         <td style="padding:7px 10px;font-family:monospace">14/06</td>
         <td style="padding:7px 8px;text-align:center">17°</td>
         <td style="padding:7px 8px;text-align:center;color:#00c8b4">25,9°</td>
@@ -2106,6 +2247,36 @@
         <td style="padding:7px 8px;text-align:center;color:#c9a84c">1200</td>
         <td style="padding:7px 8px;font-size:11px">1ª medição completa. Ca e KH críticos.</td>
       </tr>
+      <tr style="border-bottom:1px solid rgba(255,255,255,.05)">
+        <td style="padding:7px 10px;font-family:monospace">27/06</td>
+        <td style="padding:7px 8px;text-align:center">—</td>
+        <td style="padding:7px 8px;text-align:center;color:#00c8b4">25°</td>
+        <td style="padding:7px 8px;text-align:center;color:#00c8b4">1.026</td>
+        <td style="padding:7px 8px;text-align:center;color:#c9a84c">8,0</td>
+        <td style="padding:7px 8px;text-align:center;color:#e88">0,25</td>
+        <td style="padding:7px 8px;text-align:center;color:#c9a84c">0,014</td>
+        <td style="padding:7px 8px;text-align:center;color:rgba(255,255,255,.35)">—</td>
+        <td style="padding:7px 8px;text-align:center;color:#00c8b4">0</td>
+        <td style="padding:7px 8px;text-align:center;color:#00c8b4">0</td>
+        <td style="padding:7px 8px;text-align:center;color:rgba(255,255,255,.35)">—</td>
+        <td style="padding:7px 8px;text-align:center;color:rgba(255,255,255,.35)">—</td>
+        <td style="padding:7px 8px;font-size:11px">🔴 CRISE. Ocellaris mortos. TPA 30L + Prime 2ml. NH₃ suspeita de falso positivo (Prime+Nessler). NO₂=0 → biofiltro ativo.</td>
+      </tr>
+      <tr style="background:rgba(0,200,180,.08);font-weight:600">
+        <td style="padding:7px 10px;font-family:monospace">28/06</td>
+        <td style="padding:7px 8px;text-align:center">—</td>
+        <td style="padding:7px 8px;text-align:center;color:#00c8b4">25°</td>
+        <td style="padding:7px 8px;text-align:center;color:#00c8b4">1.026</td>
+        <td style="padding:7px 8px;text-align:center;color:rgba(255,255,255,.35)">—</td>
+        <td style="padding:7px 8px;text-align:center;color:#c9a84c">0,25 ⚠</td>
+        <td style="padding:7px 8px;text-align:center;color:rgba(255,255,255,.35)">—</td>
+        <td style="padding:7px 8px;text-align:center;color:rgba(255,255,255,.35)">—</td>
+        <td style="padding:7px 8px;text-align:center;color:#00c8b4">0</td>
+        <td style="padding:7px 8px;text-align:center;color:#00c8b4">0</td>
+        <td style="padding:7px 8px;text-align:center;color:rgba(255,255,255,.35)">—</td>
+        <td style="padding:7px 8px;text-align:center;color:rgba(255,255,255,.35)">—</td>
+        <td style="padding:7px 8px;font-size:11px">Pós-crise. Prime 2ml 07:00. NH₃ 0,25 = provável falso positivo Nessler+Prime. NO₂=0 NO₃=0 → biofiltro íntegro. Breno vivo.</td>
+      </tr>
     </tbody>
   </table>
   <div style="display:flex;gap:14px;padding:8px 10px 2px;font-size:10px;font-family:monospace">
@@ -2115,7 +2286,7 @@
   <div style="background:rgba(192,57,43,.12);border:1px solid rgba(192,57,43,.4);border-radius:12px;padding:18px 20px;margin-bottom:24px">
     <div style="font-family:var(--font-mono);font-size:11px;letter-spacing:1px;color:#e88;margin-bottom:10px">⚠ CÁLCIO 225 ppm — CRÍTICO (alvo 400–440)</div>
     O Ca está quase na metade do alvo e o KH em 5 dKH (alvo 8–9). <strong>Causa provável: VeroSal PEIXES</strong> (comprado por engano) — não é formulado para reef. Sais de peixe têm menos Ca/Mg/KH porque não precisam sustentar corais. O Mg em 1200 ppm agrava: quando o Mg está baixo, o Ca precipita e torna-se indisponível.<br><br>
-    <strong>❌ Não corrija o Ca agora</strong> — a amônia ainda está presente (0,25 ppm). Suplementar Ca com amônia no sistema causa precipitação e nuvem branca. <strong>Plano:</strong> trocar o VeroSal Peixes por sal REEF nas próximas TPAs (cada TPA com sal reef sobe Ca, Mg e KH gradualmente) → aguardar amônia zerar → só então iniciar dosadora All for Reef.
+    <strong>❌ Não corrija o Ca agora</strong> — não há corais consumindo Ca/KH, então o valor baixo é inofensivo nesta fase. <strong>Plano confirmado (21/06):</strong> <strong>manter o VeroSal Peixes durante toda a fase peixe-only/CUC</strong> (sem coral, sem consumo de Ca/KH — o sal de peixe basta, e as TPAs repõem o Ca/Mg que o camarão usa na muda). Trocar para o sal reef (Ocean Tech) só <strong>~3-4 meses à frente, junto com a entrada dos corais</strong>, e só então iniciar a dosadora All for Reef. Amônia já zerada em 21/06 (NH₃/NO₂/NO₃ = 0, salinidade 1.026).
   </div>
 
   <div style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);border-radius:14px;padding:20px 22px;margin-bottom:24px">
@@ -2206,7 +2377,21 @@
 <section class="section" id="alimentacao">
   <div class="section-label">06 — Dieta</div>
   <h2 class="section-title">CRONOGRAMA DE <em>ALIMENTAÇÃO</em></h2>
-  
+
+  <div style="background:linear-gradient(160deg,rgba(0,200,180,.08),rgba(255,107,53,.05));border:1px solid var(--teal-bright);border-radius:14px;padding:24px;margin-bottom:48px;box-shadow:0 0 30px rgba(0,200,180,.1)">
+    <div style="font-family:var(--font-mono);font-size:11px;letter-spacing:2px;color:var(--teal-bright);text-transform:uppercase;margin-bottom:12px">🧹 Fauna atual (CUC) — fase pós-ciclagem (20/06)</div>
+    <div style="font-size:14px;color:var(--white-primary);line-height:1.7">
+      <strong>Fauna hoje:</strong> só equipe de limpeza — 4 Turbos + 4 Paguros (ermitões) + a macroalga. Sem peixe, sem coral. <strong>Regra de ouro desta fase: alimente o mínimo possível.</strong><br><br>
+      <strong>🐌 Turbos (caramujos):</strong> pastadores vorazes de alga. O tanque recém-ciclado entra na fase de <strong>diatomáceas</strong> (alga marrom no vidro/rocha) — é o banquete deles, se viram sozinhos por semanas. ⚠ O risco não é fome agora, é <strong>fome depois</strong>: quando limparem tudo, complementar com <strong>alga seca (nori)</strong> num prendedor de vegetais.<br><br>
+      <strong>🦀 Paguros (ermitões):</strong> catadores onívoros de detrito e sobras. Como não há peixe gerando resto, sobra pouco — então estes podem precisar de um empurrão: <strong>1–2×/semana</strong> um pellet afundante ou pedacinho de nori; ocasionalmente um mínimo de mysis/artêmia.<br><br>
+      <strong>⚠ Dois cuidados que importam:</strong><br>
+      <strong>(1) Alimente pouquíssimo.</strong> Sem peixe e com o tanque jovem, cada migalha vira nutriente (NH₃/NO₃/PO₄) que pode disparar alga ou um mini-ciclo. Sobra que não some em horas → tirar com baster. O skimmer AquaExcel e a macroalga ajudam a exportar.<br>
+      <strong>(2) Conchas vazias para os paguros.</strong> Ao crescer, ermitões trocam de concha — sem opção, atacam os Turbos pela casca. Com 4 + 4, jogue algumas <strong>conchas vazias um pouco maiores</strong> no fundo.<br><br>
+      <strong>🥦 Macroalga (Atomic Broccoli):</strong> não se alimenta — faz fotossíntese. Quer <strong>luz</strong> e trabalha a favor, consumindo nitrato/fosfato.<br><br>
+      <strong>Resumo das próximas 2–3 semanas:</strong> diatomáceas alimentam os Turbos · nori/pellet 1–2×/semana para os paguros · conchas vazias no fundo · observar. Caramujos andando sem parar / vidro limpíssimo / paguro apático = aumentar o nori.
+    </div>
+  </div>
+
   <div style="margin-bottom:56px;">
     <div class="light-schedule">
       <div class="light-row" style="grid-template-columns:1fr 50px 50px 50px 50px 50px 50px 50px;">
@@ -2220,14 +2405,14 @@
         <div class="light-cell header" style="text-align:center;">DOM</div>
       </div>
       <div class="light-row" style="grid-template-columns:1fr 50px 50px 50px 50px 50px 50px 50px;">
-        <div class="light-cell">🐟 <strong>Peixes</strong> (Gobio)</div>
+        <div class="light-cell">🐟 <strong>Peixes</strong> (Gobio/Blênio)</div>
         <div class="light-cell" style="text-align:center;">🐟</div>
-        <div class="light-cell" style="text-align:center;"></div>
-        <div class="light-cell" style="text-align:center;"></div>
         <div class="light-cell" style="text-align:center;">🐟</div>
-        <div class="light-cell" style="text-align:center;"></div>
-        <div class="light-cell" style="text-align:center;"></div>
-        <div class="light-cell" style="text-align:center;"></div>
+        <div class="light-cell" style="text-align:center;">🐟</div>
+        <div class="light-cell" style="text-align:center;">🐟</div>
+        <div class="light-cell" style="text-align:center;">🐟</div>
+        <div class="light-cell" style="text-align:center;">🐟</div>
+        <div class="light-cell" style="text-align:center;">🐟</div>
       </div>
       <div class="light-row" style="grid-template-columns:1fr 50px 50px 50px 50px 50px 50px 50px;">
         <div class="light-cell">🦐 <strong>Camarão Pistol</strong></div>
@@ -2284,6 +2469,9 @@
       <div>🐟 = Rações / Alimentos para peixes</div>
       <div>🦠 = Alimento para corais (pó, fitoplâncton, etc.)</div>
     </div>
+    <div style="margin-top:12px; font-size:13px; color:var(--white-primary); line-height:1.6; border-left:2px solid var(--teal-bright); padding-left:12px;">
+      <strong>⚠ Frequência dos peixes (corrigido 21/06):</strong> peixe pequeno de reef (Goby, Blênio) come <strong>1×/dia</strong> — porção que some em 1–2 min. Recém-introduzido precisa comer bem para se firmar, então <strong>diário nas primeiras semanas</strong> (pode afrouxar depois para dia-sim-dia-não se quiser, mas nunca só 2×/semana). O <strong>Camarão Pistol</strong> quase não precisa de dose direta — vive da simbiose com o Goby (recolhe o que cai).
+    </div>
   </div>
 
   <h3 style="font-family:var(--font-display);font-size:32px;color:var(--teal-bright);letter-spacing:2px;margin-bottom:24px;">PRODUTOS PREMIUM RECOMENDADOS</h3>
@@ -2318,8 +2506,24 @@
   <h2 class="section-title">FAUNA <em>& CORAIS</em></h2>
 
   <p class="text-muted" style="max-width:680px;margin-bottom:40px;">
-    Introdução gradual seguindo a prioridade biológica: equipe de limpeza primeiro, peixes em seguida para estabilizar a carga orgânica, e corais por último (dos mais resistentes aos mais exigentes). Máximo: 2 peixes pequenos e até 10 mudas de coral no total.
+    Introdução gradual seguindo a prioridade biológica: equipe de limpeza primeiro, peixes em seguida para estabilizar a carga orgânica, e corais por último (dos mais resistentes aos mais exigentes). Plano de fauna revisado em 21/06 — ver caixa abaixo.
   </p>
+
+  <div style="background:linear-gradient(160deg,rgba(0,200,180,.08),rgba(255,107,53,.05));border:1px solid var(--teal-bright);border-radius:14px;padding:24px;margin-bottom:40px;box-shadow:0 0 30px rgba(0,200,180,.1)">
+    <div style="font-family:var(--font-mono);font-size:11px;letter-spacing:2px;color:var(--teal-bright);text-transform:uppercase;margin-bottom:12px">🎯 Plano de fauna definido (21/06)</div>
+    <div style="font-size:14px;color:var(--white-primary);line-height:1.7">
+      <strong>Estoque-alvo (full nano, husbandry rigorosa):</strong><br>
+      🐠 <strong>Casal de palhaços</strong> (Amphiprion ocellaris, captive-bred) — centro do tanque, <strong>sem anêmona</strong> (não recomendada em 64L; eles hospedam um coral/canto)<br>
+      🐟 <strong>Blênio Bicolor</strong> — pastador de alga<br>
+      🐟 <strong>Neon Goby</strong> (Elacatinus — azul <em>oceanops</em> ou amarelo <em>figaro</em>, nativo do Brasil) — peixe-LIMPADOR funcional (tira parasita dos outros peixes), minúsculo (~5cm), reef-safe, R$89. <strong>Escolhido no lugar do Clown Goby</strong> (Gobiodon, R$189) — mais barato E com função. <strong>Pode ser 1 ou 2:</strong> por serem minúsculos o bioload é irrelevante (2 gobies somam menos resíduo que 1 palhaço); 2 podem formar casal limpador. Para isso, pegar <strong>2 da MESMA cor/espécie, juntos</strong> (azul+amarelo são espécies diferentes, não pareiam). Risco só de briguinha leve se não formarem par — gênero pacífico.<br>
+      🦐 <strong>Cleaner Shrimp</strong> (Lysmata amboinensis) — limpador simbiótico<br>
+      🦐 <strong>Peppermint Shrimp</strong> (Lysmata wurdemanni) — catador noturno reef-safe + come Aiptasia<br><br>
+      ❌ <strong>Fora:</strong> Azure Damsel (mesma família dos palhaços → briga territorial) · Camarão Bailarino/Rhynchocinetes (belisca corais → trocado pelo Peppermint).<br><br>
+      <strong>⚖ Realidade do bioload:</strong> são <strong>4 peixes em 64L</strong> — acima do "2 peixes" conservador. É VIÁVEL, mas é o teto e exige husbandry rigorosa: <strong>skimmer 24/7</strong>, <strong>TPA semanal de 15–20% sem falhar</strong>, alimentação contida e olho no NO₃/PO₄. O fator limitante NÃO é amônia (Matrix + ciclo dão conta) — é o <strong>nitrato/fosfato</strong> que alimenta alga e estressa coral.<br><br>
+      <strong>🔬 Filtração e introdução:</strong> YBF-500 com mídia <strong>Seachem Matrix</strong> (ótima superfície biológica). <strong>Reforçar Stability na semana de cada entrada de peixe</strong> — ajuda o biofiltro a acompanhar o aumento de amônia (resolve o lado agudo; NÃO baixa nitrato — isso é TPA/skimmer/macroalga). Introduzir <strong>gradualmente</strong>, nunca todos juntos: peixe pequeno passivo primeiro, palhaços depois de estabelecidos, espaçando semanas.<br><br>
+      <strong>🪸 Corais:</strong> começar <strong>~4 meses depois (≈out/2026)</strong>, com tudo estável e o sal já trocado para reef. Ritmo de <strong>~2 mudas/mês</strong>. Ordem: moles primeiro (GSP isolado, Zoanthus, cogumelos/Discosoma, Clove) → LPS fáceis (Hammer, Torch, Duncan, Acan, Blasto). <strong>Sem SPS</strong> nesta fase.
+    </div>
+  </div>
 
   <div style="background:linear-gradient(160deg,rgba(0,200,180,.08),rgba(255,107,53,.05));border:1px solid var(--teal-bright);border-radius:14px;padding:20px 24px;margin-bottom:48px;box-shadow:0 0 30px rgba(0,200,180,.1)">
     <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap">
@@ -2532,7 +2736,7 @@
           <strong>1. Ciclagem fechada (NH₃ = 0, NO₂ = 0)</strong> — pré-requisito absoluto. Sem isso, nada adianta.
         </div>
         <div style="background:rgba(0,0,0,.2);border-left:3px solid var(--teal-bright);border-radius:0 8px 8px 0;padding:10px 14px;font-size:13px">
-          <strong>2. Trocar para Ocean Tech Reef Salt nas próximas TPAs.</strong> Cada TPA de ~20% com sal reef eleva Ca, KH e Mg gradualmente. Não tente corrigir tudo de uma vez.
+          <strong>2. Trocar para Ocean Tech Reef Salt só na fase de corais (~3-4 meses).</strong> Decisão 21/06: manter o VeroSal Peixes durante a fase peixe-only/CUC (sem coral, sem consumo de Ca/KH). Quando os corais se aproximarem, cada TPA de ~20% com sal reef eleva Ca/KH/Mg gradualmente. Não corrigir tudo de uma vez.
         </div>
         <div style="background:rgba(0,0,0,.2);border-left:3px solid var(--teal-bright);border-radius:0 8px 8px 0;padding:10px 14px;font-size:13px">
           <strong>3. Iniciar o All-for-Reef com dose baixa (1 ml/dia)</strong> e medir KH 2× por semana. Suba 0,5 ml/dia a cada 5 dias até o KH estabilizar em 8. Nunca suba KH mais de 0,5 dKH por dia.
@@ -2594,6 +2798,38 @@
         <div class="fauna-row"><span class="fauna-key">Qtde</span><span class="fauna-val"><strong>4–6 Snails + 2–3 Mini Paguros</strong></span></div>
         <div class="fauna-row"><span class="fauna-key">Função</span><span class="fauna-val">Turbo nas rochas/vidros, Nassarius no substrato, Paguros varredores gerais.</span></div>
         <div class="fauna-row"><span class="fauna-key">Cuidado</span><span class="fauna-val">Se faltar algas no início, ofereça um pedaço de nori ou ração de fundo para não morrerem de fome.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Parâmetros</span><span class="fauna-val">Sal 1.025 · 24–26°C · invertebrados sensíveis a oscilação e a cobre. Paguros precisam de conchas vazias maiores para crescer.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Vida</span><span class="fauna-val">Turbo ~1–3 anos · Nassarius ~1–2 · Paguros ~2–4 anos</span></div>
+      </div>
+    </div>
+
+    <!-- FASE 1 — PEIXES (26/06) -->
+    <div class="fauna-card" style="border-color:rgba(0,201,167,.5)">
+      <div class="fauna-month" style="color:#5bbf85">✅ NO AQUÁRIO</div>
+      <span class="fauna-emoji">🐟</span>
+      <div class="fauna-name">Breno — Blênio Verde</div>
+      <div class="fauna-sci">Salarias fasciatus / Ophioblennius spp. — Lawnmower Blenny</div>
+      <div class="fauna-rows">
+        <div class="fauna-row"><span class="fauna-key">Qtde</span><span class="fauna-val"><strong>1 unidade · entrou 26/06 · ~13cm (adulto)</strong></span></div>
+        <div class="fauna-row"><span class="fauna-key">Comportam.</span><span class="fauna-val">Pastador voraz de alga. Fica pousado nas pedras "caminhando" com as nadadeiras peitorais — não nada o tempo todo, pousa e observa. Muito expressivo (olhos grandes e independentes, "cara de macaco"). Nos primeiros dias: só olha, avalia o território. Quando se sentir dono: começa a raspar rochas e vidro constantemente. Territorial com outros blênios e peixes de aparência similar, mas pacífico com palhaços e gobies.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Alimentação</span><span class="fauna-val">Herbívoro: raspa alga do vidro e rocha (função principal). Complementar com nori em prendedor e pellet herbívoro quando a alga escassear. <strong>D0 (chegada): não alimentar.</strong> A partir do D+1: artêmia FD ou nori 1×/dia.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Parâmetros</span><span class="fauna-val">Sal 1.025 · 24–26°C. Peixe intertidal — tolera breve exposição ao ar. Sensível a cobre (não usar medicamentos com Cu no tanque).</span></div>
+        <div class="fauna-row"><span class="fauna-key">Vida</span><span class="fauna-val">~3–5 anos · a 13cm já está em tamanho adulto</span></div>
+        <div class="fauna-row"><span class="fauna-key">⚠ Incidente</span><span class="fauna-val"><strong>26/06 (dia de entrada):</strong> se debateu ao sair do saco da loja e caiu ~0,5m atrás do móvel. Ficou ~1 min fora d'água. Foi resgatado vivo e reativo — ficou horas "só olhando", comportamento normal de aclimatação. O pulo foi acidente de manuseio (pânico no momento da transferência), não comportamento espontâneo. <strong>Lição:</strong> abrir o saco submerso dentro do aquário, nunca na borda.</span></div>
+      </div>
+    </div>
+
+    <div class="fauna-card" style="border-color:#c0392b;opacity:.75">
+      <div class="fauna-month" style="color:#e88">✗ MORTOS 27/06</div>
+      <span class="fauna-emoji">🐠</span>
+      <div class="fauna-name">Casal Ocellaris Snowflake</div>
+      <div class="fauna-sci">Amphiprion ocellaris var. Snowflake</div>
+      <div class="fauna-rows">
+        <div class="fauna-row"><span class="fauna-key">Qtde</span><span class="fauna-val"><strong>1 casal · entrou 26/06 · mortos 27/06</strong></span></div>
+        <div class="fauna-row"><span class="fauna-key">Causa</span><span class="fauna-val">Spike de amônia noturno em tanque jovem. 3 peixes introduzidos simultaneamente sobrecarregaram o biofiltro ainda imaturo. O₂ cai à noite sem fotossíntese — ponto de colapso para palhaços sensíveis. O primeiro foi encontrado morto de madrugada; o segundo não resistiu horas depois.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Parâmetros</span><span class="fauna-val">Sal 1.025 · 24–26°C. Longevíssimos — são os moradores mais duradouros do nano quando o sistema está maduro.</span></div>
+        <div class="fauna-row"><span class="fauna-key">🌸 Anêmona</span><span class="fauna-val">Lemon BTA permanece no plano — somente após maturação do sistema (~8 meses) e novo casal introduzido individualmente.</span></div>
+        <div class="fauna-row"><span class="fauna-key">⚠ Lição</span><span class="fauna-val">Introduzir peixes um a um em nano reef. Aguardar 3–4 semanas entre introduções. Ter Prime disponível como resposta imediata. Ver Erro #03.</span></div>
       </div>
     </div>
 
@@ -2607,6 +2843,8 @@
         <div class="fauna-row"><span class="fauna-key">Qtde</span><span class="fauna-val"><strong>1 unidade</strong></span></div>
         <div class="fauna-row"><span class="fauna-key">Função</span><span class="fauna-val">Peixe de fundo/toca. Faz simbiose clássica com o Camarão Pistol.</span></div>
         <div class="fauna-row"><span class="fauna-key">Cuidado</span><span class="fauna-val">Evitar peixes agressivos que roubem seu alimento (ele come perto da toca).</span></div>
+        <div class="fauna-row"><span class="fauna-key">Parâmetros</span><span class="fauna-val">Sal 1.025 · 24–26°C · precisa de leito de areia para escavar a toca.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Vida</span><span class="fauna-val">~5–8 anos</span></div>
       </div>
     </div>
 
@@ -2619,6 +2857,8 @@
         <div class="fauna-row"><span class="fauna-key">Qtde</span><span class="fauna-val"><strong>1 unidade</strong></span></div>
         <div class="fauna-row"><span class="fauna-key">Função</span><span class="fauna-val">O "escavador" da dupla. Mantém as tocas limpas para o Watchman.</span></div>
         <div class="fauna-row"><span class="fauna-key">Cuidado</span><span class="fauna-val">Ele escava muito! Rochas DEVEM estar apoiadas no vidro base do aquário, ou o desabamento é certo.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Parâmetros</span><span class="fauna-val">Sal 1.025 · 24–26°C · invertebrado, sensível a cobre/oscilação. Quase não precisa de alimentação direta (vive da simbiose com o Goby).</span></div>
+        <div class="fauna-row"><span class="fauna-key">Vida</span><span class="fauna-val">~3–5 anos</span></div>
       </div>
     </div>
 
@@ -2630,7 +2870,9 @@
       <div class="fauna-rows">
         <div class="fauna-row"><span class="fauna-key">Qtde</span><span class="fauna-val"><strong>1 unidade</strong></span></div>
         <div class="fauna-row"><span class="fauna-key">Tamanho</span><span class="fauna-val">~4 cm adulto. A escolha perfeita de peixe de meia água/limpador para nano.</span></div>
-        <div class="fauna-row"><span class="fauna-key">Comportam.</span><span class="fauna-val">Pacífico, senta nas rochas e não disputa território com o Watchman.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Comportam.</span><span class="fauna-val">Pacífico, senta nas rochas e não disputa território com o Watchman. Limpador — tira parasita dos outros peixes (bom contra ich nos palhaços).</span></div>
+        <div class="fauna-row"><span class="fauna-key">Parâmetros</span><span class="fauna-val">Sal 1.025 · 24–26°C. Pode ser 1 ou 2 (mesma cor, juntos = chance de casal).</span></div>
+        <div class="fauna-row"><span class="fauna-key">Vida</span><span class="fauna-val">~1–2 anos (espécie de vida curta)</span></div>
       </div>
     </div>
 
@@ -2644,6 +2886,8 @@
         <div class="fauna-row"><span class="fauna-key">Qtde</span><span class="fauna-val"><strong>4–6 mudas</strong> no total</span></div>
         <div class="fauna-row"><span class="fauna-key">Luz/Fluxo</span><span class="fauna-val">Geralmente luz e fluxo moderados. Resistentes a leves variações.</span></div>
         <div class="fauna-row"><span class="fauna-key">Cuidado</span><span class="fauna-val">O GSP (Green Star Polyps) cresce rápido e sufoca outras espécies. Isole-o numa rocha separada.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Parâmetros</span><span class="fauna-val">Sal 1.025 · 24–26°C · KH 8–9 · luz/fluxo moderados.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Vida</span><span class="fauna-val">Colônia — cresce e se propaga por anos/décadas se os parâmetros forem mantidos.</span></div>
       </div>
     </div>
 
@@ -2657,6 +2901,8 @@
         <div class="fauna-row"><span class="fauna-key">Qtde</span><span class="fauna-val"><strong>2–4 mudas</strong> no total</span></div>
         <div class="fauna-row"><span class="fauna-key">Parâmetros</span><span class="fauna-val">Exigem KH e Cálcio estáveis. O Doser deve estar devidamente regulado com o All-for-Reef.</span></div>
         <div class="fauna-row"><span class="fauna-key">Agressividade</span><span class="fauna-val">Hammer e Torch têm tentáculos longos e queimam vizinhos. Dê de 10 a 15 cm de folga ao redor deles.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Sal/Temp</span><span class="fauna-val">1.025 · 24–26°C · Ca ~420 · KH 8–9 · Mg ~1300.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Vida</span><span class="fauna-val">Colônia — anos/décadas; cresce e se propaga com Ca/KH/Mg estáveis.</span></div>
       </div>
     </div>
 
@@ -2669,6 +2915,9 @@
       <div class="fauna-rows">
         <div class="fauna-row"><span class="fauna-key">Projeto</span><span class="fauna-val">Projeto de expansão. Aguardar maturação (>8-12 meses) antes de sequer pensar na anêmona.</span></div>
         <div class="fauna-row"><span class="fauna-key">Carga Biol.</span><span class="fauna-val">Adicionar 2 palhaços levará o nano 64L ao seu limite biológico. Monitore o Nitrato.</span></div>
+        <div class="fauna-row"><span class="fauna-key">Parâmetros</span><span class="fauna-val">Sal 1.025 · 24–26°C. Onívoros, fáceis de alimentar (pellet/mysis/artêmia).</span></div>
+        <div class="fauna-row"><span class="fauna-key">Vida</span><span class="fauna-val">Palhaço ~10–15 anos (muito longevo) — é o morador mais duradouro do tanque.</span></div>
+        <div class="fauna-row"><span class="fauna-key">🌸 Anêmona</span><span class="fauna-val"><strong>Lemon BTA</strong> (Entacmaea quadricolor, morfo lemon) planejada — mas só <strong>após ~8 meses de maturação</strong> (decisão 22/06). NÃO em nano jovem: anêmona instável passeia para dentro das bombas e exige sistema maduro/estável. Até lá os palhaços hospedam um coral (Hammer/Torch) ou um canto. A BTA é a anêmona mais nano-apropriada e hospedeira natural do ocellaris. <strong>Parâmetros:</strong> Sal 1.025 · 24–26°C · luz forte · <strong>Vida:</strong> décadas (pode dividir-se e clonar).</span></div>
       </div>
     </div>
 
@@ -2699,7 +2948,7 @@
       <tr><td>Diário</td><td>Verificar temperatura, bombas, ATO e comportamento dos corais (pólipos abertos = sinal positivo).</td></tr>
       <tr><td>2×/semana</td><td>Teste NH₃, NO₂, NO₃.</td></tr>
       <tr><td>Semanal</td><td>Teste completo de parâmetros incluindo Ca, KH, Mg.</td></tr>
-      <tr><td>Semanal</td><td>Troca de 10% da água (6–7L de água nova preparada com VeroSal).</td></tr>
+      <tr><td>Semanal</td><td>Troca de <strong>10L (~18%)</strong> de água nova preparada com VeroSal — temperatura e densidade (1.025–1.026) igualadas. Padrão definido 21/06 (era 6–7L; 10L segura melhor o nitrato com peixe).</td></tr>
       <tr><td>Semanal</td><td>Verificar dosagem do Doser 3.1 — ajustar conforme testes de Ca/KH.</td></tr>
       <tr><td>Semanal</td><td>Limpeza do vidro com escova magnética.</td></tr>
       <tr><td>Mensal</td><td>Lavar mídias mecânicas do Aqua Excel com água salgada do aquário (nunca água doce).</td></tr>
@@ -2715,7 +2964,7 @@
       <tr><td>Diário</td><td>Alimentação 2×/dia — quantidade que some em 2 minutos.</td></tr>
       <tr><td>2×/semana</td><td>Teste NH₃, NO₂, NO₃ — peixes aumentam carga biológica.</td></tr>
       <tr><td>Semanal</td><td>Teste completo + ajuste do Doser 3.1 conforme Ca/KH.</td></tr>
-      <tr><td>Semanal</td><td>Troca de 10% da água + limpeza do vidro.</td></tr>
+      <tr><td>Semanal</td><td>Troca de <strong>10L (~18%)</strong> + limpeza do vidro.</td></tr>
       <tr><td>Quinzenal</td><td>Sifonar levemente os detritos do substrato com pipeta 45 cm (não perturbar toda a areia).</td></tr>
     </table>
   </div>
@@ -2726,7 +2975,7 @@
       <tr><th>Frequência</th><th>Tarefa</th></tr>
       <tr><td>Diário</td><td>Verificação visual rápida: temperatura (Inkbird), comportamento, nível ATO.</td></tr>
       <tr><td>Semanal</td><td>Teste Ca, KH, Mg, NO₃ + ajuste Doser conforme resultado.</td></tr>
-      <tr><td>Semanal/quinzenal</td><td>Troca de 10% da água.</td></tr>
+      <tr><td>Semanal</td><td>Troca de <strong>10L (~18%)</strong> de água.</td></tr>
       <tr><td>Semanal</td><td>Limpeza do vidro.</td></tr>
       <tr><td>Mensal</td><td>Lavar mídias mecânicas do filtro com água salgada do aquário.</td></tr>
       <tr><td>Bimestral</td><td>Calibrar refratômetro com água destilada.</td></tr>
@@ -4224,6 +4473,24 @@
     <div class="filo-reef-q">Daqui a um ano, olhando para o reef 64L funcionando, para o log de parâmetros preenchido, para os corais crescidos — o que você quer que esse aquário tenha te ensinado sobre você mesmo? Escreva isso agora. É o seu contrato com o processo.</div>
   </div>
 
+  <div class="filo-reef" style="background:rgba(192,57,43,.06);border-color:rgba(192,57,43,.3)">
+    <span class="filo-reef-tag" style="background:rgba(192,57,43,.1);color:#e88;border-color:rgba(192,57,43,.3)">REMORSO · CULPA · O QUE A DOR DIZ SOBRE VOCÊ</span>
+    <div class="filo-reef-epigraph" style="border-color:#e88">
+      "Pessoa egoísta não sente remorso. Não passa madrugada tentando salvar peixe."
+      <div class="filo-reef-author" style="color:#e88">— Registrado em 27/06/2026 · dia da perda do casal Ocellaris Snowflake</div>
+    </div>
+    <div class="filo-reef-body">
+      Há dias em que o aquarismo cobra um preço que ninguém anuncia na loja quando você compra o primeiro tanque. Você acorda e há um peixe morto. Ou dois. E junto com a perda vem uma culpa que questiona não só o que você fez de errado — mas o tipo de pessoa que você é. Um egoísta que submete outras vidas ao sofrimento por vaidade, por estética, por hobby.
+      <br><br>
+      Essa culpa, por mais dolorosa que seja, é a prova do contrário do que ela acusa. <strong>Pessoa egoísta não sente remorso. Não passa madrugada tentando salvar peixe. Não registra cada morte com cuidado para não repetir o erro. Não questiona se está sendo justo com outras vidas.</strong>
+      <br><br>
+      O que acontece é que você entrou no aquarismo com o coração maior que a experiência acumulada — e o aquarismo cobra caro enquanto você aprende. Isso não é crueldade. É o custo real de uma curva de aprendizado que ninguém te conta antes de comprar o primeiro tanque. Cada morte deixou um registro neste guia. Cada erro virou regra. Isso é o oposto da indiferença.
+      <br><br>
+      Se quiser parar, é uma decisão válida e não tem nada de errado nisso. Se quiser continuar mais devagar, também é válido. Mas não carregue as perdas como prova de que você é mau — porque não é. Carregue-as como o custo honesto de aprender a cuidar de algo que não tem voz para reclamar e não tem escolha além de confiar em você.
+    </div>
+    <div class="filo-reef-q" style="border-color:rgba(192,57,43,.3);background:rgba(192,57,43,.06);color:#e88">A dor que você sente hoje é proporcional ao cuidado que você tem. Ela não te condena — te define.</div>
+  </div>
+
 </section>
 
 <!-- CALCULADORAS REEF -->
@@ -4558,6 +4825,117 @@
 
     <div class="changelog-row">
       <div class="changelog-cell">
+        <div class="changelog-date">27/06/2026</div>
+        <div style="font-size:10px;color:#e88;margin-top:2px">v3.2</div>
+      </div>
+      <div class="changelog-cell"><span class="changelog-type" style="background:#c0392b;color:#fff;padding:2px 8px;border-radius:4px;font-size:10px;font-weight:700">CRISE</span></div>
+      <div class="changelog-cell" style="font-size:13px;line-height:1.7">
+        <strong style="color:#e88">🔴 Casal Ocellaris Snowflake morto — spike de amônia.</strong> Menos de 24h após a introdução, o primeiro Ocellaris foi encontrado morto de madrugada. O segundo não resistiu horas depois. Causa: introdução simultânea de 3 peixes sobrecarregou o biofiltro jovem → amônia tóxica → colapso noturno (O₂ baixo). TPA emergencial 30L + Prime ~2mL. Breno (Blênio Verde) sobreviveu, quase imóvel, em monitoramento. Da euforia de 26/06 ao luto de 27/06 — da felicidade de ontem à tristeza de hoje. Erro #03 registrado.
+      </div>
+    </div>
+
+    <div class="changelog-row">
+      <div class="changelog-cell">
+        <div class="changelog-date">26/06/2026</div>
+        <div style="font-size:10px;color:var(--teal-bright);margin-top:2px">v3.1</div>
+      </div>
+      <div class="changelog-cell"><span class="changelog-type cl-added">FAUNA</span></div>
+      <div class="changelog-cell" style="font-size:13px;line-height:1.7">
+        <strong>🐟 Primeiros peixes — Breno (Blênio Verde) + casal Ocellaris Snowflake.</strong> Entrou o Blênio Verde batizado de <strong>Breno</strong> e um casal de Amphiprion ocellaris var. Snowflake. <strong>Incidente Breno:</strong> durante a aclimatação ele se assustou, bateu na superfície e caiu ~0,5m atrás do tanque — ficou ~1 min fora d'água. Resgatado vivo e reativo (blênios são intertidais, toleram breve exposição ao ar). Lição registrada: cobrir o tanque antes de qualquer introdução de peixe. Protocolo pós-incidente: luz apagada, sem alimentação no D0. A partir do D+1: artêmia FD.
+      </div>
+    </div>
+
+    <div class="changelog-row">
+      <div class="changelog-cell">
+        <div class="changelog-date">22/06/2026</div>
+        <div style="font-size:10px;color:var(--teal-bright);margin-top:2px">v3.0</div>
+      </div>
+      <div class="changelog-cell"><span class="changelog-type cl-added">RECURSO</span></div>
+      <div class="changelog-cell" style="font-size:13px;line-height:1.7">
+        <strong>🔍 Busca no guia + anêmona reconciliada.</strong> Adicionada lupa de busca (canto superior direito, ou tecla <code>/</code>) que varre todas as seções, inclusive ocultas. E a anêmona voltou ao plano: <strong>Lemon BTA (Entacmaea quadricolor) planejada para ~8 meses</strong> de maturação (não em nano jovem) — card dos palhaços atualizado.
+      </div>
+    </div>
+
+    <div class="changelog-row">
+      <div class="changelog-cell">
+        <div class="changelog-date">22/06/2026</div>
+        <div style="font-size:10px;color:var(--teal-bright);margin-top:2px">v2.9</div>
+      </div>
+      <div class="changelog-cell"><span class="changelog-type cl-added">PADRÃO</span></div>
+      <div class="changelog-cell" style="font-size:13px;line-height:1.7">
+        <strong>Cards de fauna padronizados:</strong> todas as fichas (CUC, Watchman, Pistol, Neon, Softs, LPS, Palhaços) ganharam linhas de <strong>Parâmetros + Vida</strong> (Comportamento já estava). Também corrigido o card dos palhaços: <strong>sem anêmona</strong> (decisão 21/06 — não recomendada em nano). Padrão a aplicar em toda fauna nova.
+      </div>
+    </div>
+
+    <div class="changelog-row">
+      <div class="changelog-cell">
+        <div class="changelog-date">21/06/2026</div>
+        <div style="font-size:10px;color:var(--teal-bright);margin-top:2px">v2.8</div>
+      </div>
+      <div class="changelog-cell"><span class="changelog-type cl-added">ROTINA</span></div>
+      <div class="changelog-cell" style="font-size:13px;line-height:1.7">
+        <strong>TPA semanal padronizada em 10L (~18%):</strong> antes o guia trazia 6–7L (10%). Definido 10L como padrão — cai no intervalo ideal de nano reef (10–20%) e segura melhor o nitrato/fosfato quando os peixes entrarem. Três linhas de manutenção atualizadas. Sempre com temperatura e densidade (1.025–1.026) igualadas.
+      </div>
+    </div>
+
+    <div class="changelog-row">
+      <div class="changelog-cell">
+        <div class="changelog-date">21/06/2026</div>
+        <div style="font-size:10px;color:var(--teal-bright);margin-top:2px">v2.7</div>
+      </div>
+      <div class="changelog-cell"><span class="changelog-type cl-added">PARÂMETROS</span></div>
+      <div class="changelog-cell" style="font-size:13px;line-height:1.7">
+        <strong>Parâmetros confirmados + readiness + decisão do sal:</strong> medições 21/06 — <strong>salinidade 1.026, NH₃/NO₂/NO₃ = 0</strong> (ciclo firme). Ambiente liberado para os 2 palhaços e o Camarão Limpador (introdução gradual, palhaços primeiro). <strong>Sal:</strong> decisão de <strong>manter o VeroSal Peixes durante a fase peixe-only/CUC</strong> e trocar pro Ocean Tech Reef só ~3-4 meses à frente, junto com os corais — correto, porque sem coral não há consumo de Ca/KH (linhas que diziam "trocar nas próximas TPAs" reconciliadas). Reforço: camarão exige <strong>aclimatação por gotejamento longa (1,5–2h)</strong> — é o que mais importa pra sobrevivência dele, não o sal.
+      </div>
+    </div>
+
+    <div class="changelog-row">
+      <div class="changelog-cell">
+        <div class="changelog-date">21/06/2026</div>
+        <div style="font-size:10px;color:var(--teal-bright);margin-top:2px">v2.6</div>
+      </div>
+      <div class="changelog-cell"><span class="changelog-type cl-added">AJUSTE</span></div>
+      <div class="changelog-cell" style="font-size:13px;line-height:1.7">
+        <strong>Clown Goby trocado por Neon Goby</strong> no plano de fauna. A loja tem o Neon Goby (Elacatinus — azul <em>oceanops</em> / amarelo <em>figaro</em> nativo do BR) por <strong>R$89</strong>, contra R$189 do Clown Goby. Vantagem dupla: mais barato E funcional — Neon Goby é <strong>peixe-limpador</strong> (tira parasita dos outros peixes, bom contra ich nos palhaços), enquanto o Clown Goby era só ornamental. Já estava no plano original (Fase 2). Convive bem com o Cleaner Shrimp. <strong>Pode ser 1 ou 2</strong> — por serem minúsculos (~5cm) o bioload é irrelevante (2 somam menos resíduo que 1 palhaço); 2 da mesma cor, comprados juntos, podem formar casal limpador.
+      </div>
+    </div>
+
+    <div class="changelog-row" style="background:rgba(0,200,180,.05)">
+      <div class="changelog-cell">
+        <div class="changelog-date">21/06/2026</div>
+        <div style="font-size:10px;color:var(--teal-bright);margin-top:2px">v2.5</div>
+      </div>
+      <div class="changelog-cell"><span class="changelog-type cl-added">PLANO</span></div>
+      <div class="changelog-cell" style="font-size:13px;line-height:1.7">
+        <strong>Plano de fauna definido:</strong> casal de palhaços (centro) + Blênio Bicolor + Goby Yellow + Cleaner Shrimp + Peppermint Shrimp. <strong>Azure Damsel descartado</strong> (mesma família dos palhaços → briga) e <strong>Camarão Bailarino trocado por Peppermint</strong> (reef-safe + come Aiptasia). São 4 peixes em 64L — acima do "2 peixes" conservador, viável só com husbandry rigorosa (skimmer 24/7, TPA semanal 15–20%, alimentação contida). Registrado: filtração YBF-500 + Matrix, reforço de Stability na semana de cada entrada (ajuda só o lado da amônia, não o nitrato), introdução gradual. <strong>Corais:</strong> ~4 meses depois (≈out/2026), ~2 mudas/mês, moles antes de LPS, sem SPS. Caixa "Plano de fauna definido" adicionada na seção Fauna.
+      </div>
+    </div>
+
+    <div class="changelog-row">
+      <div class="changelog-cell">
+        <div class="changelog-date">21/06/2026</div>
+        <div style="font-size:10px;color:var(--teal-bright);margin-top:2px">v2.4</div>
+      </div>
+      <div class="changelog-cell"><span class="changelog-type cl-added">CORRIGIDO</span></div>
+      <div class="changelog-cell" style="font-size:13px;line-height:1.7">
+        <strong>Frequência de alimentação dos peixes corrigida:</strong> a tabela marcava Gobio só 2×/semana (seg/qui) — pouco para peixe pequeno de reef. Ajustado para <strong>1×/dia</strong> (diário nas primeiras semanas após introdução, podendo afrouxar depois; nunca só 2×/semana). Nota adicionada explicando porção (some em 1–2 min) e que o Camarão Pistol quase não precisa de dose direta (simbiose com o Goby).
+      </div>
+    </div>
+
+    <div class="changelog-row" style="background:rgba(0,200,180,.05)">
+      <div class="changelog-cell">
+        <div class="changelog-date">20/06/2026</div>
+        <div style="font-size:10px;color:var(--teal-bright);margin-top:2px">v2.3</div>
+      </div>
+      <div class="changelog-cell"><span class="changelog-type cl-added">ADICIONADO</span></div>
+      <div class="changelog-cell" style="font-size:13px;line-height:1.7">
+        <strong>Ciclo fechado + 1ª equipe de limpeza (CUC):</strong> introduzidos <strong>4 Turbos + 4 Paguros</strong> (ermitões) em 20/06, com a macroalga Atomic Broccoli já presente. Status atualizado de "ciclagem 2ª semana" para "ciclado · CUC introduzida".<br>
+        <strong>Nova subseção em Alimentação — "Fauna atual (CUC)":</strong> protocolo da fase pós-ciclagem — alimentar o mínimo (diatomáceas alimentam os Turbos; complementar paguros 1–2×/semana com nori/pellet), jogar conchas vazias para os ermitões não atacarem os caramujos, e remover sobras (tanque jovem sem peixe — cada migalha vira nutriente). Macroalga não se alimenta (só luz).
+      </div>
+    </div>
+
+    <div class="changelog-row">
+      <div class="changelog-cell">
         <div class="changelog-date">12/06/2026</div>
         <div style="font-size:10px;color:var(--teal-bright);margin-top:2px">v2.1</div>
       </div>
@@ -4745,6 +5123,32 @@
     </div>
     <div class="erro-licao">
       <b>Regra derivada:</b> ao comprar sal para reef, verificar explicitamente na embalagem: Ca &gt; 420 mg/L e KH/ALK &gt; 8 dKH nos parâmetros misturados. Sais certificados para reef: Ocean Tech Reef Salt, Red Sea Coral Pro, Tropic Marin Pro-Reef. O plano é esgotar o VeroSal na fase peixe-only e substituir pelo Ocean Tech Reef Salt antes de qualquer coral.
+    </div>
+  </div>
+
+  <div class="erro-card">
+    <div class="erro-header">
+      <div class="erro-numero">03</div>
+      <div>
+        <div class="erro-titulo">Introdução simultânea de 3 peixes em nano com biofiltro jovem · perda do casal Ocellaris Snowflake</div>
+        <div class="erro-data">26–27/06/2026 · Reef 64L</div>
+      </div>
+    </div>
+    <div class="erro-body">
+      Em 26/06 foram introduzidos <strong>3 peixes no mesmo dia</strong>: Breno (Blênio Verde) + casal Ocellaris Snowflake. O tanque tinha apenas 6 dias de CUC e o biofiltro ainda estava em maturação — colônia bacteriana insuficiente para absorver o salto de bioload.<br><br>
+      O Blênio ainda passou pelo trauma de cair fora do tanque (~1 min fora d'água) no mesmo dia, perturbando ainda mais a água. Na madrugada de 27/06, o primeiro Ocellaris foi encontrado morto. O segundo ainda nadava mas em colapso — morreu horas depois. <strong>Amônia tóxica detectada</strong>. Breno sobreviveu por ser intertidal e mais resistente à hipóxia.<br><br>
+      <strong>Fator agravante — nori no prendedor:</strong> havia um filete de nori no prendedor dentro do tanque. Nori não consumida em nano reef <strong>decompõe rapidamente</strong> e libera amônia em quantidade desproporcional ao volume de 64L. Combinada ao bioload de 3 peixes novos e ao biofiltro jovem, a decomposição provavelmente acelerou o spike de amônia muito além do esperado. André observou que "nunca poderia imaginar que os parâmetros se moveriam tão rápido" — exatamente porque em nano reef qualquer fonte orgânica não planejada tem impacto imediato e severo.<br><br>
+      <strong>O mecanismo:</strong> à noite o O₂ cai (sem fotossíntese, algas e bactérias só consomem) e o pH cai junto. Peixes que estavam no limite durante o dia não têm reserva para aguentar o vale noturno. Os palhaços — mais sensíveis e recém-transportados — não resistiram. O aquarista dormia e não pôde intervir ao primeiro sinal de comportamento atípico.<br><br>
+      <strong>Resposta de emergência (27/06):</strong> TPA de 30L (46% do volume), reposição em lotes de 10L, Prime ~2mL dosado. O peixe morto foi removido imediatamente para não agravar a amônia.
+    </div>
+    <div class="erro-licao">
+      <b>Regras derivadas:</b><br>
+      1. <strong>Um peixe por vez</strong> em nano reef — aguardar 3–4 semanas antes da próxima introdução.<br>
+      2. <strong>Remover nori não consumida em até 30–60 min</strong> — em 64L, alga orgânica decompondo é fonte de amônia tão relevante quanto o bioload dos peixes. Nunca deixar nori de um dia para o outro no tanque.<br>
+      3. <strong>Prime na prateleira, sempre</strong> — é o remédio de emergência que se aplica antes de qualquer outra ação. TPA dilui; Prime neutraliza enquanto a TPA é preparada.<br>
+      4. <strong>Medir NH₃ nas primeiras 48h</strong> após qualquer introdução de peixe — o pico crítico acontece nessa janela.<br>
+      5. <strong>Crises acontecem à noite</strong> — o peixe que parecia ok ao dormir pode não existir ao acordar. É o momento de maior queda de O₂ e pH. Peixe novo estressado + noite = combinação de risco máximo.<br>
+      6. <strong>Prime + kit Nessler = falso positivo</strong> — kits de amônia à base de Nessler (como o Labcon) dão leitura elevada por 24–48h após dosagem de Prime. Usar o NO₂ como árbitro real: NO₂=0 significa que o biofiltro está processando e a leitura de NH₃ provavelmente é artefato. Se NO₂ subir, a amônia é real.
     </div>
   </div>
 
@@ -5190,6 +5594,36 @@ function mrInit(){mrCalcSal();mrCalcTPA();mrCalcSalC();mrCalcAFR();mrCalcEnrich(
 </script>
 
 <script src="../assets/padrao.js"></script>
+<!-- 🔍 BUSCA NO GUIA (injetado 22/06) -->
+<div id="gsWrap">
+  <button id="gsBtn" title="Buscar no guia (tecla /)" onclick="gsToggle()">🔍</button>
+  <div id="gsPanel">
+    <input id="gsInput" type="text" placeholder="Buscar no guia…" autocomplete="off" oninput="gsSearch(this.value)" onkeydown="if(event.key==='Escape'){gsToggle()}">
+    <div id="gsResults"></div>
+  </div>
+</div>
+<style>
+#gsWrap{position:fixed;top:14px;right:14px;z-index:99999;font-family:system-ui,sans-serif}
+#gsBtn{width:42px;height:42px;border-radius:50%;border:none;cursor:pointer;font-size:18px;background:#0e7c6b;color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.45)}
+#gsBtn:hover{background:#13a18b}
+#gsPanel{display:none;position:absolute;top:50px;right:0;width:min(360px,86vw);background:#0d1620;border:1px solid #1e5e54;border-radius:12px;padding:10px;box-shadow:0 8px 30px rgba(0,0,0,.55)}
+#gsInput{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:8px;border:1px solid #2a4a45;background:#0a1118;color:#e8f3f0;font-size:14px;outline:none}
+#gsResults{max-height:60vh;overflow:auto;margin-top:8px}
+.gs-item{padding:8px 10px;border-radius:8px;cursor:pointer;border-bottom:1px solid rgba(255,255,255,.05)}
+.gs-item:hover{background:rgba(0,200,180,.14)}
+.gs-item strong{display:block;color:#4fd6c0;font-size:12.5px;margin-bottom:2px}
+.gs-item span{display:block;color:rgba(255,255,255,.6);font-size:11.5px;line-height:1.4}
+.gs-empty{padding:10px;color:rgba(255,255,255,.5);font-size:13px;text-align:center}
+@media print{#gsWrap{display:none}}
+</style>
+<script>
+function gsToggle(){var p=document.getElementById('gsPanel');var o=p.style.display==='block';p.style.display=o?'none':'block';if(!o){document.getElementById('gsInput').focus();}else{document.getElementById('gsInput').value='';document.getElementById('gsResults').innerHTML='';}}
+function gsTitle(s){var h=s.querySelector('.section-title,h2,h3,.pd-status-title,.section-label');var t=h?h.textContent:(s.id||'seção');return t.replace(/\s+/g,' ').trim().slice(0,55);}
+function gsEsc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function gsSearch(q){var r=document.getElementById('gsResults');r.innerHTML='';q=(q||'').trim().toLowerCase();if(q.length<2)return;var secs=document.querySelectorAll('.section,.hero');var n=0;secs.forEach(function(s){var raw=s.textContent.replace(/\s+/g,' ');var i=raw.toLowerCase().indexOf(q);if(i>=0){n++;var snip=raw.slice(Math.max(0,i-28),i+52);var it=document.createElement('div');it.className='gs-item';it.innerHTML='<strong>'+gsEsc(gsTitle(s))+'</strong><span>…'+gsEsc(snip)+'…</span>';it.onclick=function(){gsGo(s.id,q);};r.appendChild(it);}});if(n===0)r.innerHTML='<div class="gs-empty">Nada encontrado</div>';}
+function gsGo(id,q){if(typeof show==='function'&&id){try{show(id);}catch(e){}}document.getElementById('gsPanel').style.display='none';setTimeout(function(){var s=document.getElementById(id);if(!s)return;var t=s;var all=s.querySelectorAll('li,p,td,div,span,strong,h3');for(var k=0;k<all.length;k++){var el=all[k];if(el.children.length<=2&&el.textContent.toLowerCase().indexOf(q)>=0){t=el;break;}}t.scrollIntoView({behavior:'smooth',block:'center'});var old=t.style.backgroundColor;t.style.transition='background-color .35s';t.style.backgroundColor='rgba(255,214,0,.35)';setTimeout(function(){t.style.backgroundColor=old||'';},1900);},140);}
+document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();var p=document.getElementById('gsPanel');if(p.style.display!=='block'){gsToggle();}else{document.getElementById('gsInput').focus();}}});
+</script>
 </body>
 
 </html>

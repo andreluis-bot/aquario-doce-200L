@@ -1,0 +1,108 @@
+# Projeto: Aquário Amazônico 200L — Planted Freshwater
+
+## Sobre o projeto
+Aquário plantado estilo Amazon Valley, low-tech, 200L com sump lateral.
+Proprietário: André Luis, Botucatu SP.
+
+## Equipamentos
+- Bomba: Oceantech XT 1600
+- Aquecedor: Oceantech X-6
+- Mídia biológica: Seachem Matrix
+- Iluminação: 2× NewPet NPW33009 24W — **(desde 24/06)** fotoperíodo definido 6h, 10:50→~16:50, full spectrum 80%, rampa de entrada/saída (platô efetivo ~4–4,5h). Antes: ciclo 24h em rampa 06:00–23:00 (~8h efetivas). A NewPet tem modo de fotoperíodo configurável (duração+intensidade+espectro), mais capaz do que se documentava
+
+## Status atual
+29/06/2026: 1 morte de causa e ESPÉCIE DESCONHECIDAS — corpo já cheirando mal e
+esbranquiçado (morte não recente, decomposição avançada). André suspeitou de Garra
+mas não conseguiu identificar. Hipótese forte: Rodóstomo do colapso de 24/06 sem
+corpo encontrado na época, só agora aparecido em decomposição. Se for Garra, cai 4→3.
+RECONFERIR contagem de Garra (eram 4). Protocolo: TPA de precaução + checar NH₃/NO₂.
+
+24/06/2026: 🔴 COLAPSO TOTAL DO CARDUME DE RODÓSTOMO (~36 → 0, sem sobreviventes).
+Em 23/06 o sump foi desmontado por INTEIRO (mexeu nas mídias biológicas + revolveu
+sedimento; Perlon removido em definitivo). Em 24/06 o cardume caiu inteiro em cascata
+(espasmos, ofego). TPA de emergência 45L; amostra "não acusou nada" exceto leve subida
+de amônia total (NH₃ tóxica normal). NÃO foi choque elétrico (seletivo por espécie) nem
+amônia. CAUSA Nº1: perturbação do biofiltro + queda de O₂/H₂S do detrito revolvido, num
+cardume acima de 145L (Rodóstomo = "canário" de O₂). CAUSA Nº2 (agravante): Carbon
+Mbreda/glutaraldeído — agente redutor que consome O₂, com relatos de morte de peixe
+(pesquisado 24/06); dose baixa não foi gatilho isolado, mas foi gota d'água sobre a
+hipóxia. Demais fauna intacta. Registrado em aquario_guia.html "Erros de Manejo" #05 e
+#06 + aviso vermelho na seção Carbon. Remover Perlon foi válido; o erro foi desmontar
+tudo de uma vez E dosar Carbon em tanque sem folga de O₂. Protocolo p/ fauna restante:
+aeração máxima · Prime/Stability · TPAs pequenas diárias · NÃO dosar Carbon agora.
+- 23/06/2026: morreu o Ramirezi Electric Blue/azul (mesmo quadro do anterior, por
+  perseguição do Ouro Véu). Restam 2 ramirezi: Ouro Véu (agressor) + 1 EB sobrevivente
+  já estressado. André DECIDIU NÃO COMPRAR MAIS a espécie (território-agressiva).
+  Recomendação: remover o Ouro para salvar o EB.
+- 20/06/2026: reforço do cardume — +10 rummynose entraram no 200L (28 → 38).
+Isso ULTRAPASSA o limite de 145L que o guia (`aquario_guia.html`) definia como
+"FECHADO". Monitorar bioload de perto (amônia/nitrito, TPAs mais rigorosas).
+- 20/06/2026: 3 folhas de catappa (amendoeira/"castanheira") adicionadas —
+  água em blackwater (taninos). Catappa estava "em trânsito" nos logs anteriores.
+- 21/06/2026: início do protocolo Carbon Mbreda por alga peteca (alga verde em
+  tufo). Ver aquario_guia.html, seção "Protocolo Carbon Mbreda" (Dia 1 = dose de
+  carga 14,5ml no sump). Cuidado com fauna sensível (Kuhli, Oto, Garra).
+
+## Fauna atual (~30 animais)
+- 0 Tetra Rodóstomo / Rummynose — CARDUME EXTINTO. Colapso total em 24/06 (~36 → 0,
+  sem sobreviventes). Possível reposição futura: +15 Rummynose quando André se recuperar
+  emocionalmente da perda.
+  Causa nº1: desmontagem total do sump (biofiltro + detrito/H₂S + O₂). Causa nº2
+  agravante: Carbon Mbreda/glutaraldeído (agente redutor que consome O₂; há relatos de
+  morte de peixe com o produto, inclusive em dose recomendada — pesquisado 24/06). Dose
+  baixa (carga 14,5ml + pontuais 5ml) não foi gatilho isolado, mas foi provável gota
+  d'água sobre a hipóxia. Regra: nunca dosar Carbon com tanque em crise de O₂.
+- 6 Cory Schwartzi (Corydoras schwartzi)
+- 2 Ramirezi (Ouro Véu + 1 Electric Blue) — Koi morto (anterior), EB/azul morto 23/06;
+  Ouro é agressor ativo, EB sobrevivente já estressado. Espécie descontinuada.
+- 3 Escalares (1 Koi Marble original + 2 médios novos — 26/06)
+- 1 Papagaio Azul (26/06)
+- 1 SAE (Siamese Algae Eater)
+- 1 Ancistrus
+- 3–4 Garra (1 morte 29/06 de identidade incerta — reconferir; pode ser Rodóstomo antigo)
+- 3 Kuhli Loach
+- 6 Otocinclus
+- 5 Neritina
+- 1 Characidium fasciatum ("mocinha") — adicionado 22/06 (André comprou 2: 1 aqui,
+  1 no 72L). Decisão apesar do bioload acima de 145L e fundo lotado; vigiar alimentação.
+
+## Protocolo de mortes
+Qualquer morte → TPA de precaução (ex.: 30L em 16/06), independente dos índices.
+
+## Lembretes automáticos
+
+### Routines LOCAIS (Claude Code scheduled-tasks, criadas 24/06) — ATIVAS
+Disparam enquanto o app Claude Code estiver aberto (se fechado na hora, rodam no
+próximo lançamento); avisam na sessão. Gerenciar na seção "Scheduled" da sidebar
+ou em /home/andre/.claude/scheduled-tasks/.
+- `fert-mbreda-200l-semanal` — quinta 08:00 (cron `0 8 * * 4`), início 25/06.
+  Dose 200L: Micro 7ml + Fe²⁺ 7ml; Macro/NPK só se folha amarelar. 72L em espera.
+- `carbon-mbreda-200l-diario` — diário 08:00 (cron `0 8 * * *`), início 25/06.
+  Manutenção 7,3ml no sump; auto-avisa para DESATIVAR após 20/07 (fim do protocolo).
+
+### Routines antigas na NUVEM claude.ai (criadas 20/06) — SUPERSEDIDAS
+Entrega por notificação claude.ai. Foram substituídas pelas locais acima — André
+deve DESATIVÁ-LAS em https://claude.ai/code/routines para não receber em dobro.
+- Carbon Mbreda diário 08:00 — trig_01Nje23zMf5Y1S5ApCwpBzVa (protocolo 21/06–20/07).
+- Fertilizante Mbreda terças 08:00 — trig_01HQ64mCZkMJBiS1irhVcdVE.
+
+NOTA dose: a manutenção do Carbon 200L é **7,3ml** (vol÷20); os 5ml são a dose
+PONTUAL (seringa nos tufos). Não confundir. Nunca pré-misturar Carbon com fert.
+
+## Flora
+Pedido Flora Aquática RJ (18 itens), incluindo:
+- Cryptocoryne wendtii Tropica
+- Java Fern (variações)
+- Anubias (variações)
+- Nymphaea
+- Musgo Java
+- Outras espécies amazônicas
+
+## Arquivos relevantes
+- `aquario_guia.html` — guia completo v5.0 (referência principal)
+- `../linha-do-tempo.html` — timeline do projeto
+- `../reef-64L/` — subpasta com projeto separado (Reef Nano 64L)
+
+## Atenção
+- Tampa de segurança obrigatória: 3 gatos (Sushi, Luna — Maine Coon; Yuki — Ragdoll)
+- Caretaker guide incluído no guia para ausências de até 20 dias (irmão do André)

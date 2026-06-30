@@ -3,6 +3,8 @@ node_modules/
 
 # Backups e arquivos temporários
 *.BACKUP_*.html
+*backup*.html
+*_backup.html
 *.bak
 *.backup
 backup_*/
