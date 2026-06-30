@@ -5,19 +5,25 @@ Aquário plantado estilo Nature Aquarium, High Tech, 72 litros.
 Dimensões: 60x30x40cm. Peixes são coadjuvantes — o foco é a flora.
 Proprietário: André Luis, Botucatu SP.
 
-## Status atual (29/06/2026)
-Fauna atualizada. Cardinals e Betta sobreviveram à renovação de 26/06.
-29/06: 1 morte de causa desconhecida e ESPÉCIE INCERTA — corpo já esbranquiçado
-e cercado de alga (morte não recente). André suspeitou de Otocinclus, mas pelo
-tamanho pode ser um Tetra Cardinal morto há mais tempo, só agora localizado.
-RECONFERIR contagem de Oto (6) e Cardinal (2) para saber qual espécie perdeu 1.
-✓ TPA de precaução de 10L feita (com Prime) + checar amônia/nitrito (corpo em decomposição polui).
+## Status atual (30/06/2026)
+30/06: PERDA DE 2 OTOCINCLUS — 1 confirmado mais cedo (29/06, corpo esbranquiçado),
++1 encontrado morto também em 30/06. Contagem cai de 6 → 4 Oto.
+✓ TPA de precaução de 10L feita (com Prime) + checar amônia/nitrito.
+
+CO₂ DESLIGADO em 30/06 — ficará desligado por 3–4 dias (até ~03–04/07).
+Objetivo: entender o drop checker, que registra VERDE-CLARO mesmo após 36h com
+CO₂ desligado. Isso não deveria acontecer — possíveis causas a investigar:
+  · Reagente do drop checker saturado/vencido (troca de fluido como primeiro teste)
+  · Fotossíntese intensa das plantas produzindo CO₂ suficiente para manter o pH baixo
+  · Vazamento mínimo no sistema de CO₂ mesmo com solenóide fechada
+  · Referência errada de cor (comparar com pH do tanque por kit colorimétrico)
+Resto da fauna OK — Betta, Neon, Cardinals e Cory sem sinais de estresse.
 
 **Fauna atual:**
 - 10 Tetra Neon
-- 1–2 Tetra Cardinal (de 20 iniciais — pode ter caído p/ 1 se a morte de 29/06 for Cardinal)
+- 1–2 Tetra Cardinal (de 20 iniciais — a confirmar contagem exata)
 - 1 Betta splendens ♂ vermelho
-- 5–6 Otocinclus (de 6 — pode ter caído p/ 5 se a morte de 29/06 for Oto)
+- 4 Otocinclus (de 6 — 2 perdas em 30/06)
 - 7–9 Corydoras nattereri (de 12 iniciais — a confirmar contagem exata)
 
 ## Histórico relevante (24/06/2026)
