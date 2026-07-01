@@ -5328,11 +5328,11 @@
       </div>
       <div class="calc72-row">
         <span class="calc72-label">Volume sistema (L):</span>
-        <input class="calc72-input" type="number" id="s72-vol" value="72" min="10" max="100" oninput="calc72Stab()">
+        <input class="calc72-input" type="number" id="s72-vol" value="54" min="10" max="100" oninput="calc72Stab()">
       </div>
       <div class="calc72-row">
         <span class="calc72-label">Dose:</span>
-        <span class="calc72-result" id="s72-result">4.5</span>
+        <span class="calc72-result" id="s72-result">3.4</span>
         <span style="font-size:11px;color:rgba(255,255,255,.4);margin-left:2px">ml</span>
       </div>
       <div class="calc72-note" id="s72-note">Adicionar no fluxo do filtro (Seachem Tidal 35), nunca diretamente sobre plantas.</div>
@@ -5557,7 +5557,7 @@
   }
   function calc72Stab(){
     var fase=document.getElementById('s72-fase')?document.getElementById('s72-fase').value:'semana1';
-    var vol=parseFloat(document.getElementById('s72-vol')?document.getElementById('s72-vol').value:72)||72;
+    var vol=parseFloat(document.getElementById('s72-vol')?document.getElementById('s72-vol').value:54)||54;
     var ml,note;
     if(fase==='inicio'){ml=(vol/40*5);note='Dia 1: dose completa. Adicionar no fluxo do filtro.';}
     else if(fase==='semana1'){ml=(vol/40*2.5);note='Semana 1: dose diária durante ciclagem.';}
