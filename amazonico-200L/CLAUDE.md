@@ -11,6 +11,13 @@ Proprietário: André Luis, Botucatu SP.
 - Iluminação: 2× NewPet NPW33009 24W — **(desde 24/06)** fotoperíodo definido 6h, 10:50→~16:50, full spectrum 80%, rampa de entrada/saída (platô efetivo ~4–4,5h). Antes: ciclo 24h em rampa 06:00–23:00 (~8h efetivas). A NewPet tem modo de fotoperíodo configurável (duração+intensidade+espectro), mais capaz do que se documentava
 
 ## Status atual
+01/07/2026: 🔴 MORTO o Ramirezi Electric Blue sobrevivente por agressão crônica do
+Ouro Véu. Em 30/06 André viu o EB sendo perseguido; em 01/07 sumiu → desligou a bomba,
+procurou e achou morto. Suspeita: adoeceu por estresse. Correção de hipótese: achava que
+o EB fosse fêmea formando par com o Ouro — era macho (rivalidade territorial, não pareamento).
+Resta 1 Ramirezi (só Ouro Véu). Ambos EB (23/06 e 01/07) + Koi mortos pela mesma causa.
+Espécie descontinuada. Protocolo: TPA de precaução + conferir NH₃/NO₂.
+
 29/06/2026: 1 morte de causa e ESPÉCIE DESCONHECIDAS — corpo já cheirando mal e
 esbranquiçado (morte não recente, decomposição avançada). André suspeitou de Garra
 mas não conseguiu identificar. Hipótese forte: Rodóstomo do colapso de 24/06 sem
@@ -33,7 +40,8 @@ aeração máxima · Prime/Stability · TPAs pequenas diárias · NÃO dosar Car
 - 23/06/2026: morreu o Ramirezi Electric Blue/azul (mesmo quadro do anterior, por
   perseguição do Ouro Véu). Restam 2 ramirezi: Ouro Véu (agressor) + 1 EB sobrevivente
   já estressado. André DECIDIU NÃO COMPRAR MAIS a espécie (território-agressiva).
-  Recomendação: remover o Ouro para salvar o EB.
+  Recomendação: remover o Ouro para salvar o EB. → Tarde demais: o EB sobrevivente
+  também morreu em 01/07; resta só o Ouro Véu.
 - 20/06/2026: reforço do cardume — +10 rummynose entraram no 200L (28 → 38).
 Isso ULTRAPASSA o limite de 145L que o guia (`aquario_guia.html`) definia como
 "FECHADO". Monitorar bioload de perto (amônia/nitrito, TPAs mais rigorosas).
@@ -53,8 +61,8 @@ Isso ULTRAPASSA o limite de 145L que o guia (`aquario_guia.html`) definia como
   baixa (carga 14,5ml + pontuais 5ml) não foi gatilho isolado, mas foi provável gota
   d'água sobre a hipóxia. Regra: nunca dosar Carbon com tanque em crise de O₂.
 - 6 Cory Schwartzi (Corydoras schwartzi)
-- 2 Ramirezi (Ouro Véu + 1 Electric Blue) — Koi morto (anterior), EB/azul morto 23/06;
-  Ouro é agressor ativo, EB sobrevivente já estressado. Espécie descontinuada.
+- 1 Ramirezi (só Ouro Véu) — Koi morto (anterior) e AMBOS Electric Blue mortos por
+  agressão do Ouro (1º EB 23/06; EB sobrevivente 01/07). Ouro é o agressor. Espécie descontinuada.
 - 3 Escalares (1 Koi Marble original + 2 médios novos — 26/06)
 - 1 Papagaio Azul (26/06)
 - 1 SAE (Siamese Algae Eater)
