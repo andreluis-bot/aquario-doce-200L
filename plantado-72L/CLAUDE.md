@@ -31,6 +31,11 @@ Resto da fauna OK — Betta, Neon, Cardinals e Cory sem sinais de estresse.
 - 1 Ram boliviano (o sobrevivente da morte de 24/06 — vivo)
 - 1 Characidium "mocinha" (22/06)
 
+## Temperatura-alvo
+24,7–25,3°C — baixada DE PROPÓSITO para (1) acomodar os Tetra Neon (preferem mais fresco
+que o Cardinal) e (2) responder à mortandade dos tetras; a fauna melhorou na faixa mais fria.
+Bônus: água fria segura mais O₂ (relevante no canister fechado com CO₂). Não é improviso.
+
 ## Histórico relevante (24/06/2026)
 - 1 dos 2 Ram bolivianos ♀ morreu 24/06 por provável problema individual (brânquia/lote fraco).
   PADRÃO: ciclídeos anões morrem (Ram aqui, Ramirezi no 200L), tetras/córidoras resistem.
