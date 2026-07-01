@@ -21,7 +21,7 @@ Resto da fauna OK — Betta, Neon, Cardinals e Cory sem sinais de estresse.
 
 **Fauna atual (completa — residentes antigos + adições de 26/06):**
 - 10 Tetra Neon (26/06)
-- 1–2 Tetra Cardinal (de 20 iniciais — a confirmar contagem exata)
+- 2 Tetra Cardinal (de 20 iniciais)
 - 1 Betta splendens ♂ vermelho
 - 4 Otocinclus (de 6 — 2 perdas em 30/06)
 - ~7–8 Corydoras nattereri (26/06 — difícil contar)
