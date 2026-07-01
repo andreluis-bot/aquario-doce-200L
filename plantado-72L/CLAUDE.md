@@ -24,11 +24,11 @@ Resto da fauna OK — Betta, Neon, Cardinals e Cory sem sinais de estresse.
 - 1–2 Tetra Cardinal (de 20 iniciais — a confirmar contagem exata)
 - 1 Betta splendens ♂ vermelho
 - 4 Otocinclus (de 6 — 2 perdas em 30/06)
-- Corydoras nattereri (26/06 — contagem a confirmar, ~6)
+- ~7–8 Corydoras nattereri (26/06 — difícil contar)
 - Corydoras hastatus (residente antigo — a recontar)
 - 3 Kuhli Loach
 - 2 Hanshor
-- 1 Ram boliviano (sobrou 1 após a morte de 24/06)
+- 1 Ram boliviano (o sobrevivente da morte de 24/06 — vivo)
 - 1 Characidium "mocinha" (22/06)
 
 ## Histórico relevante (24/06/2026)
