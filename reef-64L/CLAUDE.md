@@ -82,7 +82,7 @@ Progressão planejada de sal, alinhada à fase do tanque:
 1. **VeroSal/Veromar Peixes** (atual) — fase peixe-only/CUC. Sem coral consumindo Ca/KH;
    sal de peixe basta e é econômico. Sair dele agora.
 2. **Ocean Tech Reef Active** — pacote 6,7kg. Fase de transição: sobe os parâmetros
-   (Mg ~1400, Ca ~430–450, KH 8–9) para a faixa reef e traz cultura bacteriana
+   (Ca 420–440, KH 8–9, Mg 1300–1350) para a faixa-alvo e traz cultura bacteriana
    (reforça biofiltro pós-crise). Objetivo: SUBIR parâmetros.
 3. **Tropic Marin** — quando o Ocean Tech acabar, migrar via TPAs de 10L semanais.
    Mesma casa do **All for Reef** (dosadora) que André usará → química coerente
