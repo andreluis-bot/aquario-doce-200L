@@ -19,12 +19,17 @@ CO₂ desligado. Isso não deveria acontecer — possíveis causas a investigar:
   · Referência errada de cor (comparar com pH do tanque por kit colorimétrico)
 Resto da fauna OK — Betta, Neon, Cardinals e Cory sem sinais de estresse.
 
-**Fauna atual:**
-- 10 Tetra Neon
+**Fauna atual (completa — residentes antigos + adições de 26/06):**
+- 10 Tetra Neon (26/06)
 - 1–2 Tetra Cardinal (de 20 iniciais — a confirmar contagem exata)
 - 1 Betta splendens ♂ vermelho
 - 4 Otocinclus (de 6 — 2 perdas em 30/06)
-- 7–9 Corydoras nattereri (de 12 iniciais — a confirmar contagem exata)
+- Corydoras nattereri (26/06 — contagem a confirmar, ~6)
+- Corydoras hastatus (residente antigo — a recontar)
+- 3 Kuhli Loach
+- 2 Hanshor
+- 1 Ram boliviano (sobrou 1 após a morte de 24/06)
+- 1 Characidium "mocinha" (22/06)
 
 ## Histórico relevante (24/06/2026)
 - 1 dos 2 Ram bolivianos ♀ morreu 24/06 por provável problema individual (brânquia/lote fraco).
