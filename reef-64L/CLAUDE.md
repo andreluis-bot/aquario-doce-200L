@@ -11,7 +11,9 @@ Fase de recuperação pós-crise. Atualizado 30/06/2026.
 **CUC (atualizado 28/06):**
 - 1 Turbo (3 removidos mortos em 28/06; de 4 iniciais)
 - 1 Paguro (3 removidos mortos em 28/06; de 4 iniciais)
-- 1 macroalga Atomic Broccoli
+- 1 macroalga Atomic Broccoli — ⚠ 01/07: perdendo cor vermelha (base/pontas), provável fome
+  de NO₃ + instabilidade; sinal de possível "ir a sexual". Plano: mover p/ cima de rocha (mais
+  fluxo/luz, base fora do detrito); NÃO dosar nitrato agora; vigiar desintegração.
 
 **Peixes (situação 30/06):**
 - 1 Blênio Verde — **Breno** · ativo, saiu da toca, comendo normalmente
