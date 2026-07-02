@@ -1624,6 +1624,7 @@
 <body data-tema="hightec">
 
 <!-- HERO -->
+<!-- 🎨 ILUSTRACAO 72L-01 | Hero: jardim submerso Nature Aquarium (realista) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
 <section class="hero" id="hero">
   <div class="hero-label">Guia Completo · Nature Aquarium High Tech</div>
   <h1 class="hero-title">AQUÁRIO<span>HIGH TEC</span></h1>
@@ -1668,32 +1669,33 @@
 <!-- NAV -->
 <nav class="nav">
   <span class="nav-title">Aquário 60×30×40</span>
-  <button class="nav-btn" onclick="show('equipamentos', this)">Equipamentos</button>
-  <button class="nav-btn" onclick="show('substrato', this)">Substrato</button>
+  <!-- NAV reordenada p/ arco narrativo -->
   <button class="nav-btn" onclick="show('hardscape', this)">Hardscape</button>
-  <button class="nav-btn" onclick="show('flora', this)">Flora</button>
-  <button class="nav-btn" onclick="show('fauna', this)">Fauna</button>
-  <button class="nav-btn" onclick="show('alimentacao', this)">🍽 Alimentação</button>
+  <button class="nav-btn" onclick="show('substrato', this)">Substrato</button>
+  <button class="nav-btn" onclick="show('equipamentos', this)">Equipamentos</button>
   <button class="nav-btn" onclick="show('montagem', this)">Montagem</button>
   <button class="nav-btn" onclick="show('ciclagem', this)">Ciclagem</button>
   <button class="nav-btn" onclick="show('filosofia-ciclagem', this)">Fundamentos Ciclagem</button>
+  <button class="nav-btn" onclick="show('flora', this)">Flora</button>
   <button class="nav-btn" onclick="show('iluminacao', this)">Iluminação</button>
   <button class="nav-btn" onclick="show('rotina', this)">Rotina</button>
-  <button class="nav-btn" onclick="show('manutencao', this)">Manutenção</button>
-  <button class="nav-btn" onclick="show('algas', this)">Algas 🦠</button>
   <button class="nav-btn" onclick="show('parametros', this)">Parâmetros</button>
-  <button class="nav-btn" onclick="show('troubleshooting', this)">Problemas</button>
+  <button class="nav-btn" onclick="show('algas', this)">Algas 🦠</button>
   <button class="nav-btn" onclick="show('poda', this)">Poda</button>
+  <button class="nav-btn" onclick="show('manutencao', this)">Manutenção</button>
+  <button class="nav-btn" onclick="show('fauna', this)">Fauna</button>
+  <button class="nav-btn" onclick="show('alimentacao', this)">🍽 Alimentação</button>
+  <button class="nav-btn" onclick="show('comportamental', this)">Comportamental</button>
+  <button class="nav-btn" onclick="show('orquideas', this)">Orquídeas</button>
   <button class="nav-btn" onclick="show('chegada', this)">Chegada Plantas</button>
   <button class="nav-btn" onclick="show('entrada-flora', this)">🌱 Entrada Flora</button>
   <button class="nav-btn" onclick="show('caderno', this)">📓 Caderno</button>
-  <button class="nav-btn" onclick="show('comportamental', this)">Comportamental</button>
-  <button class="nav-btn" onclick="show('orquideas', this)">Orquídeas</button>
+  <button class="nav-btn" onclick="show('troubleshooting', this)">Problemas</button>
   <button class="nav-btn" onclick="show('cuidador', this)">👤 Cuidador</button>
+  <button class="nav-btn" onclick="show('erros', this)" style="border-color:#c0392b;color:#e88">⚠ Erros de Manejo</button>
   <button class="nav-btn" onclick="show('filosofia', this)">🌿 Filosofia</button>
   <button class="nav-btn" onclick="show('calculadoras', this)">🧮 Calculadoras</button>
   <button class="nav-btn" onclick="show('changelog', this)">Changelog</button>
-  <button class="nav-btn" onclick="show('erros', this)" style="border-color:#c0392b;color:#e88">⚠ Erros de Manejo</button>
 </nav>
 <div class="pd-status">
   <div class="pd-status-head">
@@ -1729,7 +1731,7 @@
 </div>
 
 <!-- EQUIPAMENTOS -->
-<section class="section active" id="equipamentos">
+<section class="section" id="equipamentos">
   <div class="section-label">01 · Equipamentos</div>
   <img src="diagrama.png" class="ref-img" alt="Diagrama do Projeto" style="width: 100%; border-radius: 12px; margin-bottom: 2rem; border: 2px solid var(--border-subtle);">
 <h2 class="section-title">Setup Completo</h2>
@@ -1786,8 +1788,10 @@
   <div class="alert alert-red">
     <div class="alert-title">🩺 Incidente de CO₂ (19–20/06) — leitura técnica e protocolo</div>
     <strong>O que aconteceu:</strong> drop checker perto do amarelo (CO₂ &gt;30 ppm), SAE ofegante na superfície, TPA de emergência de 19L, SAE morto em 20/06. Um SAE (peixe resistente) morrendo por ofego aponta para <strong>intoxicação por CO₂ + hipóxia</strong>, não doença.<br><br>
+<!-- 🎨 ILUSTRACAO 72L-06 | A armadilha do canister fechado / O₂ noturno (infográfico curva) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
     <strong>Por que aconteceu (a armadilha do canister fechado):</strong> o mesmo motivo que mantém o CO₂ dissolvido (pouca agitação de superfície) também impede a <strong>troca gasosa</strong>. Resultado: de dia o CO₂ sobe demais e, à noite — quando plantas e peixes só CONSOMEM O₂ e PRODUZEM CO₂ — o gás acumulado não sai e o O₂ despenca. O ponto mais perigoso é o <strong>amanhecer</strong> (O₂ no mínimo). Foi provavelmente aí que o SAE sucumbiu.<br><br>
     <strong>Como ler o drop checker (corrige expectativa):</strong> AZUL = CO₂ baixo demais (&lt;15 ppm, planta com fome) · <strong>VERDE = alvo ideal (~20–30 ppm)</strong> · AMARELO = perigo (&gt;30 ppm). O objetivo NÃO é azul — é verde durante a luz, clareando para verde-azulado à noite. O drop checker também tem <strong>atraso de 1–2h</strong>: não reaja a uma única leitura; mude uma variável por vez.<br><br>
+<!-- 🎨 ILUSTRACAO 72L-05 | Como ler o drop checker (infográfico) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
     <strong style="color:#e88">🧪 Manutenção do drop checker (lição de 25/06):</strong> a solução indicadora <strong>vence/contamina em ~2–4 semanas</strong> e, ao se esgotar, pode <strong>travar numa cor</strong> e dar leitura falsa. Sinal de alerta: ficar 24h+ na mesma cor mesmo com mudanças (foi o que ocorreu — travado no verde-claro mesmo com CO₂ off + agitação forte, quando deveria ir ao azul). <strong>Trocar a solução periodicamente</strong> e <strong>sempre usar solução de referência 4 dKH</strong> (não água do aquário nem destilada — senão a cor não corresponde a CO₂). Manter o checker <strong>longe do difusor</strong>. Para medir o baseline de CO₂: deixar o CO₂ off e ler após ~2–4h. <strong>Implicação:</strong> se o checker estava travado, leituras "verdes" de períodos anteriores (incidentes do SAE/Ram) ficam sob suspeita.<br><br>
     <strong>✅ A correção que falta (mais importante que reduzir CO₂):</strong> ligar <strong>agitação de superfície ou um aerador (pedra porosa) no período noturno</strong>, com timer, nas horas de luz apagada. Isso desgaseifica o CO₂ acumulado e repõe O₂ exatamente quando o tanque mais precisa. Bônus: água a 24,7–25°C segura mais O₂ que a 26,5°C — a temperatura atual joga a favor.<br><br>
     <strong>Calibração do fotoperíodo (plano do André — validado):</strong> injetar de manhã (07:30–12:00), observar quando o verde clareia, e alinhar o CO₂ para <strong>ligar ~1h antes das luzes e desligar ~1–2h antes de apagar</strong>. Se amanhecer ainda verde firme, cortar a injeção mais cedo (parar 11:00) é razoável — mas a aeração noturna resolve a raiz, não só o horário.
@@ -1806,7 +1810,8 @@
 </section>
 
 <!-- HARDSCAPE -->
-<section class="section" id="hardscape">
+<!-- 🎨 ILUSTRACAO 72L-02 | Layout do hardscape (infográfico composição) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
+<section class="section active" id="hardscape">
   <div class="section-label">02 · Hardscape</div>
   <h2 class="section-title">Estrutura e Composição</h2>
   <p class="intro-line">Dois troncos grandes com seção emergente, pedra principal de 7kg e basalto preto de suporte. Composição assimétrica com peso visual à esquerda.</p>
@@ -1878,6 +1883,7 @@
 <!-- FLORA -->
 <section class="section" id="flora">
   <div class="section-label">03 · Flora</div>
+<!-- 🎨 ILUSTRACAO 72L-03 | Prancha botânica da flora (aquarela científica) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
   <h2 class="section-title">Lista Final de Plantas</h2>
   <p class="intro-line">Lista definitiva conforme compra realizada (Flora Aquática RJ). 9 espécies aquáticas + 2 terrestres. Numeração usada no diagrama botânico e no prompt de geração de imagem.</p>
 
@@ -2122,6 +2128,7 @@
 <!-- FAUNA -->
 <section class="section" id="fauna">
   <div class="section-label">04 · Fauna</div>
+<!-- 🎨 ILUSTRACAO 72L-07 | Elenco da fauna (ilustração científica) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
   <h2 class="section-title">Comunidade Atual</h2>
 
   <div class="alert alert-red" style="margin-bottom:24px;border-width:3px">
@@ -2698,6 +2705,7 @@
 <!-- ROTINA DIÁRIA -->
 <section class="section" id="rotina">
   <div class="section-label">07 · Rotina Diária</div>
+<!-- 🎨 ILUSTRACAO 72L-04 | A máquina do plantado: luz+CO₂+nutrientes (infográfico) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
   <h2 class="section-title">Fotoperíodo e CO₂</h2>
   <p class="intro-line">Sincronização precisa entre luz e CO₂ — o CO₂ precisa estar dissolvido quando a fotossíntese começa.</p>
 
@@ -3255,6 +3263,7 @@
 <!-- DIAGNÓSTICO DE ALGAS -->
 <section class="section" id="algas">
   <div class="section-label">Diagnóstico Visual</div>
+<!-- 🎨 ILUSTRACAO 72L-08 | Diagnóstico de algas (infográfico) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
   <h2 class="section-title">🦠 Identificação de Algas</h2>
   <p class="intro-line">Alga não é inimiga — é informação. Cada tipo aponta um parâmetro fora do lugar. Clique no que você vê: a cor, depois o aspecto. O guia revela a causa, a correção e qual da sua fauna ajuda.</p>
 
@@ -3349,6 +3358,7 @@
 <!-- PARÂMETROS -->
 <section class="section" id="parametros">
   <div class="section-label">09 · Parâmetros</div>
+<!-- 🎨 ILUSTRACAO 72L-10 | Painel de metas de parâmetros (infográfico) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
   <h2 class="section-title">Metas de Qualidade de Água</h2>
 
   <div class="params-grid">
@@ -3692,6 +3702,7 @@
 </section>
 
 <!-- PODA E PROPAGAÇÃO -->
+<!-- 🎨 ILUSTRACAO 72L-09 | Poda e propagação (diagrama passo a passo) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
 <section class="section" id="poda">
   <div class="section-label">12 · Poda e Propagação</div>
   <h2 class="section-title">Como Podar, Multiplicar e Replantar</h2>
@@ -5054,6 +5065,7 @@
 </section>
 
 <!-- FILOSOFIA -->
+<!-- 🎨 ILUSTRACAO 72L-12 | Filosofia: o criador e o jardim (aquarela) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
 <section class="section" id="filosofia">
   <div class="section-label">16 · Filosofia</div>
   <h2 class="section-title">Filosofia do Aquário Plantado</h2>
@@ -6047,6 +6059,7 @@
     <div class="erro-header">
       <div class="erro-numero">04</div>
       <div>
+<!-- 🎨 ILUSTRACAO 72L-11 | O SAE / morte por gás (aquarela memorial) | ver plantado-72L/prompts-ilustracoes.md | STATUS: prompt-pronto, imagem pendente -->
         <div class="erro-titulo">SAE morto por excesso de CO₂ · gás, não doença</div>
         <div class="erro-data">20/06/2026 · 72L Plantado</div>
       </div>
