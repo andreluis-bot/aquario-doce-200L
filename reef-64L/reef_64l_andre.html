@@ -4863,7 +4863,7 @@
     var alvo=parseFloat(document.getElementById('salc-alvo')?document.getElementById('salc-alvo').value:1.025)||1.025;
     var vol=parseFloat(document.getElementById('salc-vol')?document.getElementById('salc-vol').value:55)||55;
     var diff=atual-alvo;
-    var roL=diff>0?(diff/atual)*vol:0;
+    var roL=diff>0?(diff/(atual-1))*vol:0;
     var er=document.getElementById('salc-result');
     var ert=document.getElementById('salc-ritmo');
     if(er)er.textContent=roL.toFixed(1);
@@ -5716,7 +5716,7 @@ function mrCalcSalC(){
   var eUnit=document.getElementById('mr-salc-unit');
   var eNote=document.getElementById('mr-salc-note');
   if(a>t){
-    var ro=(a-t)/a*v;
+    var ro=(a-t)/(a-1)*v;
     if(er)er.textContent=ro.toFixed(1);
     if(eLabel)eLabel.textContent='Adicionar RO:';
     if(eUnit)eUnit.textContent='L';
