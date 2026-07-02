@@ -9,6 +9,13 @@
 - **Texto:** *todo* rótulo em **PORTUGUÊS DO BRASIL**, química correta (CO₂, O₂, NO₃⁻; nunca trocar nitrito/nitrato).
 - **Sem** marca d'água, sem logotipos.
 
+### ⚠ Regras anti-desvio (LER ANTES DE GERAR)
+- **Execute CADA prompt à risca, UM DE CADA VEZ.** NÃO invente um "guia genérico"; não crie painéis fora dos prompts.
+- **Este é um plantado HIGH-TECH COM CO₂ injetado e luz forte** (diferente do 200L low-tech). A temperatura-alvo é baixa DE PROPÓSITO: **24,7–25,3 °C** (mais O₂, acomoda os Neon).
+- **Fauna real:** 10 Tetra Neon, 2 Tetra Cardinal, 1 Betta macho vermelho, 4 Otocinclus, ~7–8 Corydoras nattereri, Corydoras hastatus, 3 Kuhli, 2 Hanshor, 1 Ram boliviano, 1 Characidium. **NÃO sugerir Tetra Rodóstomo** (foi substituído pelos Neon aqui).
+- **Parâmetros-alvo reais:** pH 6,5–7,0 · Temp 24,7–25,3 °C · CO₂ ~30 ppm (drop checker verde) · GH 4–8 · KH 2–4 · Nitrato < 20.
+- **Nomenclatura:** GH = Dureza Geral, KH = Carbonatos (nunca "GKH"). Química: nitrito = NO₂⁻, nitrato = NO₃⁻.
+
 ---
 
 ## 72L-01 · Hero — o jardim submerso (Nature Aquarium)

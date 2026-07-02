@@ -13,6 +13,13 @@
 - **Sem** marca d'água, sem logotipos, sem molduras de "stock photo".
 - Proporção sugerida indicada em cada prompt.
 
+### ⚠ Regras anti-desvio (LER ANTES DE GERAR)
+- **Execute CADA prompt à risca, UM DE CADA VEZ.** NÃO transforme isto num "guia genérico de aquário"; não invente painéis que não estão nos prompts (ex.: "estoque sugerido", "luz/CO₂/fertilização").
+- **Este 200L é LOW-TECH, SEM CO₂ e com fertilização mínima.** Nunca dê conselhos de aquário high-tech (CO₂ pressurizado, dosagem pesada). Se um prompt não fala de CO₂/fertilização, não invente.
+- **Fauna real deste tanque** (não sugerir estoque genérico): 3 Escalares (1 Acará Koi Marble + 2 médios), 1 Papagaio Azul, **1 Ramirezi Ouro Véu** (não Apistogramma), 6 Cory Schwartzi, 3 Kuhli, 1 SAE, 1 Ancistrus, 4 Garra, 6 Otocinclus, 5 Neritina, 1 Characidium.
+- **⚠ NÃO representar Tetra Rodóstomo como estoque vivo/sugerido — o cardume foi EXTINTO neste tanque.** Ele só aparece como memorial ou como o "canário" do ciclo do nitrogênio.
+- **Nomenclatura:** GH = Dureza Geral · KH = Carbonatos. **Nunca "GKH"** (não existe).
+
 ---
 
 ## AMZ-01 · Hero — o biótopo Amazon Valley
@@ -122,6 +129,16 @@ Infográfico vertical (proporção A4, 3:4) tipo "cartão de instruções para i
 
 ```
 Aquarela contemplativa (16:9) de fechamento: a silhueta de uma pessoa sentada em penumbra diante de um aquário amazônico iluminado, o rosto banhado pela luz âmbar-dourada da água. O reflexo da pessoa se funde com o interior do aquário — troncos, peixes, o caminho de areia — como se o observador e o pequeno rio fossem um só. Atmosfera íntima, silenciosa, de responsabilidade e afeto; o peso e a beleza de cuidar de um mundo vivo dentro de casa. Pinceladas suaves, luz difusa, quietude noturna. Paleta âmbar, dourado e azul-profundo. Sem texto, sem marca d'água.
+```
+
+---
+
+## AMZ-13 · Painel de parâmetros-alvo (valores REAIS deste tanque)
+- **Seção:** Visão Geral / Testes · **Estilo:** infográfico dashboard · **Com valores (PT-BR)** · 16:9 ou 4:3
+- ⚠ Substitui a versão genérica que o GPT tentou. Usar EXATAMENTE estes valores (são os deste 200L low-tech):
+
+```
+Infográfico tipo PAINEL/tabela com ícones exibindo os parâmetros-alvo de um aquário amazônico LOW-TECH (sem CO₂), com estes valores EXATOS: "pH 6,5–7,0", "Temperatura 26,5 °C", "Tecnologia: Low-Tech (SEM CO₂)", "GH (Dureza Geral) 4–8 °dH", "KH (Carbonatos) 2–5 °dH", "Amônia (NH₃) 0 ppm", "Nitrito (NO₂⁻) 0 ppm", "Nitrato (NO₃⁻) < 20 ppm", "Troca de água (TPA) 20% por semana". Rodapé em destaque: "Estabilidade é mais importante que números perfeitos". Estilo de painel limpo e elegante, faixa ideal em verde. Usar GH e KH (NUNCA 'GKH'). Valores EXATOS em PORTUGUÊS DO BRASIL. Paleta escura com âmbar e verde-água. Sem marca d'água.
 ```
 
 ---

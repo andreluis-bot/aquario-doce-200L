@@ -9,6 +9,13 @@
 - **Texto:** *todo* rótulo em **PORTUGUÊS DO BRASIL**, química correta (NITRITO = NO₂⁻, NITRATO = NO₃⁻; nunca trocar; amônia = NH₃/NH₄⁺).
 - **Sem** marca d'água, sem logotipos.
 
+### ⚠ Regras anti-desvio (LER ANTES DE GERAR)
+- **Execute CADA prompt à risca, UM DE CADA VEZ.** NÃO invente um "guia genérico de reef"; não crie painéis fora dos prompts.
+- **Este é um NANO REEF em RECUPERAÇÃO pós-crise — NÃO é um reef maduro cheio de corais.** Hoje ainda **NÃO há corais** no tanque (são plano futuro): só macroalga + peixes sobreviventes + CUC. Só represente corais nos prompts que pedem explicitamente (hero, roadmap, anatomia de pólipo).
+- **Fauna real:** **1** peixe-palhaço Ocellaris Snowflake **sobrevivente** (o par morreu na crise — NÃO representar um casal vivo), 1 Blênio Verde (Breno), CUC (1 caramujo Turbo + 1 paguro), macroalga Atomic Broccoli. Camarão-limpador e mais corais são PLANEJADOS, não presentes.
+- **Parâmetros-alvo reais:** Salinidade 1.025–1.026 · Temp 25–26 °C · pH 8,1–8,4 · KH 8–9 dKH · Ca 420–440 · Mg 1300–1350 · NO₃ < 20.
+- **Química correta:** amônia = NH₃/NH₄⁺, nitrito = NO₂⁻, nitrato = NO₃⁻ (nunca trocar).
+
 ---
 
 ## REEF-01 · Hero — o nano reef sob luz azul
