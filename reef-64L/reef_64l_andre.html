@@ -4679,7 +4679,7 @@
       <div class="calcr-title">🧂 VeroSal Peixes — Mistura</div>
       <div class="calcr-row">
         <span class="calcr-label">Volume a preparar (L):</span>
-        <input class="calcr-input" type="number" id="sal-vol" value="10" min="1" max="100" oninput="calcSal()">
+        <input class="calcr-input" type="number" id="sal-vol" step="0.1" value="10" min="0.1" max="100" oninput="calcSal()">
       </div>
       <div class="calcr-row">
         <span class="calcr-label">Salinidade alvo:</span>
@@ -4711,7 +4711,7 @@
       </div>
       <div class="calcr-row">
         <span class="calcr-label">Vol. útil (L):</span>
-        <input class="calcr-input" type="number" id="tpar-vol" value="55" min="20" max="80" oninput="calcTPAReef()">
+        <input class="calcr-input" type="number" id="tpar-vol" step="0.1" value="55" min="20" max="80" oninput="calcTPAReef()">
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:8px 0">
         <div style="text-align:center;background:rgba(0,0,0,.2);border-radius:6px;padding:7px">
@@ -4743,7 +4743,7 @@
       </div>
       <div class="calcr-row">
         <span class="calcr-label">Vol. útil (L):</span>
-        <input class="calcr-input" type="number" id="salc-vol" value="55" oninput="calcSalinidade()">
+        <input class="calcr-input" type="number" id="salc-vol" step="0.1" value="55" oninput="calcSalinidade()">
       </div>
       <div class="calcr-row">
         <span class="calcr-label">Adicionar RO pura:</span>
@@ -4822,7 +4822,7 @@
       <div class="calcr-title">💧 ATO — Reservatório RO</div>
       <div class="calcr-row">
         <span class="calcr-label">Vol. reservatório (L):</span>
-        <input class="calcr-input" type="number" id="ato-vol" value="5" min="2" max="30" oninput="calcATO()">
+        <input class="calcr-input" type="number" id="ato-vol" step="0.1" value="5" min="2" max="30" oninput="calcATO()">
       </div>
       <div class="calcr-row">
         <span class="calcr-label">Evaporação estimada:</span>
@@ -4851,7 +4851,7 @@
     var vol=parseFloat(document.getElementById('sal-vol')?document.getElementById('sal-vol').value:10)||10;
     var alvo=parseFloat(document.getElementById('sal-alvo')?document.getElementById('sal-alvo').value:1.025)||1.025;
     var gL=alvo===1.024?32:alvo===1.026?34:33;
-    var g=Math.round(vol*gL);
+    var g=Math.round(vol*gL*10)/10;
     var er=document.getElementById('sal-result');
     if(er)er.textContent=g;
   }
@@ -5614,7 +5614,7 @@ function closeModal(e) {
 <div style="font-family:monospace;font-size:11px;letter-spacing:2px;color:#00c9b7;text-transform:uppercase;margin-bottom:12px">🧂 VeroSal Peixes</div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Volume (L):</span>
-<input type="number" id="mr-sal-vol" value="10" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcSal()"></div>
+<input type="number" id="mr-sal-vol" step="0.1" value="10" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcSal()"></div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Salinidade:</span>
 <select id="mr-sal-alvo" onchange="mrCalcSal()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:15px;font-family:monospace">
@@ -5629,7 +5629,7 @@ function closeModal(e) {
 <div style="font-size:14px;color:rgba(255,255,255,.5);margin-bottom:12px;line-height:1.6">Dosagem extra para compensar o VeroSal Peixes (sem Ca/Mg/KH).<br>Alvos: Ca 420mg/L · KH 8–10 dKH · Mg 1250mg/L</div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Vol. aquário (L):</span>
-<input type="number" id="mr-enrich-vol" value="55" style="background:rgba(201,168,76,.06);border:1px solid rgba(201,168,76,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcEnrich()"></div>
+<input type="number" id="mr-enrich-vol" step="0.1" value="55" style="background:rgba(201,168,76,.06);border:1px solid rgba(201,168,76,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcEnrich()"></div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">KH medido (dKH):</span>
 <input type="number" id="mr-enrich-kh" value="6" step="0.5" min="0" max="14" style="background:rgba(201,168,76,.06);border:1px solid rgba(201,168,76,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcEnrich()"></div>
@@ -5650,7 +5650,7 @@ function closeModal(e) {
 <span id="mr-tpa-pv" style="color:#00c9b7;font-family:monospace;font-size:13px;min-width:32px">10%</span></div>
 <div style="display:flex;align-items:center;gap:8px;margin-bottom:7px">
 <span style="font-size:12px;color:rgba(255,255,255,.45);min-width:120px">Vol. útil (L):</span>
-<input type="number" id="mr-tpa-vol" value="55" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:4px 8px;font-size:13px;width:75px;font-family:monospace" oninput="mrCalcTPA()"></div>
+<input type="number" id="mr-tpa-vol" step="0.1" value="55" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:4px 8px;font-size:13px;width:75px;font-family:monospace" oninput="mrCalcTPA()"></div>
 <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0">
 <div style="text-align:center;background:rgba(0,0,0,.3);border-radius:6px;padding:7px">
 <div style="font-size:9px;color:#00c9b7;font-family:monospace">LITROS</div>
@@ -5688,7 +5688,7 @@ function closeModal(e) {
 <input type="number" id="mr-salc-t" value="1.025" step="0.001" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcSalC()"></div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Vol. útil (L):</span>
-<input type="number" id="mr-salc-v" value="55" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcSalC()"></div>
+<input type="number" id="mr-salc-v" step="0.1" value="55" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcSalC()"></div>
 <div id="mr-salc-result-area">
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:5px"><span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px" id="mr-salc-action-label">Adicionar RO:</span>
 <span style="font-size:25px;font-weight:600;color:#00c9b7;font-family:monospace" id="mr-salc-r">4.4</span>
@@ -5700,7 +5700,7 @@ function closeModal(e) {
 <div style="font-family:monospace;font-size:11px;letter-spacing:2px;color:#00c9b7;text-transform:uppercase;margin-bottom:12px">💧 ATO — Autonomia</div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Reservatório (L):</span>
-<input type="number" id="mr-ato-v" value="10" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcATO()"></div>
+<input type="number" id="mr-ato-v" step="0.1" value="10" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcATO()"></div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Evaporação/dia:</span>
 <select id="mr-ato-e" onchange="mrCalcATO()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:15px;font-family:monospace">
@@ -5718,7 +5718,7 @@ function closeModal(e) {
 function abrirCalcReef(){document.getElementById("calc-modal-reef").style.display="block";document.body.style.overflow="hidden";mrInit();}
 function fecharCalcReef(){document.getElementById("calc-modal-reef").style.display="none";document.body.style.overflow="";}
 document.getElementById("calc-modal-reef").addEventListener("click",function(e){if(e.target===this)fecharCalcReef();});
-function mrCalcSal(){var v=parseFloat(document.getElementById("mr-sal-vol").value)||10;var gl=parseFloat(document.getElementById("mr-sal-alvo").value)||33;var er=document.getElementById("mr-sal-r");if(er)er.textContent=Math.round(v*gl);}
+function mrCalcSal(){var v=parseFloat(document.getElementById("mr-sal-vol").value)||10;var gl=parseFloat(document.getElementById("mr-sal-alvo").value)||33;var er=document.getElementById("mr-sal-r");if(er)er.textContent=Math.round(v*gl*10)/10;}
 function mrCalcTPA(){var pct=parseInt(document.getElementById("mr-tpa-pct").value);var vol=parseFloat(document.getElementById("mr-tpa-vol").value)||55;var lit=vol*pct/100;var ep=document.getElementById("mr-tpa-pv");var el=document.getElementById("mr-tpa-l");var es=document.getElementById("mr-tpa-sal");if(ep)ep.textContent=pct+"%";if(el)el.textContent=lit.toFixed(1)+"L";if(es)es.textContent=Math.round(lit*33)+"g";}
 function mrCalcSalC(){
   var a=parseFloat(document.getElementById('mr-salc-a').value)||1.027;
