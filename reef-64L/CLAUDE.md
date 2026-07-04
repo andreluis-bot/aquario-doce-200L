@@ -120,6 +120,20 @@ Progressão planejada de sal, alinhada à fase do tanque:
    para a fase de corais. Tropic Marin = sal premium de referência mundial.
 Lógica: subir parâmetros agora (Ocean Tech) → estabilizar depois (Tropic Marin + All for Reef).
 
+**Saché BIO Active (vem junto do Ocean Tech Reef Active) — 04/07:** é CULTURA DE BACTÉRIAS
+(nitrificantes + degradadoras de matéria orgânica), o mesmo princípio do avulso "Ocean Tech Bio
+Active". ⚠ NÃO é anti-umidade/sílica — não jogar fora. Starter de biofiltro.
+- Dose do saché: 250–500L (tanque novo) / 500–1000L (estabilizado) → p/ 64L é MUITO (4–15× a
+  mais). Overdose de bactéria é INÓCUA (excedente morre por falta de comida). Usar uma fração
+  (se for pó seco, guardar a sobra em pote seco) OU o saché todo como seguro — não erra.
+- Onde: direto no tanque perto da entrada do YBF-500 (ou dentro do filtro), NÃO no balde de
+  mistura aerando (sem superfície a bactéria se perde). Skimmer DESLIGADO 2–4h após dosar
+  (senão "pesca" a bactéria). Prime é compatível (mantém a amônia disponível como alimento).
+- Quando: bom AGORA (biofiltro reassentando pós-abertura do filtro; TAN residual 0,25–0,50 =
+  comida) OU junto da TPA de 40% com Ocean Tech (~10 dias).
+- Preparo do sal (embalagem): 1kg/28–30L RO → ~33–36 g/L (bate com os 35 g/L da calculadora do
+  guia). P/ alvo 1.025–1.026 usar o lado ~28L/kg; confirmar no refratômetro.
+
 ## Crise — 27/06/2026
 Spike de amônia noturno. 3 peixes introduzidos simultaneamente sobrecarregaram o
 biofiltro jovem (apenas 6 dias de CUC). O₂ cai à noite sem fotossíntese → colapso.
