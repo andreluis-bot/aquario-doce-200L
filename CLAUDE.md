@@ -31,3 +31,11 @@ Antes de responder sobre um aquário específico, leia o `CLAUDE.md` do subdir.
   ex-`aquariohigh-tec/`, e `reef-64L/`, ex-`aquariomarinho/`). Links internos,
   scheduled-tasks e o índice global `~/projetos/CLAUDE.md` foram atualizados.
   Acesso remoto (`claude-remote.service`, cwd `~/projetos`) não foi afetado.
+- **04/07/2026:** o container nginx que serve o hub (`docker-compose`, porta 9090)
+  quebrou (403/404) — o *bind mount* estava preso ao caminho antigo
+  `/home/andre/projetos/aquario_doce-200L`, que deixou de existir com a reorg de 30/06
+  (o mount só reavalia o caminho ao recriar o container; a reorg não o recriou).
+  Corrigido recriando a partir de `aquarios/`: `docker rm -f aquario_doce-200l-web-1`
+  + `docker compose up -d --build` → novo container `aquarios-web-1` com mount correto.
+  Adicionado `.dockerignore` (build não copia `node_modules`/`.git`). Se a pasta for
+  movida de novo, recriar o container.
