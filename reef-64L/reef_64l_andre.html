@@ -1172,7 +1172,7 @@
     <div class="pd-stat"><div class="pd-stat-k">No aquário</div><div class="pd-stat-v">1 Ocellaris · Breno · CUC parcial<br/><small>1 Turbo · 1 Paguro · Atomic Broccoli · Breno ativo · Ocellaris recuperando</small></div></div>
     <div class="pd-stat"><div class="pd-stat-k">Alvos</div><div class="pd-stat-v">Sal 1.025–1.026 · 25–26°C<br/><small>KH 8–9 · Ca 420–440 · Mg 1300–1350</small></div></div>
   </div>
-  <div class="pd-next" style="border-color:#5af;background:rgba(0,120,255,.07)"><span>🔧</span><div><b>04/07 — Abertura do filtro YBF-500 (limpeza + Purigen integrado):</b> André abriu o filtro por receio de detrito apodrecendo dentro (contribuindo p/ a amônia persistente). ~15 min. Removeu o Perlon inferior (degradando) e <strong>todas as esponjas</strong> (sem mecânica agora); manteve a biomídia; integrou <strong>~120g de Purigen/AquaPure</strong> no espaço livre (executa o plano de levar a resina p/ dentro do filtro). Removeu toda a água (com detrito) e repôs com salgada nova; + TPA de ~3L. <strong>Avaliação:</strong> defensável e feito com cuidado — ele <em>removeu</em> o detrito (não revolveu p/ dentro da água, como no colapso do 200L). O biofiltro principal é a <strong>rocha viva (intacta)</strong> + a biomídia mantida; 15 min ao ar são sobrevivíveis p/ nitrificantes. Se o detrito era a fonte, pode ter melhorado. <strong>⚠ Risco:</strong> possível bump transitório de NH₃/NO₂ por 2-3 dias — <strong>monitorar NH₃(Labcon)+NO₂ 48-72h, Prime à mão, alimentar pouco</strong>. <strong>Ammonia Alert oscilando verde↔amarelo:</strong> impreciso/lento (companheiro, não juiz); amarelo ≠ perigo automático. <strong>TPA:</strong> ⚠ 5L ≈ ~9% de ~55L (não 40%); em recuperação + filtro recém-mexido, preferir TPAs moderadas 15-20%, não 40% de uma vez.</div></div>
+  <div class="pd-next" style="border-color:#5af;background:rgba(0,120,255,.07)"><span>🔧</span><div><b>04/07 — Abertura do filtro YBF-500 (limpeza + Purigen integrado):</b> André abriu o filtro por receio de detrito apodrecendo dentro (contribuindo p/ a amônia persistente). ~15 min. Removeu o Perlon inferior (degradando) e <strong>todas as esponjas</strong> (sem mecânica agora); manteve a biomídia; integrou <strong>~120g de Purigen/AquaPure</strong> no espaço livre (executa o plano de levar a resina p/ dentro do filtro). Removeu toda a água (com detrito) e repôs com salgada nova; + TPA de ~3L. <strong>Avaliação:</strong> defensável e feito com cuidado — ele <em>removeu</em> o detrito (não revolveu p/ dentro da água, como no colapso do 200L). O biofiltro principal é a <strong>rocha viva (intacta)</strong> + a biomídia mantida; 15 min ao ar são sobrevivíveis p/ nitrificantes. Se o detrito era a fonte, pode ter melhorado. <strong>⚠ Risco:</strong> possível bump transitório de NH₃/NO₂ por 2-3 dias — <strong>monitorar NH₃(Labcon)+NO₂ 48-72h, Prime à mão, alimentar pouco</strong>. <strong>Ammonia Alert oscilando verde↔amarelo:</strong> impreciso/lento (companheiro, não juiz); amarelo ≠ perigo automático. <strong>Plano de sal (corrigido):</strong> próxima semana ~5L p/ acabar o VeroSal; ~10 dias depois TPA de ~<strong>40% já com Ocean Tech Reef Active</strong> (inicia o passo 2 da escada — Ca/KH/Mg sobem). 40% é ok nesse momento se o tanque estiver estável, salinidade/temperatura casadas e feita gradual. <strong>Sem esponja agora</strong> (reservatório lateral + skimmer cobrem a mecânica); reavaliar aos 30 dias — ⏰ lembrete agendado p/ 03/08. Ocean Tech adicionado à calculadora de sal.</div></div>
 
   <div class="pd-next" style="border-color:#c9a84c;background:rgba(201,168,76,.08)"><span>🥦</span><div><b>01/07 — Atomic Broccoli perdendo a cor vermelha (base e pontas):</b> a macroalga está <strong>desbotando embaixo e nas pontas</strong>. Suspeita do André: <strong>instabilidade do tanque + falta de nitrato</strong> — e a direção está certa. Macroalga vermelha em reef jovem de bioload baixo tende a <strong>passar fome de nutrientes</strong> (NO₃/PO₄ perto de zero): sem N/P ela empalidece. <strong>⚠ Atenção:</strong> descoloração é o sinal clássico de macroalga <strong>"indo a sexual"</strong> (solta esporos e se desintegra, devolvendo nutriente à água) — se começar a se desfazer, <strong>remover na hora</strong>. <strong>Plano (próximos dias):</strong> mover de frag no substrato para <strong>cima de uma rocha</strong> — melhora fluxo e luz e tira a base do detrito do fundo (onde apodrece). <strong>NÃO dosar nitrato agora</strong> (tanque instável, Ocellaris em recuperação): conforme o bioload e a alimentação subirem, o NO₃ sobe naturalmente e alimenta a alga. Ela é prioridade baixa perto da recuperação do peixe.</div></div>
 
@@ -4678,10 +4678,17 @@
 
     <!-- SAL -->
     <div class="calcr-card">
-      <div class="calcr-title">🧂 VeroSal Peixes — Mistura</div>
+      <div class="calcr-title">🧂 Sal — Mistura (VeroSal ou Ocean Tech)</div>
       <div class="calcr-row">
         <span class="calcr-label">Volume a preparar (L):</span>
         <input class="calcr-input" type="number" id="sal-vol" step="0.1" value="10" min="0.1" max="100" oninput="calcSal()">
+      </div>
+      <div class="calcr-row">
+        <span class="calcr-label">Tipo de sal:</span>
+        <select id="sal-tipo" onchange="calcSal()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:4px 8px;font-size:12px;font-family:var(--font-mono,monospace)">
+          <option value="verosal" selected>VeroSal Peixes (~33 g/L)</option>
+          <option value="oceantech">Ocean Tech Reef Active (~35 g/L · confirmar refratômetro)</option>
+        </select>
       </div>
       <div class="calcr-row">
         <span class="calcr-label">Salinidade alvo:</span>
@@ -4692,7 +4699,7 @@
         </select>
       </div>
       <div class="calcr-row">
-        <span class="calcr-label">VeroSal necessário:</span>
+        <span class="calcr-label">Sal necessário:</span>
         <span class="calcr-result" id="sal-result">330</span>
         <span style="font-size:11px;color:rgba(255,255,255,.4);margin-left:2px">g</span>
       </div>
@@ -4738,6 +4745,13 @@
       <div class="calcr-row">
         <span class="calcr-label">Salinidade atual:</span>
         <input class="calcr-input" type="number" id="salc-atual" value="1.027" min="1.018" max="1.030" step="0.001" oninput="calcSalinidade()">
+      </div>
+      <div class="calcr-row">
+        <span class="calcr-label">Tipo de sal:</span>
+        <select id="sal-tipo" onchange="calcSal()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:4px 8px;font-size:12px;font-family:var(--font-mono,monospace)">
+          <option value="verosal" selected>VeroSal Peixes (~33 g/L)</option>
+          <option value="oceantech">Ocean Tech Reef Active (~35 g/L · confirmar refratômetro)</option>
+        </select>
       </div>
       <div class="calcr-row">
         <span class="calcr-label">Salinidade alvo:</span>
@@ -4852,7 +4866,7 @@
   function calcSal(){
     var vol=parseFloat(document.getElementById('sal-vol')?document.getElementById('sal-vol').value:10)||10;
     var alvo=parseFloat(document.getElementById('sal-alvo')?document.getElementById('sal-alvo').value:1.025)||1.025;
-    var gL=alvo===1.024?32:alvo===1.026?34:33;
+    var tipo=document.getElementById('sal-tipo')?document.getElementById('sal-tipo').value:'verosal';var base=(tipo==='oceantech')?35:33;var gL=base+Math.round((alvo-1.025)*1000);
     var g=Math.round(vol*gL*10)/10;
     var er=document.getElementById('sal-result');
     if(er)er.textContent=g;

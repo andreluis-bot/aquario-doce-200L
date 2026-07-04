@@ -74,6 +74,11 @@ Isso ULTRAPASSA o limite de 145L que o guia (`aquario_guia.html`) definia como
 - 1 Characidium fasciatum ("mocinha") — adicionado 22/06 (André comprou 2: 1 aqui,
   1 no 72L). Decisão apesar do bioload acima de 145L e fundo lotado; vigiar alimentação.
 
+## TDS
+04/07: 147 ppm — mole, na faixa ideal p/ o biótopo amazônico. O medidor de TDS do RO serve p/
+água doce (não p/ salgada). Interpretador de faixas na seção Calculadoras do guia. TDS não
+substitui GH/KH — usar delta (torneira→tanque) e tendência.
+
 ## Protocolo de mortes
 Qualquer morte → TPA de precaução (ex.: 30L em 16/06), independente dos índices.
 

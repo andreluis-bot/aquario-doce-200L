@@ -36,6 +36,11 @@ Resto da fauna OK — Betta, Neon, Cardinals e Cory sem sinais de estresse.
 que o Cardinal) e (2) responder à mortandade dos tetras; a fauna melhorou na faixa mais fria.
 Bônus: água fria segura mais O₂ (relevante no canister fechado com CO₂). Não é improviso.
 
+## TDS
+04/07: 107 ppm — mole, na faixa ideal p/ o plantado. O medidor de TDS do RO/DI serve p/ água
+doce (não p/ salgada). Interpretador de faixas na seção Calculadoras do guia. TDS não substitui
+GH/KH — usar delta (torneira→tanque) e tendência (subindo entre TPAs = fertilizante acumulando).
+
 ## Histórico relevante (24/06/2026)
 - 1 dos 2 Ram bolivianos ♀ morreu 24/06 por provável problema individual (brânquia/lote fraco).
   PADRÃO: ciclídeos anões morrem (Ram aqui, Ramirezi no 200L), tetras/córidoras resistem.

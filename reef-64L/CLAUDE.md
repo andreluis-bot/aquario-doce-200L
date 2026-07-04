@@ -23,14 +23,19 @@ REMOVEU o detrito (não revolveu p/ dentro da água). Biofiltro principal = ROCH
 + biomídia mantida; 15 min ao ar são sobrevivíveis p/ nitrificantes. Se o detrito era a fonte
 da amônia, pode ter MELHORADO.
 RISCO: possível bump transitório de NH₃/NO₂ 2-3 dias enquanto reassenta. AÇÃO: monitorar
-NH₃(Labcon/TAN)+NO₂ 48-72h; Prime à mão; alimentar pouco. Considerar repor uma manta fina
-de perlon (trocada com frequência) quando estabilizar.
+NH₃(Labcon/TAN)+NO₂ 48-72h; Prime à mão; alimentar pouco. Mecânica: ver raciocínio abaixo.
 AMMONIA ALERT: André nota oscilação verde↔amarelo e o acha impreciso — correto (selo lento/
 subjetivo; companheiro, não juiz). Amarelo ≠ perigo automático.
-PLANO DELE + AJUSTE: VeroSal acabando (~5L restantes); TPA em ~3 dias e depois migrar p/ sal
-novo. ⚠ 5L ≈ ~9% de ~55L, NÃO 40% (p/ 40% precisaria ~22L). Recomendação: em recuperação +
-filtro recém-mexido, TPAs MODERADAS (15-20%), não 40% de uma vez (evitar swing de salinidade/
-sal). Confirmar salinidade com refratômetro depois.
+ESPONJAS/MECÂNICA (raciocínio do André — VÁLIDO): não pôs esponja agora porque o YBF-500 tem
+reservatório lateral p/ sujeira + skimmer de superfície → mecânica coberta no curto prazo. Só
+se aos 30 dias estiver muito sujo dentro → aí uma camada de espuma + as mídias da gaveta de baixo.
+⏰ LEMBRETE agendado p/ 03/08/2026 (scheduled-task 'reef-ybf500-manutencao-30d').
+PLANO DE SAL (corrigido): (1) PRÓXIMA SEMANA — TPA de ~5L p/ acabar o VeroSal Peixes (~9%, gentil).
+(2) ~10 DIAS DEPOIS — TPA GRANDE de ~40% já com OCEAN TECH REEF ACTIVE, iniciando o PASSO 2 da
+escada de sal (Ca/KH/Mg começam a subir). 40% é aceitável NESSE momento SE o tanque estiver
+estável (biofiltro reassentado pós-abertura), com salinidade e temperatura casadas (refratômetro)
+e feita GRADUAL (2-3 despejos, observando os peixes) — é troca de sal também, cuidado dobrado.
+Ocean Tech adicionado à calculadora de sal do guia (~35 g/L, confirmar no refratômetro).
 
 **CUC (atualizado 28/06):**
 - 1 Turbo (3 removidos mortos em 28/06; de 4 iniciais)
