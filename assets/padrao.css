@@ -294,3 +294,6 @@ table tr:hover td { background: var(--pd-acc-soft); }
   .pd-dock-btn span.pd-label { display: none; }
   .pd-status { margin: 0.8rem; padding: 1rem; }
 }
+
+/* selects em tema escuro: opções legíveis no dropdown nativo (evita texto claro em fundo branco) */
+select option { background: #0a1f24; color: #e0e0e0; }

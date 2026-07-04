@@ -4681,6 +4681,7 @@
   .calcr-card select{max-width:160px;box-sizing:border-box;cursor:pointer}
   .calcr-card select option{background:#0a1f24;color:#e0e0e0}
   .calcr-row select{min-width:0;flex:0 1 auto}
+  #calc-modal-reef select{max-width:100%;min-width:0;box-sizing:border-box;cursor:pointer}
   .calcr-result{font-size:20px;font-weight:600;color:var(--teal-bright,#00c9b7);font-family:var(--font-mono,monospace)}
   .calcr-note{font-size:11px;color:rgba(255,255,255,.3);margin-top:10px;line-height:1.6;border-top:1px solid rgba(255,255,255,.07);padding-top:8px}
   </style>
@@ -5645,8 +5646,8 @@ function closeModal(e) {
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Tipo de sal:</span>
 <select id="mr-sal-tipo" onchange="mrCalcSal()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:15px;font-family:monospace">
-<option value="verosal" selected>VeroSal Peixes (~33 g/L)</option>
-<option value="oceantech">Ocean Tech Reef Active (~35 g/L)</option></select></div>
+<option value="verosal" selected>VeroSal (~33 g/L)</option>
+<option value="oceantech">Ocean Tech (~35 g/L)</option></select></div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Salinidade:</span>
 <select id="mr-sal-alvo" onchange="mrCalcSal()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:15px;font-family:monospace">
