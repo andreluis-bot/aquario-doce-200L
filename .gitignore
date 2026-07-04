@@ -33,6 +33,7 @@ screenshot.js
 # Docker (infra local, não necessária no repo)
 Dockerfile
 docker-compose.yml
+.dockerignore
 
 # Logs
 *.log
