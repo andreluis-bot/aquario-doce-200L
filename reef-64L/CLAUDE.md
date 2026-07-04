@@ -6,7 +6,31 @@ Tanque: Ocean Tech 64L, sem sump. Filtração interna YBF-500 + skimmer AquaExce
 Proprietário: André Luis, Botucatu SP.
 
 ## Status atual
-Fase de recuperação pós-crise. Atualizado 30/06/2026.
+Fase de recuperação pós-crise. Atualizado 04/07/2026.
+
+## Situação 04/07/2026 — abertura do filtro YBF-500
+André abriu o YBF-500 (HBF-500 Aquatank) por receio de detrito apodrecendo dentro
+contribuindo p/ a amônia persistente. Desmontagem ~15 min. O que fez:
+- Removeu as camadas inferiores de Perlon (estavam degradando, não muito) e TODAS as
+  esponjas — SEM mídia mecânica agora.
+- Manteve a biomídia (moveu da 1ª gaveta de saída).
+- Integrou ~120g de Purigen/AquaPure no espaço que sobrou (executa o plano de integrar
+  a resina no filtro — ~8× mais que os ~16-25g necessários p/ 64L, mas inofensivo).
+- Removeu TODA a água do filtro (tinha detrito) e repôs com água salgada nova.
+- + TPA de ~3L (1,5 + 1,5).
+AVALIAÇÃO: decisão defensável, executada com mais cuidado que o colapso do 200L — aqui ele
+REMOVEU o detrito (não revolveu p/ dentro da água). Biofiltro principal = ROCHA VIVA (intacta)
++ biomídia mantida; 15 min ao ar são sobrevivíveis p/ nitrificantes. Se o detrito era a fonte
+da amônia, pode ter MELHORADO.
+RISCO: possível bump transitório de NH₃/NO₂ 2-3 dias enquanto reassenta. AÇÃO: monitorar
+NH₃(Labcon/TAN)+NO₂ 48-72h; Prime à mão; alimentar pouco. Considerar repor uma manta fina
+de perlon (trocada com frequência) quando estabilizar.
+AMMONIA ALERT: André nota oscilação verde↔amarelo e o acha impreciso — correto (selo lento/
+subjetivo; companheiro, não juiz). Amarelo ≠ perigo automático.
+PLANO DELE + AJUSTE: VeroSal acabando (~5L restantes); TPA em ~3 dias e depois migrar p/ sal
+novo. ⚠ 5L ≈ ~9% de ~55L, NÃO 40% (p/ 40% precisaria ~22L). Recomendação: em recuperação +
+filtro recém-mexido, TPAs MODERADAS (15-20%), não 40% de uma vez (evitar swing de salinidade/
+sal). Confirmar salinidade com refratômetro depois.
 
 **CUC (atualizado 28/06):**
 - 1 Turbo (3 removidos mortos em 28/06; de 4 iniciais)
@@ -33,11 +57,10 @@ Fase de recuperação pós-crise. Atualizado 30/06/2026.
   ajuda indireta (reduz carga orgânica) e NÃO estagna a ciclagem do biofiltro. Quem segura
   o NH₃ tóxico é Prime + biofiltro. Compatível c/ Prime. Vigiar cor da bag (branco→marrom =
   saturando) → regenerar.
-  SUPERDIMENSIONADO: 125g tratam 500L = 0,25 g/L; p/ 64L bastam ~16g (≈8× a mais). PLANO
-  (próxima manutenção do YBF-500, NÃO durante a crise): integrar uma FRAÇÃO pequena (~16–25g)
-  dentro do filtro como solução permanente — cabe sem sacrificar espuma. Num biofiltro jovem
-  NÃO remover mídia biológica; se precisar de vão, ordem: perlon → espuma mecânica → nunca a
-  biológica. Guardar o restante da resina seco p/ rodízio/regeneração.
+  SUPERDIMENSIONADO: 125g tratam 500L = 0,25 g/L; p/ 64L bastam ~16g (≈8× a mais).
+  ✅ FEITO (04/07): integrado DENTRO do YBF-500 — mas André usou ~120g (a bag inteira, não a
+  fração ~16-25g) e removeu TODAS as esponjas + o perlon degradado (foi além do plano; sem
+  mídia mecânica agora). Excesso de resina é inofensivo; biomídia mantida. Ver "Situação 04/07".
 
 ## Situação 30/06/2026
 - 1 Ocellaris sobreviveu à crise (correção do registro de 27/06).
