@@ -2430,7 +2430,7 @@
     <div style="font-family:var(--font-mono);font-size:11px;letter-spacing:2px;color:var(--teal-bright,#00c8b4);text-transform:uppercase;margin-bottom:10px">🦠 Saché BIO Active (vem com o Ocean Tech)</div>
     <div style="font-size:13.5px;color:rgba(255,255,255,.8);line-height:1.75">
       O saché que acompanha o Ocean Tech Reef Active é <strong>cultura de bactérias</strong> (nitrificantes + degradadoras de matéria orgânica) — <strong>não é anti-umidade, não jogar fora</strong>. É <em>starter</em> de biofiltro.<br>
-      <strong>Dose:</strong> calibrado p/ 250–500L (tanque novo) ou 500–1000L (estabilizado) → num 64L é muito (4–15× a mais). Overdose de bactéria é <strong>inócua</strong>: usar uma fração (se for pó seco, guardar a sobra) ou o saché todo como seguro.<br>
+      <strong>Dose:</strong> o saché é <strong>10 g de pó</strong>, calibrado p/ 250–500L (tanque novo) → num 64L a dose "certa" é <strong>~1,5–2 g</strong> (uma <strong>pitada generosa</strong> / ~½ colher de chá rasa). Overdose de bactéria é <strong>inócua</strong>, então <strong>não precisa de balança</strong> — só não seja tímido. Guardar a sobra seca e fechada (pó dura).<br>
       <strong>Como:</strong> direto no tanque perto da entrada do filtro (ou dentro do YBF-500), <em>nunca</em> no balde de mistura aerando. <strong>Skimmer desligado 2–4h</strong> após dosar (senão "pesca" a bactéria). Prime é compatível.<br>
       <strong>Quando:</strong> ótimo agora (biofiltro reassentando pós-abertura do filtro, TAN residual = comida) ou junto da TPA de 40%.<br>
       <strong>Preparo do sal:</strong> 1kg/28–30L de RO → ~33–36 g/L (bate com os 35 g/L da calculadora). P/ 1.025–1.026 usar o lado ~28L/kg e confirmar no refratômetro.
@@ -4697,7 +4697,7 @@
       </div>
       <div class="calcr-row">
         <span class="calcr-label">Tipo de sal:</span>
-        <select id="sal-tipo" onchange="calcSal()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:4px 8px;font-size:12px;font-family:var(--font-mono,monospace)">
+        <select id="sal-tipo" onchange="calcSal();calcTPAReef()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:4px 8px;font-size:12px;font-family:var(--font-mono,monospace)">
           <option value="verosal" selected>VeroSal Peixes (~33 g/L)</option>
           <option value="oceantech">Ocean Tech Reef Active (~35 g/L · confirmar refratômetro)</option>
         </select>
@@ -4727,7 +4727,7 @@
       <div class="calcr-title">🔄 TPA Marinha</div>
       <div class="calcr-row">
         <span class="calcr-label">% a trocar:</span>
-        <input type="range" id="tpar-pct" min="5" max="25" value="10" oninput="calcTPAReef()" style="width:80px">
+        <input type="range" id="tpar-pct" min="5" max="50" value="10" oninput="calcTPAReef()" style="width:80px">
         <span id="tpar-pct-val" style="color:var(--teal-bright,#00c9b7);font-family:monospace;font-size:13px">10%</span>
       </div>
       <div class="calcr-row">
@@ -4740,7 +4740,7 @@
           <div id="tpar-litros" style="font-size:18px;font-weight:600;color:#e0e0e0;font-family:monospace">5.5L</div>
         </div>
         <div style="text-align:center;background:rgba(0,0,0,.2);border-radius:6px;padding:7px">
-          <div style="font-size:9px;color:#c9a84c;font-family:monospace">VERASAL</div>
+          <div style="font-size:9px;color:#c9a84c;font-family:monospace">SAL</div>
           <div id="tpar-sal" style="font-size:18px;font-weight:600;color:#c9a84c;font-family:monospace">182g</div>
         </div>
         <div style="text-align:center;background:rgba(0,0,0,.2);border-radius:6px;padding:7px">
@@ -4757,13 +4757,6 @@
       <div class="calcr-row">
         <span class="calcr-label">Salinidade atual:</span>
         <input class="calcr-input" type="number" id="salc-atual" value="1.027" min="1.018" max="1.030" step="0.001" oninput="calcSalinidade()">
-      </div>
-      <div class="calcr-row">
-        <span class="calcr-label">Tipo de sal:</span>
-        <select id="sal-tipo" onchange="calcSal()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:4px 8px;font-size:12px;font-family:var(--font-mono,monospace)">
-          <option value="verosal" selected>VeroSal Peixes (~33 g/L)</option>
-          <option value="oceantech">Ocean Tech Reef Active (~35 g/L · confirmar refratômetro)</option>
-        </select>
       </div>
       <div class="calcr-row">
         <span class="calcr-label">Salinidade alvo:</span>
@@ -4887,8 +4880,9 @@
     var pct=parseInt(document.getElementById('tpar-pct')?document.getElementById('tpar-pct').value:10);
     var vol=parseFloat(document.getElementById('tpar-vol')?document.getElementById('tpar-vol').value:55)||55;
     var lit=(vol*pct/100);
-    var sal=Math.round(lit*33);
-    var freq=pct<=10?'1×/sem':pct<=15?'1–2×/sem':'diário (crise)';
+    var tipo=document.getElementById('sal-tipo')?document.getElementById('sal-tipo').value:'verosal';
+    var sal=Math.round(lit*(tipo==='oceantech'?35:33));
+    var freq=pct<=10?'1×/sem':pct<=15?'1–2×/sem':pct<=25?'diário (crise)':'troca única';
     var ep=document.getElementById('tpar-pct-val');
     var el=document.getElementById('tpar-litros');
     var es=document.getElementById('tpar-sal');
@@ -5645,7 +5639,7 @@ function closeModal(e) {
 <input type="number" id="mr-sal-vol" step="0.1" value="10" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcSal()"></div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Tipo de sal:</span>
-<select id="mr-sal-tipo" onchange="mrCalcSal()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:15px;font-family:monospace">
+<select id="mr-sal-tipo" onchange="mrCalcSal();mrCalcTPA()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:15px;font-family:monospace">
 <option value="verosal" selected>VeroSal (~33 g/L)</option>
 <option value="oceantech">Ocean Tech (~35 g/L)</option></select></div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
@@ -5679,7 +5673,7 @@ function closeModal(e) {
 <div style="font-family:monospace;font-size:9px;letter-spacing:2px;color:#00c9b7;text-transform:uppercase;margin-bottom:10px">🔄 TPA Marinha</div>
 <div style="display:flex;align-items:center;gap:8px;margin-bottom:7px;flex-wrap:wrap">
 <span style="font-size:12px;color:rgba(255,255,255,.45);min-width:120px">% trocar:</span>
-<input type="range" id="mr-tpa-pct" min="5" max="25" value="10" oninput="mrCalcTPA()" style="width:80px">
+<input type="range" id="mr-tpa-pct" min="5" max="50" value="10" oninput="mrCalcTPA()" style="width:80px">
 <span id="mr-tpa-pv" style="color:#00c9b7;font-family:monospace;font-size:13px;min-width:32px">10%</span></div>
 <div style="display:flex;align-items:center;gap:8px;margin-bottom:7px">
 <span style="font-size:12px;color:rgba(255,255,255,.45);min-width:120px">Vol. útil (L):</span>
@@ -5689,9 +5683,9 @@ function closeModal(e) {
 <div style="font-size:9px;color:#00c9b7;font-family:monospace">LITROS</div>
 <div id="mr-tpa-l" style="font-size:17px;font-weight:600;color:#e0e0e0;font-family:monospace">5.5L</div></div>
 <div style="text-align:center;background:rgba(0,0,0,.3);border-radius:6px;padding:7px">
-<div style="font-size:9px;color:#c9a84c;font-family:monospace">VERASAL</div>
+<div style="font-size:9px;color:#c9a84c;font-family:monospace">SAL</div>
 <div id="mr-tpa-sal" style="font-size:17px;font-weight:600;color:#c9a84c;font-family:monospace">182g</div></div></div>
-<div style="font-size:11px;color:rgba(255,255,255,.3);margin-top:8px;border-top:1px solid rgba(255,255,255,.07);padding-top:8px">10% semanal. Crise: 15% por 5 dias.</div></div>
+<div style="font-size:11px;color:rgba(255,255,255,.3);margin-top:8px;border-top:1px solid rgba(255,255,255,.07);padding-top:8px">10% semanal · crise 15%. Troca grande (até 50%) = Ocean Tech. O sal segue o "Tipo de sal" do card de mistura.</div></div>
 
 <div style="background:rgba(0,0,0,.3);border:1px solid rgba(0,200,180,.15);border-radius:12px;padding:18px">
 <div style="font-family:monospace;font-size:11px;letter-spacing:2px;color:#00c9b7;text-transform:uppercase;margin-bottom:12px">💉 All for Reef — Jebao</div>
@@ -5752,7 +5746,7 @@ function abrirCalcReef(){document.getElementById("calc-modal-reef").style.displa
 function fecharCalcReef(){document.getElementById("calc-modal-reef").style.display="none";document.body.style.overflow="";}
 document.getElementById("calc-modal-reef").addEventListener("click",function(e){if(e.target===this)fecharCalcReef();});
 function mrCalcSal(){var v=parseFloat(document.getElementById("mr-sal-vol").value)||10;var alvo=parseFloat(document.getElementById("mr-sal-alvo").value)||1.025;var tipo=document.getElementById("mr-sal-tipo")?document.getElementById("mr-sal-tipo").value:"verosal";var base=(tipo==="oceantech")?35:33;var gl=base+Math.round((alvo-1.025)*1000);var er=document.getElementById("mr-sal-r");if(er)er.textContent=Math.round(v*gl*10)/10;}
-function mrCalcTPA(){var pct=parseInt(document.getElementById("mr-tpa-pct").value);var vol=parseFloat(document.getElementById("mr-tpa-vol").value)||55;var lit=vol*pct/100;var ep=document.getElementById("mr-tpa-pv");var el=document.getElementById("mr-tpa-l");var es=document.getElementById("mr-tpa-sal");if(ep)ep.textContent=pct+"%";if(el)el.textContent=lit.toFixed(1)+"L";if(es)es.textContent=Math.round(lit*33)+"g";}
+function mrCalcTPA(){var pct=parseInt(document.getElementById("mr-tpa-pct").value);var vol=parseFloat(document.getElementById("mr-tpa-vol").value)||55;var lit=vol*pct/100;var tipo=document.getElementById("mr-sal-tipo")?document.getElementById("mr-sal-tipo").value:"verosal";var gl=(tipo==="oceantech")?35:33;var ep=document.getElementById("mr-tpa-pv");var el=document.getElementById("mr-tpa-l");var es=document.getElementById("mr-tpa-sal");if(ep)ep.textContent=pct+"%";if(el)el.textContent=lit.toFixed(1)+"L";if(es)es.textContent=Math.round(lit*gl)+"g";}
 function mrCalcSalC(){
   var a=parseFloat(document.getElementById('mr-salc-a').value)||1.027;
   var t=parseFloat(document.getElementById('mr-salc-t').value)||1.025;

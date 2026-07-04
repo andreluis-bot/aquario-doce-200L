@@ -123,9 +123,10 @@ Lógica: subir parâmetros agora (Ocean Tech) → estabilizar depois (Tropic Mar
 **Saché BIO Active (vem junto do Ocean Tech Reef Active) — 04/07:** é CULTURA DE BACTÉRIAS
 (nitrificantes + degradadoras de matéria orgânica), o mesmo princípio do avulso "Ocean Tech Bio
 Active". ⚠ NÃO é anti-umidade/sílica — não jogar fora. Starter de biofiltro.
-- Dose do saché: 250–500L (tanque novo) / 500–1000L (estabilizado) → p/ 64L é MUITO (4–15× a
-  mais). Overdose de bactéria é INÓCUA (excedente morre por falta de comida). Usar uma fração
-  (se for pó seco, guardar a sobra em pote seco) OU o saché todo como seguro — não erra.
+- Dose do saché: é 10g de PÓ (confirmado 04/07), calibrado p/ 250–500L (novo) / 500–1000L
+  (estabilizado) → p/ 64L a dose "certa" é ~1,5–2g (pitada generosa / ~½ colher de chá rasa).
+  Overdose de bactéria é INÓCUA → NÃO precisa de balança, só não ser tímido. Guardar a sobra
+  seca e fechada (pó dura). NÃO é sílica/anti-umidade.
 - Onde: direto no tanque perto da entrada do YBF-500 (ou dentro do filtro), NÃO no balde de
   mistura aerando (sem superfície a bactéria se perde). Skimmer DESLIGADO 2–4h após dosar
   (senão "pesca" a bactéria). Prime é compatível (mantém a amônia disponível como alimento).
