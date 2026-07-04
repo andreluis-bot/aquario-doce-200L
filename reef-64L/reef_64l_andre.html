@@ -5627,18 +5627,23 @@ function closeModal(e) {
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px">
 
 <div style="background:rgba(0,0,0,.3);border:1px solid rgba(0,200,180,.15);border-radius:12px;padding:18px">
-<div style="font-family:monospace;font-size:11px;letter-spacing:2px;color:#00c9b7;text-transform:uppercase;margin-bottom:12px">🧂 VeroSal Peixes</div>
+<div style="font-family:monospace;font-size:11px;letter-spacing:2px;color:#00c9b7;text-transform:uppercase;margin-bottom:12px">🧂 Sal — Mistura</div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Volume (L):</span>
 <input type="number" id="mr-sal-vol" step="0.1" value="10" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:16px;width:85px;font-family:monospace" oninput="mrCalcSal()"></div>
 <div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
+<span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Tipo de sal:</span>
+<select id="mr-sal-tipo" onchange="mrCalcSal()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:15px;font-family:monospace">
+<option value="verosal" selected>VeroSal Peixes (~33 g/L)</option>
+<option value="oceantech">Ocean Tech Reef Active (~35 g/L)</option></select></div>
+<div style="display:flex;align-items:center;gap:10px;margin-bottom:9px;flex-wrap:wrap">
 <span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Salinidade:</span>
 <select id="mr-sal-alvo" onchange="mrCalcSal()" style="background:rgba(0,200,180,.06);border:1px solid rgba(0,200,180,.2);color:#e0e0e0;border-radius:6px;padding:5px 10px;font-size:15px;font-family:monospace">
-<option value="32">1.024</option><option value="33" selected>1.025</option><option value="34">1.026</option></select></div>
-<div style="display:flex;align-items:center;gap:10px;margin-bottom:9px"><span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">VeroSal:</span>
+<option value="1.024">1.024</option><option value="1.025" selected>1.025</option><option value="1.026">1.026</option></select></div>
+<div style="display:flex;align-items:center;gap:10px;margin-bottom:9px"><span style="font-size:15px;color:rgba(255,255,255,.45);min-width:140px">Sal:</span>
 <span style="font-size:25px;font-weight:600;color:#00c9b7;font-family:monospace" id="mr-sal-r">330</span>
 <span style="font-size:14px;color:rgba(255,255,255,.4);margin-left:2px">g</span></div>
-<div style="font-size:14px;color:rgba(255,255,255,.3);margin-top:10px;border-top:1px solid rgba(255,255,255,.07);padding-top:10px">⚠ <strong style="color:#c9a84c">VeroSal Peixes</strong> — enriquecer com AllForReef. Quando acabar → VeroSal Corais.</div></div>
+<div style="font-size:14px;color:rgba(255,255,255,.3);margin-top:10px;border-top:1px solid rgba(255,255,255,.07);padding-top:10px">⚠ <strong style="color:#c9a84c">VeroSal Peixes</strong> ~33 g/L — enriquecer com AllForReef. <strong style="color:#00c9b7">Ocean Tech Reef Active</strong> ~35 g/L = passo 2 da escada (sobe Ca/KH/Mg). Confirmar no refratômetro.</div></div>
 
 <div style="background:rgba(0,0,0,.3);border:1px solid rgba(201,168,76,.25);border-radius:12px;padding:18px">
 <div style="font-family:monospace;font-size:11px;letter-spacing:2px;color:#c9a84c;text-transform:uppercase;margin-bottom:12px">⚗️ Enriquecimento AllForReef</div>
@@ -5734,7 +5739,7 @@ function closeModal(e) {
 function abrirCalcReef(){document.getElementById("calc-modal-reef").style.display="block";document.body.style.overflow="hidden";mrInit();}
 function fecharCalcReef(){document.getElementById("calc-modal-reef").style.display="none";document.body.style.overflow="";}
 document.getElementById("calc-modal-reef").addEventListener("click",function(e){if(e.target===this)fecharCalcReef();});
-function mrCalcSal(){var v=parseFloat(document.getElementById("mr-sal-vol").value)||10;var gl=parseFloat(document.getElementById("mr-sal-alvo").value)||33;var er=document.getElementById("mr-sal-r");if(er)er.textContent=Math.round(v*gl*10)/10;}
+function mrCalcSal(){var v=parseFloat(document.getElementById("mr-sal-vol").value)||10;var alvo=parseFloat(document.getElementById("mr-sal-alvo").value)||1.025;var tipo=document.getElementById("mr-sal-tipo")?document.getElementById("mr-sal-tipo").value:"verosal";var base=(tipo==="oceantech")?35:33;var gl=base+Math.round((alvo-1.025)*1000);var er=document.getElementById("mr-sal-r");if(er)er.textContent=Math.round(v*gl*10)/10;}
 function mrCalcTPA(){var pct=parseInt(document.getElementById("mr-tpa-pct").value);var vol=parseFloat(document.getElementById("mr-tpa-vol").value)||55;var lit=vol*pct/100;var ep=document.getElementById("mr-tpa-pv");var el=document.getElementById("mr-tpa-l");var es=document.getElementById("mr-tpa-sal");if(ep)ep.textContent=pct+"%";if(el)el.textContent=lit.toFixed(1)+"L";if(es)es.textContent=Math.round(lit*33)+"g";}
 function mrCalcSalC(){
   var a=parseFloat(document.getElementById('mr-salc-a').value)||1.027;
