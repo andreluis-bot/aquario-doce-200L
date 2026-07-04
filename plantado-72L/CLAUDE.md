@@ -36,10 +36,15 @@ Resto da fauna OK — Betta, Neon, Cardinals e Cory sem sinais de estresse.
 que o Cardinal) e (2) responder à mortandade dos tetras; a fauna melhorou na faixa mais fria.
 Bônus: água fria segura mais O₂ (relevante no canister fechado com CO₂). Não é improviso.
 
-## TDS
-04/07: 107 ppm — mole, na faixa ideal p/ o plantado. O medidor de TDS do RO/DI serve p/ água
-doce (não p/ salgada). Interpretador de faixas na seção Calculadoras do guia. TDS não substitui
-GH/KH — usar delta (torneira→tanque) e tendência (subindo entre TPAs = fertilizante acumulando).
+## TDS / água de origem
+04/07: tanque 107 ppm · fonte (caixa d'água) ~37 ppm — água MUITO mole. O medidor de TDS do RO/DI
+serve p/ água doce (não p/ salgada). Interpretador de faixas na seção Calculadoras do guia.
+O delta (37→107) = o quanto aquasoil/fertilizante endurecem (subindo entre TPAs = fert acumulando).
+TDS não substitui GH/KH. Reposição de evaporação: RO ~1 L/semana.
+INSIGHT 04/07 (manejo mínimo confirmado): reduzir a FREQUÊNCIA das TPAs estabilizou o tanque e a
+mortalidade caiu. Água muito mole (tampão baixo) + aquasoil (abaixa KH) + CO₂ = pH sensível →
+TPAs grandes/frequentes causam swing; menos TPA = equilíbrio estável.
+⚠ não zerar TPA (exporta nitrato). Registrado em licoes-aprendidas.html.
 
 ## Histórico relevante (24/06/2026)
 - 1 dos 2 Ram bolivianos ♀ morreu 24/06 por provável problema individual (brânquia/lote fraco).

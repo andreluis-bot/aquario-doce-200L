@@ -74,10 +74,15 @@ Isso ULTRAPASSA o limite de 145L que o guia (`aquario_guia.html`) definia como
 - 1 Characidium fasciatum ("mocinha") — adicionado 22/06 (André comprou 2: 1 aqui,
   1 no 72L). Decisão apesar do bioload acima de 145L e fundo lotado; vigiar alimentação.
 
-## TDS
-04/07: 147 ppm — mole, na faixa ideal p/ o biótopo amazônico. O medidor de TDS do RO serve p/
-água doce (não p/ salgada). Interpretador de faixas na seção Calculadoras do guia. TDS não
-substitui GH/KH — usar delta (torneira→tanque) e tendência.
+## TDS / água de origem
+04/07: tanque 147 ppm · fonte (caixa d'água) ~37 ppm — água MUITO mole. O medidor de TDS do RO
+serve p/ água doce (não p/ salgada). Interpretador de faixas na seção Calculadoras do guia.
+O delta (37→147) = o quanto substrato/hardscape/bioload endurecem. TDS não substitui GH/KH —
+usar delta e tendência. Reposição de evaporação: RO ~1 L/semana.
+INSIGHT 04/07 (manejo mínimo confirmado): reduzir a FREQUÊNCIA das TPAs estabilizou o tanque e a
+mortalidade caiu progressivamente. Água muito mole = tampão de pH baixo → TPAs grandes/frequentes
+causam swing de pH (estresse oculto); menos TPA = o tanque segura um equilíbrio estável.
+⚠ não zerar TPA (ela exporta nitrato). Registrado em licoes-aprendidas.html.
 
 ## Protocolo de mortes
 Qualquer morte → TPA de precaução (ex.: 30L em 16/06), independente dos índices.
