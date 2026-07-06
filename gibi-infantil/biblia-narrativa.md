@@ -13,8 +13,12 @@
 ## 1. Conceito
 
 Três "mundos" dentro de casa (o Rio Escuro, o Jardim Encantado, o Recife de Cristal).
-Em cada um vive um bichinho corajoso que aprende, do jeito difícil, a **maior lição do
-aquarista**: *devagar, um de cada vez, e confie nos pequenos que trabalham sem aparecer.*
+Quem nos leva por dentro deles são **duas crianças — a MANU (menina) e o THÉO (menino)** —,
+encolhidas pela magia da Gota para respirar e nadar na água e viver as aventuras junto com os
+bichos. **São eles os heróis com quem a leitora e o leitor se identificam** (por isso, uma menina
+e um menino, lado a lado). Em cada mundo eles ganham um **melhor amigo bicho** e aprendem, do jeito
+difícil, a **maior lição do aquarista**: *devagar, um de cada vez, e confie nos pequenos que
+trabalham sem aparecer.*
 
 - **Público:** a partir de 8 anos.
 - **Formato:** gibi/HQ, **pouco texto** — só o balão necessário. A imagem conta a história.
@@ -30,6 +34,11 @@ aquarista**: *devagar, um de cada vez, e confie nos pequenos que trabalham sem a
 Os três mundos são ligados por **A GOTA** — uma gotinha d'água narradora que já viajou pelos
 três (ela evapora de um, vira nuvem, e volta como água nova — é a mesma "água de reposição"
 da vida real). A Gota abre e fecha cada aventura, como uma vovó contando causos.
+
+E são ligados também pelos **heróis: MANU e THÉO**, dois amigos de ~8 anos que a Gota **encolhe
+com um toque de luz** para que possam respirar e nadar dentro da água. Eles entram nos três mundos,
+fazem amizade com os bichos, vivem os sustos e as perdas, e aprendem — junto com quem lê — a grande
+lição. São a **constante da trilogia** (aparecem nos três livros).
 
 **A grande verdade da trilogia (o fio invisível):**
 - **AS FAÍSCAS** = os heróis invisíveis. São pontinhos de luz que moram nas pedras e na mídia
@@ -47,7 +56,19 @@ da vida real). A Gota abre e fecha cada aventura, como uma vovó contando causos
 
 > Cole a ficha do personagem dentro do prompt sempre que ele aparecer, para a IA manter o
 > mesmo desenho em todas as páginas.
+>
+> ⚙ **Manu e Théo podem ser trocados por crianças de verdade** (nomes/aparência de filhos, sobrinhos,
+> netos do André). É só ajustar as fichas abaixo — o resto do roteiro continua igual.
 
+- **MANU (heroína):** menina brasileira, ~8 anos, **pele parda/morena**, cabelo castanho **cacheado e
+  volumoso** preso num rabo alto, olhos castanhos grandes e vivos, sardinhas. Veste roupa de aventura
+  colorida (regata coral, shortinho, óculos de mergulho na testa). **Destemida, curiosa e observadora** —
+  a primeira a mergulhar; é ela que "sente" a água e confia nos pequenos (paciência com coragem).
+- **THÉO (herói):** menino brasileiro, ~8 anos, **pele negra retinta**, cabelo **crespo curto**, olhos
+  grandes expressivos, sorriso banguela (faltando um dente de leite). Veste camiseta listrada, short e um
+  snorkel. **Coração enorme e entusiasmado** — ama tanto os bichos que quer todos os amigos de uma vez;
+  ao longo da trilogia aprende a **ter paciência** (o arco dele). *Nunca é culpado das perdas — quem erra
+  é o Gigante; o Théo só sente e cresce.*
 - **A GOTA (narradora):** uma gotinha d'água translúcida, azul-clara, com carinha doce, dois
   olhinhos brilhantes e um sorriso sereno; deixa um rastro de brilho. Flutua. Voz de vovó gentil.
 - **AS FAÍSCAS:** cardumezinho de pontos de luz dourado-esverdeados (como vaga-lumes minúsculos),
@@ -92,6 +113,9 @@ da vida real). A Gota abre e fecha cada aventura, como uma vovó contando causos
 
 ## 6. Elenco por aventura (resumo — fichas completas nos arquivos)
 
+**Em todas as três, os heróis são a MANU e o THÉO** (as crianças). Os bichos abaixo são o
+**melhor amigo/guia** de cada mundo e carregam os memoriais dos tanques reais:
+
 - **Aventura 1 · O Rio Escuro (Amazônico):** *Pinta* (acará-bandeira Koi Marble, herói), *Brasinha* e os
   *Focinhos-de-Brasa* (cardume de tetras de focinho vermelho — os sentinelas), *Rei Dourado* (ramirezi
   ouro véu, o "valentão" que vira amigo), *Vovô Cascudo* (ancistrus sábio), a *Turma da Faxina* (corydoras).
@@ -115,6 +139,13 @@ da vida real). A Gota abre e fecha cada aventura, como uma vovó contando causos
 ---
 
 ## 8. O meta-arco da trilogia (o arco secreto do Gigante)
+
+**Os heróis (Manu & Théo) têm o arco visível.** A Manu já chega sabendo observar e confiar no tempo
+(a paciência corajosa) — é ela que diz "espera" e acredita nos pequenos. O Théo, de coração enorme,
+quer sempre *mais amigos, mais magia, agora*, e vibra quando o Gigante traz muitos — sem saber o perigo.
+Livro a livro, o Théo aprende — com a Manu, com os bichos e com as saudades — a **esperar**; até que, no
+Recife, os dois já ensinam a lição em vez de só sofrê-la. As crianças são a **esperança**: aprendem cedo
+o que o Gigante aprendeu tarde.
 
 O verdadeiro protagonista escondido é **o Gigante**, que aprende ao longo dos três livros — igual
 ao André de verdade. É o coração emocional que amarra tudo:

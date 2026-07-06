@@ -3,6 +3,11 @@
 Guia infantil ilustrado, em formato de **gibi**, contando **3 aventuras** — uma por aquário — unidas
 por uma trilogia com heróis, plot twist, perda tratada com carinho e uma lição que é ciência de verdade.
 
+**Os heróis são a MANU (menina) e o THÉO (menino)** — duas crianças que a Gota encolhe para mergulhar
+nos três mundos —, para que toda leitora e todo leitor se identifiquem. Em cada mundo eles ganham um
+melhor amigo bicho (Pinta/Brasinha, Nen, Floco). *Podem ser trocados por crianças de verdade — é só
+ajustar as fichas na bíblia.*
+
 ## Arquivos
 - **[biblia-narrativa.md](biblia-narrativa.md)** — a fundação: universo, personagens, tom, **estilo visual**,
   fichas para consistência, regras de prompt e o **meta-arco** (leia primeiro).
