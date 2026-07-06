@@ -5516,10 +5516,8 @@ function show(id, btn) {
     }
   }
 
-  var _sec=document.getElementById(id), _nav=document.querySelector('.nav');
-  var _navH=_nav? _nav.getBoundingClientRect().height : 0;
-  if(_sec){ window.scrollTo({ top: _sec.getBoundingClientRect().top + window.scrollY - _navH - 8, behavior: 'smooth' }); }
-  if(_nav && btn && _nav.scrollWidth>_nav.clientWidth){ _nav.scrollTo({ left: btn.offsetLeft - _nav.clientWidth/2 + btn.offsetWidth/2, behavior: 'smooth' }); }
+  var _sec=document.getElementById(id);
+  if(_sec){ window.scrollTo({ top: _sec.getBoundingClientRect().top + window.scrollY - 14, behavior: 'smooth' }); }
 }
 
 // Zoom modal for reef images

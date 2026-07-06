@@ -61,7 +61,41 @@
     }
   }
 
+  // ---- Menu drawer (hambúrguer) ----
+  function buildDrawer() {
+    var nav = document.querySelector('nav.nav');
+    if (!nav || document.querySelector('.pd-burger')) return;
+
+    // cabeçalho fixo dentro do drawer
+    var head = document.createElement('div');
+    head.className = 'pd-nav-head';
+    head.innerHTML = '<b>Navegação</b><button class="pd-nav-close" aria-label="Fechar menu">✕</button>';
+    nav.insertBefore(head, nav.firstChild);
+
+    // botão hambúrguer
+    var burger = document.createElement('button');
+    burger.className = 'pd-burger';
+    burger.setAttribute('aria-label', 'Abrir menu de navegação');
+    burger.innerHTML = '<span class="pd-burger-ico">☰</span><span class="pd-burger-txt">Menu</span>';
+    document.body.appendChild(burger);
+
+    // fundo escurecido
+    var back = document.createElement('div');
+    back.className = 'pd-nav-backdrop';
+    document.body.appendChild(back);
+
+    function openNav() { document.body.classList.add('pd-nav-open'); }
+    function closeNav() { document.body.classList.remove('pd-nav-open'); }
+    burger.addEventListener('click', openNav);
+    back.addEventListener('click', closeNav);
+    head.querySelector('.pd-nav-close').addEventListener('click', closeNav);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeNav(); });
+    // escolher uma seção fecha o menu
+    nav.addEventListener('click', function (e) { if (e.target.closest('.nav-btn, a')) closeNav(); });
+  }
+
+  function initAll() { build(); buildDrawer(); }
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', build);
-  } else { build(); }
+    document.addEventListener('DOMContentLoaded', initAll);
+  } else { initAll(); }
 })();
