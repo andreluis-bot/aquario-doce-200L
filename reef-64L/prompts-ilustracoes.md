@@ -11,7 +11,9 @@
 
 ### ⚠ Regras anti-desvio (LER ANTES DE GERAR)
 - **Execute CADA prompt à risca, UM DE CADA VEZ.** NÃO invente um "guia genérico de reef"; não crie painéis fora dos prompts.
-- **Este é um NANO REEF em RECUPERAÇÃO pós-crise — NÃO é um reef maduro cheio de corais.** Hoje ainda **NÃO há corais** no tanque (são plano futuro): só macroalga + peixes sobreviventes + CUC. Só represente corais nos prompts que pedem explicitamente (hero, roadmap, anatomia de pólipo).
+- **Este é um NANO REEF em RECUPERAÇÃO pós-crise — NÃO é um reef maduro cheio de corais.** Hoje ainda **NÃO há corais** no tanque (são plano futuro): só macroalga + peixes sobreviventes + CUC. Só represente corais nos prompts que pedem explicitamente (hero, roadmap, anatomia de pólipo/anêmona).
+- **⚠ Tanque SKIMMERLESS (desde 04/07/2026):** NÃO existe skimmer/escumador no sistema. A exportação de orgânicos é feita por **resina (Purigen/AquaPure dentro do filtro YBF-500) + macroalga + TPA**. NUNCA desenhar nem citar skimmer.
+- **⚠ Foco (desde 05/07/2026): ANÊMONA + corais MOLES, manejo mínimo — NÃO é LPS/SPS.** Quando o prompt pedir corais, representar cogumelos (Discosoma/Rhodactis), Zoanthus/Palythoa, leathers (Sarcophyton) e a anêmona Lemon BTA (Entacmaea quadricolor). NADA de Hammer/Torch/Acan/Blasto como meta.
 - **Fauna real:** **1** peixe-palhaço Ocellaris Snowflake **sobrevivente** (o par morreu na crise — NÃO representar um casal vivo), 1 Blênio Verde (Breno), CUC (1 caramujo Turbo + 1 paguro), macroalga Atomic Broccoli. Camarão-limpador e mais corais são PLANEJADOS, não presentes.
 - **Parâmetros-alvo reais:** Salinidade 1.025–1.026 · Temp 25–26 °C · pH 8,1–8,4 · KH 8–9 dKH · Ca 420–440 · Mg 1300–1350 · NO₃ < 20.
 - **Química correta:** amônia = NH₃/NH₄⁺, nitrito = NO₂⁻, nitrato = NO₃⁻ (nunca trocar).
@@ -22,7 +24,7 @@
 - **Seção:** Início/Hero · **Estilo:** realismo cinematográfico · **Sem texto** · 16:9
 
 ```
-Ilustração cinematográfica (16:9) de um nano aquário marinho de recife (reef) de 64 litros sob luz azul-actínica intensa. Rochas vivas formando um pequeno arco, cobertas de corais LPS coloridos e fluorescentes (Hammer/Euphyllia, Torch, Acan, Zoanthus, cogumelos Discosoma) que brilham em verde-neon, laranja e roxo sob a luz azul. Um peixe-palhaço Ocellaris "Snowflake" (branco e laranja) nadando entre os tentáculos. Água marinha absolutamente cristalina, partículas suspensas cintilando, leve movimento das bombas. Atmosfera de um pedaço vivo do oceano dentro de casa — vibrante, exótico, hipnótico. Paleta azul-profundo com acentos fluorescentes coral e teal. Sem texto, sem marca d'água.
+Ilustração cinematográfica (16:9) de um nano aquário marinho de recife (reef) de 64 litros sob luz azul-actínica intensa. Rochas vivas formando um pequeno arco, cobertas de corais MOLES coloridos e fluorescentes (cogumelos Discosoma/Rhodactis, Zoanthus/Palythoa, leather Sarcophyton) e uma ANÊMONA Lemon BTA (Entacmaea quadricolor) de pontas coloridas, brilhando em verde-neon, laranja e roxo sob a luz azul. Um peixe-palhaço Ocellaris "Snowflake" (branco e laranja) nadando entre os tentáculos da anêmona. Água marinha absolutamente cristalina, partículas suspensas cintilando, leve movimento das bombas. Atmosfera de um pedaço vivo do oceano dentro de casa — vibrante, exótico, hipnótico. Paleta azul-profundo com acentos fluorescentes coral e teal. Sem texto, sem marca d'água.
 ```
 
 ---
@@ -31,16 +33,16 @@ Ilustração cinematográfica (16:9) de um nano aquário marinho de recife (reef
 - **Seção:** Zonas · **Estilo:** infográfico / diagrama · **Com rótulos (PT-BR)** · 16:9
 
 ```
-Infográfico de VISTA FRONTAL de um nano reef de 64 cm, mostrando as zonas de posicionamento por LUZ e FLUXO, com rótulos e setas. Marcar: "topo — alta luz (corais SPS/duros no futuro)", "meio — luz e fluxo médios (LPS: Hammer, Torch, Acan)", "base/sombra — pouca luz (cogumelos, Zoanthus)", a posição do "skimmer" e do "filtro YBF-500" atrás da rocha, a "bomba de circulação (wavemaker)" na lateral criando fluxo em diagonal (setas curvas), e a "macroalga (refúgio de nutrientes)". Estilo de diagrama editorial limpo, rocha estilizada em corte, água em degradê azul. Rótulos em PORTUGUÊS DO BRASIL. Paleta escura com teal e coral. Sem marca d'água.
+Infográfico de VISTA FRONTAL de um nano reef de 64 cm, mostrando as zonas de posicionamento por LUZ e FLUXO, com rótulos e setas. Marcar: "topo — alta luz (corais moles mais exigentes / anêmona)", "meio — luz e fluxo médios (anêmona Lemon BTA, corais moles)", "base/sombra — pouca luz (cogumelos, Zoanthus)", a posição do "filtro YBF-500 (com resina Purigen dentro)" atrás da rocha, a "bomba de circulação (wavemaker)" na lateral criando fluxo em diagonal (setas curvas), e a "macroalga (exportação de nutrientes)". ⚠ Tanque SKIMMERLESS — NÃO desenhar skimmer. Estilo de diagrama editorial limpo, rocha estilizada em corte, água em degradê azul. Rótulos em PORTUGUÊS DO BRASIL. Paleta escura com teal e coral. Sem marca d'água.
 ```
 
 ---
 
-## REEF-03 · Ciclo do nitrogênio marinho + papel do skimmer
+## REEF-03 · Ciclo do nitrogênio marinho + exportação sem skimmer (resina + macroalga)
 - **Seção:** Ciclagem · **Estilo:** infográfico · **Com rótulos (PT-BR) — química exata** · 1:1 ou 4:3
 
 ```
-Infográfico do CICLO DO NITROGÊNIO em um aquário MARINHO de recife, mostrando a sequência com setas: "matéria orgânica (ração, dejetos)" → "AMÔNIA (NH₃/NH₄⁺)" → (bactérias) → "NITRITO (NO₂⁻)" → (bactérias) → "NITRATO (NO₃⁻)" → removido por "troca de água, macroalga e skimmer". Incluir, ANTES da amônia, um destaque: um SKIMMER (escumador) removendo os compostos orgânicos dissolvidos (DOC) da água em forma de espuma marrom, com a legenda "o skimmer tira o orgânico ANTES de virar amônia — alivia o biofiltro". Ícones de bactérias sobre a rocha viva, um coral e um peixe. Rótulos EXATOS em PORTUGUÊS DO BRASIL (nitrito = NO₂, nitrato = NO₃). Estilo infográfico educativo, paleta azul-escuro, teal e coral. Sem marca d'água.
+Infográfico do CICLO DO NITROGÊNIO em um aquário MARINHO de recife, mostrando a sequência com setas: "matéria orgânica (ração, dejetos)" → "AMÔNIA (NH₃/NH₄⁺)" → (bactérias) → "NITRITO (NO₂⁻)" → (bactérias) → "NITRATO (NO₃⁻)" → removido por "troca de água (TPA) e macroalga". Incluir, ANTES da amônia, um destaque: uma bag de RESINA (Purigen/AquaPure) DENTRO do filtro YBF-500 adsorvendo os compostos orgânicos dissolvidos (DOC) da água, com a legenda "a resina tira o orgânico ANTES de virar amônia — alivia o biofiltro (tanque SEM skimmer)". Ícones de bactérias sobre a rocha viva, um coral e um peixe. Rótulos EXATOS em PORTUGUÊS DO BRASIL (nitrito = NO₂, nitrato = NO₃). Estilo infográfico educativo, paleta azul-escuro, teal e coral. Sem marca d'água.
 ```
 
 ---
@@ -49,7 +51,7 @@ Infográfico do CICLO DO NITROGÊNIO em um aquário MARINHO de recife, mostrando
 - **Seção:** Parâmetros · **Estilo:** infográfico tipo dashboard · **Com valores (PT-BR)** · 16:9 ou 4:3
 
 ```
-Infográfico tipo PAINEL/DASHBOARD com mostradores (gauges) elegantes exibindo os parâmetros-alvo de um nano reef LPS, cada um com seu nome e faixa: "Salinidade 1.025–1.026", "Temperatura 25–26 °C", "pH 8,1–8,4", "Alcalinidade (KH) 8–9 dKH", "Cálcio (Ca) 420–440 ppm", "Magnésio (Mg) 1300–1350 ppm", "Nitrato (NO₃) < 20 ppm". Estilo de painel de instrumentos moderno e limpo, mostradores circulares com a faixa verde destacada. Valores EXATOS em PORTUGUÊS DO BRASIL (usar ponto no decimal da salinidade). Paleta escura, teal, verde e coral. Sem marca d'água.
+Infográfico tipo PAINEL/DASHBOARD com mostradores (gauges) elegantes exibindo os parâmetros-alvo de um nano reef de corais moles + anêmona, cada um com seu nome e faixa: "Salinidade 1.025–1.026", "Temperatura 25–26 °C", "pH 8,1–8,4", "Alcalinidade (KH) 8–9 dKH", "Cálcio (Ca) 420–440 ppm", "Magnésio (Mg) 1300–1350 ppm", "Nitrato (NO₃) < 20 ppm". Estilo de painel de instrumentos moderno e limpo, mostradores circulares com a faixa verde destacada. Valores EXATOS em PORTUGUÊS DO BRASIL (usar ponto no decimal da salinidade). Paleta escura, teal, verde e coral. Sem marca d'água.
 ```
 
 ---
@@ -76,7 +78,7 @@ Infográfico em forma de ESCADA de 3 degraus ascendentes, mostrando a estratégi
 - **Seção:** Fauna / Roadmap de Corais · **Estilo:** infográfico timeline · **Com rótulos (PT-BR)** · 16:9
 
 ```
-Infográfico tipo LINHA DO TEMPO/ROADMAP horizontal mostrando a ordem de entrada dos corais num nano reef conforme o sistema amadurece e os parâmetros sobem. Quatro fases da esquerda para a direita: "Fase 1 — Ciclagem (só macroalga)", "Fase 2 — Peixe-only + troca gradual de sal", "Fase 3 — Primeiros corais moles/cogumelos (Ca >350, KH >6,5)", "Fase 4 — LPS: Hammer, Torch, Acan, Blasto (Ca >400, KH >8, estável)". Cada fase com um ícone de coral representativo desenhado. Legenda-chave em destaque: "ESTABILIDADE supera valor absoluto — KH 8 estável mata menos que KH 9 oscilando". Estilo infográfico moderno. Rótulos EXATOS em PORTUGUÊS DO BRASIL. Paleta azul-escuro, teal, coral. Sem marca d'água.
+Infográfico tipo LINHA DO TEMPO/ROADMAP horizontal mostrando a ordem de entrada dos corais num nano reef conforme o sistema amadurece e os parâmetros sobem. Quatro fases da esquerda para a direita: "Fase 1 — Ciclagem (só macroalga)", "Fase 2 — Peixe-only + troca gradual de sal", "Fase 3 — Primeiros corais moles/cogumelos (Ca >350, KH >6,5)", "Fase 4 — Anêmona Lemon BTA + corais moles estabelecidos (sistema maduro e estável; SEM LPS/SPS)". Cada fase com um ícone de coral representativo desenhado. Legenda-chave em destaque: "ESTABILIDADE supera valor absoluto — KH 8 estável mata menos que KH 9 oscilando". Estilo infográfico moderno. Rótulos EXATOS em PORTUGUÊS DO BRASIL. Paleta azul-escuro, teal, coral. Sem marca d'água.
 ```
 
 ---
@@ -85,16 +87,16 @@ Infográfico tipo LINHA DO TEMPO/ROADMAP horizontal mostrando a ordem de entrada
 - **Seção:** Fauna · **Estilo:** ilustração científica realista · **Com nomes (PT-BR)** · 16:9 ou 3:4
 
 ```
-Pôster de identificação em ILUSTRAÇÃO CIENTÍFICA REALISTA reunindo a fauna de um nano reef marinho, cada espécie desenhada com precisão e nome por baixo: "Peixe-palhaço Ocellaris Snowflake", "Blênio Verde", "Neon Goby (peixe-limpador)", "Camarão-limpador (Lysmata amboinensis)", "Caramujo Turbo", "Paguro (ermitão)", "Macroalga Atomic Broccoli". Disposição elegante de painel marinho, fundo azul-escuro com brilho actínico. Nomes em PORTUGUÊS DO BRASIL, grafia correta. Paleta natural realista sob luz azul de reef. Sem marca d'água.
+Pôster de identificação em ILUSTRAÇÃO CIENTÍFICA REALISTA reunindo a fauna de um nano reef marinho, cada espécie desenhada com precisão e nome por baixo. PRESENTES hoje: "Peixe-palhaço Ocellaris Snowflake", "Blênio Verde (Breno)", "Caramujo Turbo", "Paguro (ermitão)", "Macroalga Atomic Broccoli". Marcar claramente com o rótulo "(planejado)": "Neon Goby (limpador)", "Camarão-limpador (Lysmata amboinensis)", "Anêmona Lemon BTA". Disposição elegante de painel marinho, fundo azul-escuro com brilho actínico. Nomes em PORTUGUÊS DO BRASIL, grafia correta. Paleta natural realista sob luz azul de reef. Sem marca d'água.
 ```
 
 ---
 
-## REEF-09 · Anatomia de um pólipo LPS
+## REEF-09 · Anatomia de uma anêmona / coral mole
 - **Seção:** Comportamental · **Estilo:** diagrama científico em corte · **Com rótulos (PT-BR)** · 3:4 ou 1:1
 
 ```
-Diagrama científico em CORTE de um pólipo de coral LPS (tipo Euphyllia/Acanthastrea), mostrando a anatomia e o funcionamento, com linhas de chamada e rótulos: "tentáculos (captura de alimento e defesa)", "boca / disco oral", "zooxantelas (algas simbiontes que fazem fotossíntese e alimentam o coral)", "tecido (pólipo)", "esqueleto de carbonato de cálcio (calcificação — consome Ca e KH)". Incluir setas indicando "luz → fotossíntese" e "Ca + KH → crescimento do esqueleto". Estilo de ilustração de livro de biologia marinha, limpo e didático, cores vivas do coral. Rótulos EXATOS em PORTUGUÊS DO BRASIL. Fundo escuro, acentos teal e coral. Sem marca d'água.
+Diagrama científico em CORTE de uma ANÊMONA marinha (Bubble-Tip / Entacmaea quadricolor) e, ao lado, um pólipo de coral MOLE (cogumelo/Zoanthus), mostrando a anatomia com linhas de chamada e rótulos: "tentáculos com cnidócitos (captura e defesa)", "boca / disco oral", "zooxantelas (algas simbiontes que fazem fotossíntese e nutrem o animal)", "coluna / tecido", "disco pedal (pé que fixa na rocha)". Incluir a relação simbiótica com o peixe-palhaço (a anêmona abriga, o palhaço protege) e setas "luz → fotossíntese → energia". Observação em destaque: "anêmonas e corais moles NÃO formam esqueleto calcário pesado — por isso exigem menos Ca/KH que LPS". Estilo de ilustração de biologia marinha, limpo e didático. Rótulos EXATOS em PORTUGUÊS DO BRASIL. Fundo escuro, acentos teal e coral. Sem marca d'água.
 ```
 
 ---
