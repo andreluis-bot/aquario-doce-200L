@@ -81,7 +81,7 @@ Prancha de ILUSTRAÇÃO BOTÂNICA vintage (estilo herbário científico do sécu
 - **Seção:** Fauna · **Estilo:** ilustração científica realista, tipo pôster de identificação · **Com nomes (PT-BR)** · 16:9 ou 3:4
 
 ```
-Pôster de identificação de peixes em ILUSTRAÇÃO CIENTÍFICA REALISTA, reunindo a fauna de um aquário amazônico, cada espécie desenhada de perfil com precisão e nome por baixo: "Acará-bandeira Koi Marble", "Papagaio Azul", "Ramirezi Ouro Véu", "Corydoras schwartzi", "Kuhli Loach", "Come-alga Siamês (SAE)", "Cascudo Ancistrus", "Garra flavatra", "Otocinclus", "Neritina (caramujo)", "Characidium (mocinha)". Disposição elegante de painel ictiológico, fundo escuro âmbar/blackwater, iluminação suave. Nomes em PORTUGUÊS DO BRASIL, grafia correta. Paleta natural realista com o brilho âmbar do biótopo. Sem marca d'água.
+Pôster de identificação de peixes em ILUSTRAÇÃO CIENTÍFICA REALISTA, reunindo a fauna de um aquário amazônico, cada espécie desenhada de perfil com precisão e nome por baixo: "Acará-bandeira Koi Marble", "Papagaio Azul", "Ramirezi Ouro Véu", "Corydoras schwartzi", "Kuhli Loach", "Come-alga Siamês (SAE)", "Cascudo Ancistrus", "Garra flavatra", "Otocinclus", "Neritina (caramujo)", "Characidium (mocinha)". ⚠⚠ NÃO desenhar NEM rotular "Tetra Rodóstomo", "Rummynose" ou "Rogóstomo" — esse cardume foi EXTINTO neste aquário; se ele aparecer, a imagem está ERRADA. Use EXATAMENTE as 11 espécies listadas acima, nenhuma a mais, nenhuma inventada. Disposição elegante de painel ictiológico, fundo escuro âmbar/blackwater, iluminação suave. Nomes em PORTUGUÊS DO BRASIL, grafia correta. Paleta natural realista com o brilho âmbar do biótopo. Sem marca d'água.
 ```
 
 ---
