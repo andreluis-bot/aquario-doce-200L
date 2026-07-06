@@ -2,11 +2,26 @@
 
 ## Sobre o projeto
 Aquário marinho nano reef de 64 litros, foco em corais LPS.
-Tanque: Ocean Tech 64L, sem sump. Filtração interna YBF-500 + skimmer AquaExcel 50D.
+Tanque: Ocean Tech 64L, sem sump. Filtração interna YBF-500. Skimmer AquaExcel 50D REMOVIDO 04/07 (skimmerless — ver Situação 04/07).
 Proprietário: André Luis, Botucatu SP.
 
 ## Status atual
 Fase de recuperação pós-crise. Atualizado 04/07/2026.
+
+## Situação 04/07/2026 — skimmer REMOVIDO (skimmerless) + turbidez do BIO Active
+André DESINSTALOU o skimmer AquaExcel 50D (vai reaproveitar num projeto maior futuro) e decidiu
+rodar este nano SKIMMERLESS, simplificando. No mesmo dia o pó BIO Active (~4g) deixou a água
+TURVA e incomodou o Ocellaris e o Breno.
+- TURBIDEZ: não é tóxica — bloom bacteriano/pó em suspensão; clareia em ~24–72h.
+- ⚠ RISCO REAL = O₂: o skimmer também oxigenava/agitava a superfície; um bloom CONSOME O₂; e foi
+  O₂ baixo de madrugada que matou o 1º Ocellaris (27/06). Skimmer fora + wavemaker off = O₂
+  noturno no mínimo justo quando a demanda subiu.
+- AÇÃO: airstone/bomba de ar suave à noite até clarear; alimentar pouquíssimo; Prime à mão;
+  NÃO reagir com TPA grande (só modesta se o peixe ofegar na superfície).
+- SKIMMERLESS (avaliação): VIÁVEL num nano leve (2 peixes) com TPA regular + Purigen + macroalga
+  fazendo a exportação. Mas a troca gasosa/O₂ do skimmer precisa ser reposta À MÃO (airstone ou
+  fluxo de superfície). REVER quando entrarem corais/mais bioload (~out/2026): as premissas de
+  husbandry do guia ("skimmer 24/7") assumem skimmer; skimmerless exige mais disciplina de TPA.
 
 ## Situação 04/07/2026 — abertura do filtro YBF-500
 André abriu o YBF-500 (HBF-500 Aquatank) por receio de detrito apodrecendo dentro
@@ -175,7 +190,79 @@ Corais: começar ~out/2026 (4 meses), ~2 mudas/mês, moles antes de LPS, sem SPS
 Alimentação da CUC e dos peixes: ver reef_64l_andre.html (seção Alimentação).
 
 ## Foco do tanque
-LPS Reef Nano — corais de polipação longa como objetivo principal.
+**MUDANÇA DE DIREÇÃO (05/07/2026): de LPS para ANÊMONA + CORAIS MOLES — manejo mínimo.**
+Motivo central: André não quer perseguir parâmetro (Ca/KH/Mg no alvo + dosadora + teste
+frequente). Anêmona e moles (Zoanthus, Palythoa, cogumelos/Discosoma/Ricordea, Sarcophyton,
+Xenia, GSP, Kenya tree) NÃO calcificam → TPA mensal sozinha repõe o consumo. Sem dosadora,
+sem All for Reef, sem teste de Ca/Mg de rotina — só salinidade, NO₃ e temperatura.
+FICA FORA: LPS (Euphyllia/Hammer/Torch/Duncan/Acan/Blasto) e SPS (reintroduzem exigência de
+Ca/KH no alvo + estabilidade fina). Anêmona: BTA/Lemon (Entacmaea quadricolor) ou mini-maxi
+carpet (Stichodactyla tapetum). ❌ Haddoni/Gigantea/Magnifica (>50cm, exigem 300L+).
+EXIGE (manejo, não química): maturação 6–8 MESES antes da 1ª anêmona (mais que os 4m do plano
+LPS — anêmona em nano jovem morre e pode nuclear o tanque); GRADE obrigatória em toda bomba/
+wavemaker (anêmona anda, sugada pelo rotor morre e envenena — risco nº1); LUZ forte (BTA quer
+mais PAR que LPS); estabilidade > valor absoluto; carvão ativado no filtro trocado mensal
+(alelopatia: couro/cogumelo soltam terpenos + anêmona compete, concentra em 64L).
+O Ocellaris hospeda a anêmona (simbiose clássica). Consequência do All for Reef: entra SÓ se
+um dia voltar a ter coral consumindo Ca/KH — não nesta direção.
+
+Consequência p/ o ESCADA DE SAL: com anêmona+moles, subir Ca/KH/Mg ao alvo deixa de ser
+crítico. Ainda vale trocar VeroSal→Ocean Tech (melhor qualidade geral + bactéria), mas sem
+pressa de cravar Ca 420. Ver TPAs de reposição gradual.
+
+### Sequência de inserção da fauna (definida 05/07) — um por vez, 3–4 sem. entre entradas
+- Passo 0 — ESTABILIZAR (inegociável, antes de qualquer bicho): TAN 0 estável 5–7 dias FORA
+  do Prime, NO₂ 0, água limpa do bloom do BIO Active, Ocellaris robusto (comendo forte, firme
+  no meio da coluna), regime skimmerless com O₂ noturno provado (airstone). Semanas — ~agosto.
+- Passo 1 — 2º Ocellaris (formar par): 3–4 sem. após estável. Pegar um nitidamente MENOR que o
+  sobrevivente (estabelecido = fêmea dominante; menor = macho). Iguais brigam até a morte.
+- Passo 2 — Cleaner Shrimp (Lysmata amboinensis): 3–4 sem. após o palhaço, só com água
+  rocha-firme (invertebrado não perdoa oscilação). Gotejamento 60–90 min. Palhaço ANTES do
+  camarão (camarão é mais sensível à água).
+- Passo 3 — anêmona por último: tanque maduro (6–8m), grade nas bombas, luz dimensionada.
+Registrado em reef_64l_andre.html (2 callouts no topo + caixa "Nova direção" na seção Fauna).
+
+### Maturidade & cuidados da anêmona (registrado 05/07 — caixa própria na seção Fauna)
+- MATURIDADE não é a água (Ca/KH no alvo) — é a biologia SÉSSIL fixa na rocha/substrato/
+  biofilme (ciclo do N profundo c/ desnitrificação + microfauna + fase feia de tanque novo
+  superada). Por isso a TPA NÃO reseta o relógio: troca a água, não a biologia grudada nas
+  superfícies. A troca de 30L (~58%) é swing de química transitório (recupera em horas),
+  risco de estabilidade e não de maturidade — e no timing certo (antes da anêmona). O que
+  RESETA o relógio: desmontar/revolver rocha ou mídia (erro do 200L), lavar biomídia,
+  revolver areia (H₂S), cobre/antibiótico, die-off em massa. TPA/alimentação não resetam.
+- CENÁRIO IDEAL da anêmona (ordem): ① estabilidade acima de tudo (sal 1.025–1.026 cravada,
+  repor evap. c/ RO diário; temp 25–26±0,5; KH firme 7–9 — firmeza > número); ② luz forte e
+  CONSTANTE (~150–250 PAR, mais que LPS; subir gradual e não mexer); ③ fluxo variado c/ GRADE
+  obrigatória nas bombas; ④ alimentar direto 1–2×/sem (mysis/camarão); ⑤ O₂ (skimmerless →
+  airstone à noite); ⑥ NO₃ baixo mas não zero (2–10 ppm); ⑦ deixar ELA escolher o lugar, não mover.
+- QUANTAS ANÊMONAS: risco escala com AGRESSÃO + MOBILIDADE, não com o número. NÃO misturar
+  várias móveis/agressivas em 64L. EXCEÇÃO VIÁVEL E COMUM: 1 BTA + 1 Rock Flower (Epicystis/
+  Phymanthus crucifer — SÉSSIL, pacífica, gênero diferente, rústica, não hospeda palhaço; o
+  Ocellaris hospeda a BTA). Colocação: Rock Flower embaixo (ancora no Colombo/rocha baixa),
+  BTA no alto (luz/fluxo), espaçadas. Único risco = BTA passear e encostar (ela é a que anda) →
+  vigiar; carvão+TPA cobrem alelopatia leve. Rock Flower tolera tanque menos maduro (~4–6m) e
+  menos luz que a BTA. Várias da MESMA = deixar 1 BTA clonar (1–2 anos → 3–4). Nem "3 BTA de
+  cores diferentes" (morfos não são clones, se picam). Rainbow, Lemon, Lemon Drop = TODOS
+  morfos de E. quadricolor (BTAs móveis) → só cabe UMA BTA móvel; 3ª anêmona = Rock Flower séssil.
+- HOSPEDAR O PALHAÇO É PELA ESPÉCIE, NÃO PELA COR: qualquer BTA (E. quadricolor — Rainbow/
+  Lemon/Lemon Drop/Rose) HOSPEDA o Ocellaris; qualquer Rock Flower (Epicystis/Phymanthus,
+  inclusive amarelas/"fire"/"lemon") NÃO hospeda (só cor). No plano, o Ocellaris hospeda a BTA;
+  a Rock Flower é cor extra. (Cuidado: "lemon" nomeia tanto uma BTA quanto uma Rock Flower —
+  comportamento oposto de hospedagem; confirmar a espécie.)
+- BIOLOAD: anêmona/coral mole NÃO pesa no biofiltro como peixe. Fotossintética (zooxantelas
+  consomem N) + metabolismo lento + séssil → quase neutra (levemente favorável), NÃO conta
+  contra o teto de bioload (o teto são os PEIXES + comida). Risco da anêmona é outro: ① comida
+  dela sobe NO₃/PO₄ (TPA mensal cobre); ② MORTE = pico agudo de amônia/orgânico ("nuclear o
+  nano"). Perigo não é a carga contínua, é o pico se uma morrer → tanque maduro + não superlotar.
+- ⚠ "FIRE ANEMONE" É NOME GUARDA-CHUVA: se for Rock Flower (Epicystis/Phymanthus) = OK. Se for
+  Hell's Fire (Actinodendron/Megalactis) = NUNCA — venenosa, sting necrótico perigoso à pele do
+  André, predadora não-reef-safe, não hospeda palhaço. Sempre confirmar nome científico antes de comprar.
+- PRAZO HONESTO: os 6–8 meses contam de um baseline ESTÁVEL; o tanque ainda não está lá
+  (pós-crise/filtro aberto/skimmerless/Prime). Relógio corre limpo só quando a recuperação
+  fechar (~agosto) → janela realista da anêmona ~fev–abr/2027 (não jan).
+
+## Foco antigo (superado)
+LPS Reef Nano — corais de polipação longa. Substituído pela direção anêmona+moles em 05/07.
 
 ## Arquivos relevantes
 - `reef_64l_andre.html` — guia completo do projeto (referência principal)
