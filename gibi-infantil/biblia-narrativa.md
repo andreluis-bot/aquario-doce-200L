@@ -13,7 +13,7 @@
 ## 1. Conceito
 
 Três "mundos" dentro de casa (o Rio Escuro, o Jardim Encantado, o Recife de Cristal).
-Quem nos leva por dentro deles são **duas crianças — a MANU (menina) e o THÉO (menino)** —,
+Quem nos leva por dentro deles são **duas crianças — a MELISSA (menina) e o BRENO (menino)** —,
 encolhidas pela magia da Gota para respirar e nadar na água e viver as aventuras junto com os
 bichos. **São eles os heróis com quem a leitora e o leitor se identificam** (por isso, uma menina
 e um menino, lado a lado). Em cada mundo eles ganham um **melhor amigo bicho** e aprendem, do jeito
@@ -35,7 +35,7 @@ Os três mundos são ligados por **A GOTA** — uma gotinha d'água narradora qu
 três (ela evapora de um, vira nuvem, e volta como água nova — é a mesma "água de reposição"
 da vida real). A Gota abre e fecha cada aventura, como uma vovó contando causos.
 
-E são ligados também pelos **heróis: MANU e THÉO**, dois amigos de ~8 anos que a Gota **encolhe
+E são ligados também pelos **heróis: MELISSA e BRENO**, dois amigos de ~8 anos que a Gota **encolhe
 com um toque de luz** para que possam respirar e nadar dentro da água. Eles entram nos três mundos,
 fazem amizade com os bichos, vivem os sustos e as perdas, e aprendem — junto com quem lê — a grande
 lição. São a **constante da trilogia** (aparecem nos três livros).
@@ -57,18 +57,18 @@ lição. São a **constante da trilogia** (aparecem nos três livros).
 > Cole a ficha do personagem dentro do prompt sempre que ele aparecer, para a IA manter o
 > mesmo desenho em todas as páginas.
 >
-> ⚙ **Manu e Théo podem ser trocados por crianças de verdade** (nomes/aparência de filhos, sobrinhos,
+> ⚙ **Melissa e Breno podem ser trocados por crianças de verdade** (nomes/aparência de filhos, sobrinhos,
 > netos do André). É só ajustar as fichas abaixo — o resto do roteiro continua igual.
 
-- **MANU (heroína):** menina brasileira, ~8 anos, **pele parda/morena**, cabelo castanho **cacheado e
+- **MELISSA (heroína):** menina brasileira, ~8 anos, **pele parda/morena**, cabelo castanho **cacheado e
   volumoso** preso num rabo alto, olhos castanhos grandes e vivos, sardinhas. Veste roupa de aventura
   colorida (regata coral, shortinho, óculos de mergulho na testa). **Destemida, curiosa e observadora** —
   a primeira a mergulhar; é ela que "sente" a água e confia nos pequenos (paciência com coragem).
-- **THÉO (herói):** menino brasileiro, ~8 anos, **pele negra retinta**, cabelo **crespo curto**, olhos
+- **BRENO (herói):** menino brasileiro, ~8 anos, **pele negra retinta**, cabelo **crespo curto**, olhos
   grandes expressivos, sorriso banguela (faltando um dente de leite). Veste camiseta listrada, short e um
   snorkel. **Coração enorme e entusiasmado** — ama tanto os bichos que quer todos os amigos de uma vez;
   ao longo da trilogia aprende a **ter paciência** (o arco dele). *Nunca é culpado das perdas — quem erra
-  é o Gigante; o Théo só sente e cresce.*
+  é o Gigante; o Breno só sente e cresce.*
 - **A GOTA (narradora):** uma gotinha d'água translúcida, azul-clara, com carinha doce, dois
   olhinhos brilhantes e um sorriso sereno; deixa um rastro de brilho. Flutua. Voz de vovó gentil.
 - **AS FAÍSCAS:** cardumezinho de pontos de luz dourado-esverdeados (como vaga-lumes minúsculos),
@@ -113,7 +113,7 @@ lição. São a **constante da trilogia** (aparecem nos três livros).
 
 ## 6. Elenco por aventura (resumo — fichas completas nos arquivos)
 
-**Em todas as três, os heróis são a MANU e o THÉO** (as crianças). Os bichos abaixo são o
+**Em todas as três, os heróis são a MELISSA e o BRENO** (as crianças). Os bichos abaixo são o
 **melhor amigo/guia** de cada mundo e carregam os memoriais dos tanques reais:
 
 - **Aventura 1 · O Rio Escuro (Amazônico):** *Pinta* (acará-bandeira Koi Marble, herói), *Brasinha* e os
@@ -123,7 +123,7 @@ lição. São a **constante da trilogia** (aparecem nos três livros).
   Vermelho* (betta, mentor orgulhoso), *Lixa* (o come-alga SAE, trabalhador incansável — o coração da perda),
   *Bilú* (ram boliviano), *o Cristal* (drop checker: joia que muda de cor e avisa do perigo).
 - **Aventura 3 · O Recife de Cristal (Reef):** *Floco* (palhaço Ocellaris Snowflake, herói sobrevivente),
-  *Breno* (blênio verde, parceiro atrapalhado e valente), *Estrela* (a dupla do Floco — a saudade),
+  *Breninho* (blênio verde — na real também se chama **Breno**: xará do herói! —, parceiro valente), *Estrela* (a dupla do Floco — a saudade),
   *Turbo & Paguro* (a dupla cômica da limpeza), *Brócolis* (a macroalga guardiã), *a Flor-Abrigo*
   (a anêmona prometida — a esperança do fim).
 
@@ -140,10 +140,10 @@ lição. São a **constante da trilogia** (aparecem nos três livros).
 
 ## 8. O meta-arco da trilogia (o arco secreto do Gigante)
 
-**Os heróis (Manu & Théo) têm o arco visível.** A Manu já chega sabendo observar e confiar no tempo
-(a paciência corajosa) — é ela que diz "espera" e acredita nos pequenos. O Théo, de coração enorme,
+**Os heróis (Melissa & Breno) têm o arco visível.** A Melissa já chega sabendo observar e confiar no tempo
+(a paciência corajosa) — é ela que diz "espera" e acredita nos pequenos. O Breno, de coração enorme,
 quer sempre *mais amigos, mais magia, agora*, e vibra quando o Gigante traz muitos — sem saber o perigo.
-Livro a livro, o Théo aprende — com a Manu, com os bichos e com as saudades — a **esperar**; até que, no
+Livro a livro, o Breno aprende — com a Melissa, com os bichos e com as saudades — a **esperar**; até que, no
 Recife, os dois já ensinam a lição em vez de só sofrê-la. As crianças são a **esperança**: aprendem cedo
 o que o Gigante aprendeu tarde.
 
