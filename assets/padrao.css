@@ -76,10 +76,17 @@ html { scroll-behavior: smooth; }
   border-bottom: 1px solid var(--pd-border) !important;
   padding: 0.55rem 0.9rem !important;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  overflow-y: hidden;
+  scrollbar-width: thin;
   gap: 0.35rem;
   align-items: center;
+  justify-content: flex-start !important;
 }
+.nav::-webkit-scrollbar { height: 6px; }
+.nav::-webkit-scrollbar-track { background: transparent; }
+.nav::-webkit-scrollbar-thumb { background: var(--pd-border); border-radius: 3px; }
 .nav .nav-btn, .nav a {
   font-family: var(--font-mono, 'JetBrains Mono', monospace) !important;
   font-size: 0.68rem !important;
@@ -94,6 +101,8 @@ html { scroll-behavior: smooth; }
   text-decoration: none !important;
   transition: all 0.18s ease;
   line-height: 1.2;
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 .nav .nav-btn:hover, .nav a:hover {
   color: var(--pd-acc) !important;
