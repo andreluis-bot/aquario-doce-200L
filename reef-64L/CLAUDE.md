@@ -192,7 +192,7 @@ Alimentação da CUC e dos peixes: ver reef_64l_andre.html (seção Alimentaçã
 ## Foco do tanque
 **MUDANÇA DE DIREÇÃO (05/07/2026): de LPS para ANÊMONA + CORAIS MOLES — manejo mínimo.**
 Motivo central: André não quer perseguir parâmetro (Ca/KH/Mg no alvo + dosadora + teste
-frequente). Anêmona e moles (Zoanthus, Palythoa, cogumelos/Discosoma/Ricordea, Sarcophyton,
+frequente). Anêmona e moles (Zoanthus, Palythoa, cogumelos/Discosoma/Ricordea, Sarcophyton/Leather (inclui o Leather japonês),
 Xenia, GSP, Kenya tree) NÃO calcificam → TPA mensal sozinha repõe o consumo. Sem dosadora,
 sem All for Reef, sem teste de Ca/Mg de rotina — só salinidade, NO₃ e temperatura.
 FICA FORA: LPS (Euphyllia/Hammer/Torch/Duncan/Acan/Blasto) e SPS (reintroduzem exigência de
