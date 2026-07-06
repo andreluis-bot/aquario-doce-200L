@@ -123,7 +123,7 @@ lição. São a **constante da trilogia** (aparecem nos três livros).
   Vermelho* (betta, mentor orgulhoso), *Lixa* (o come-alga SAE, trabalhador incansável — o coração da perda),
   *Bilú* (ram boliviano), *o Cristal* (drop checker: joia que muda de cor e avisa do perigo).
 - **Aventura 3 · O Recife de Cristal (Reef):** *Floco* (palhaço Ocellaris Snowflake, herói sobrevivente),
-  *Breninho* (blênio verde — na real também se chama **Breno**: xará do herói! —, parceiro valente), *Estrela* (a dupla do Floco — a saudade),
+  *Blenny* (blênio verde, parceiro atrapalhado e valente), *Estrela* (a dupla do Floco — a saudade),
   *Turbo & Paguro* (a dupla cômica da limpeza), *Brócolis* (a macroalga guardiã), *a Flor-Abrigo*
   (a anêmona prometida — a esperança do fim).
 

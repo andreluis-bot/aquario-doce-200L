@@ -1,7 +1,7 @@
 # Aventura 3 · O RECIFE DE CRISTAL 🔵
 ### (Nano Reef Marinho 64L) — o grande final da trilogia
 
-> **Heróis:** MELISSA e BRENO + seu amigo do recife, FLOCO, e o parceiro BRENINHO.
+> **Heróis:** MELISSA e BRENO + seu amigo do recife, FLOCO, e o parceiro BLENNY.
 > **Logline:** no mundo mais novo e frágil de todos, Melissa e Breno veem uma festa de muitos amigos de
 > uma vez virar a maior Névoa de todas — e o Breno, que sempre quis "muitos amigos já", vive o momento
 > em que a lição finalmente se completa: **um de cada vez, e dê tempo aos pequenos.**
@@ -18,10 +18,8 @@
   e irregulares (padrão "floco de neve") de bordas pretas, olhos grandes e vivos. Corajoso, ama demais, afobado.
 - **ESTRELA** (a saudade): a dupla inseparável do Floco, outro palhaço Snowflake um pouco maior e mais serena.
   Doce e calma. É quem se perde.
-- **BRENINHO** (parceiro, e **xará do herói!**): blênio verde, verde-oliva alongado, olhos no topo da cabeça,
-  boca grande sorridente, fica empoleirado nas rochas; atrapalhado, valente e resistente ("durão de maré").
-  Na real ele **também se chama Breno** (como o menino!) — por isso o apelido **Breninho**, pra não confundir.
-  Esse xará vira um laço especial entre os dois.
+- **BLENNY** (parceiro): blênio verde, verde-oliva alongado, olhos no topo da cabeça, boca grande sorridente,
+  fica empoleirado nas rochas; atrapalhado, valente e resistente ("durão de maré").
 - **TURBO & PAGURO** (dupla cômica): caramujo Turbo lento e filosófico + paguro rabugento na concha. A faxina.
 - **BRÓCOLIS:** a macroalga Atomic Broccoli — criaturinha-planta vermelho-esverdeada em forma de brócolis que
   "come" a sujeira invisível. Guardiã silenciosa.
@@ -38,7 +36,7 @@
 ## CAPA
 🎨 *Página-capa de gibi (estilo Bíblia §Estilo, paleta Recife de Cristal). Título grande: "O RECIFE DE CRISTAL".
 Cena: MELISSA e BRENO (fichas), encolhidos com brilho mágico, nadando com FLOCO e ESTRELA (fichas) sob a luz azul entre
-rochas vivas e corais moles fluorescentes; BRENINHO (ficha) empoleirado sorrindo; ao canto, só 3 pontinhos de FAÍSCAS
+rochas vivas e corais moles fluorescentes; BLENNY (ficha) empoleirado sorrindo; ao canto, só 3 pontinhos de FAÍSCAS
 bebês. Azul profundo, mágico e um tiquinho frágil.*
 
 ---
@@ -50,15 +48,15 @@ bebês. Azul profundo, mágico e um tiquinho frágil.*
 - 💬 Gota: "O terceiro mundo é o mais novo de todos. E o mais novo... é sempre o mais frágil. Segurem firme."
 - 🎨 *Página de gibi (Recife de Cristal). A GOTA (ficha) encolhendo MELISSA e BRENO, que mergulham num nano recife azul brilhante com corais; luz actínica. Balão: "O mais novo... é sempre o mais frágil. Segurem firme."*
 
-**Pg 2 — Novos amigos (e um xará!)**
-- 3 painéis: conhecem Floco e Estrela (grudadinhos, felizes); então o blênio se apresenta — e revela que também se chama Breno!
-- 💬 Floco: "Bem-vindos ao recife!" · 💬 Breninho: "Oi! Eu sou o Breno!" · 💬 Breno (herói): "Ué, é o MEU nome! A gente é xará!" · 💬 Melissa (rindo): "Então você é o Breninho, pra não confundir!"
-- 🎨 *Página de gibi (Recife de Cristal). Painel 1: MELISSA e BRENO conhecendo FLOCO e ESTRELA (fichas) nadando juntinhos. Painel 2: o blênio BRENINHO (ficha) empoleirado se apresentando animado ao menino BRENO — os dois rindo por terem o MESMO nome (xarás); TURBO e PAGURO se trombando ao fundo. Balões: "Bem-vindos ao recife!" / "Oi! Eu sou o Breno!" / "Ué, é o MEU nome! A gente é xará!" / "Então você é o Breninho!"*
+**Pg 2 — Novos amigos**
+- 2 painéis: conhecem Floco e Estrela (grudadinhos, felizes); o blênio Blenny se apresenta empoleirado numa rocha; Turbo & Paguro se atrapalham.
+- 💬 Floco: "Bem-vindos ao recife!" · 💬 Blenny: "E aí! Eu sou o Blenny!" · 💬 Estrela: "Devagar, gente. O recife ainda é bebê."
+- 🎨 *Página de gibi (Recife de Cristal). MELISSA e BRENO conhecendo FLOCO e ESTRELA (fichas) nadando juntinhos; o blênio BLENNY (ficha) empoleirado numa rocha se apresentando com careta simpática; TURBO e PAGURO se trombando ao fundo. Balões: "Bem-vindos ao recife!" / "E aí! Eu sou o Blenny!" / "Devagar, gente. O recife ainda é bebê."*
 
 **Pg 3 — As Faíscas bebês**
-- Painel: Breninho mostra as poucas Faíscas (só 3, fraquinhas). Breno, agora sábio, reconhece o sinal.
-- 💬 Breninho: "Olha as Faíscas daqui... só três, e bebês!" · 💬 Breno: "Mundo novo, poucas Faíscas... tem que ir MUITO devagar."
-- 🎨 *Página de gibi (Recife de Cristal). BRENINHO apontando 3 pontinhos de luz fracos (FAÍSCAS bebês) numa rocha viva; BRENO sério e atento (crescido), MELISSA concordando. Balões: "Só três Faíscas, e bebês!" / "Mundo novo, poucas Faíscas... tem que ir MUITO devagar."*
+- Painel: Blenny mostra as poucas Faíscas (só 3, fraquinhas). Breno, agora sábio, reconhece o sinal.
+- 💬 Blenny: "Olha as Faíscas daqui... só três, e bebês!" · 💬 Breno: "Mundo novo, poucas Faíscas... tem que ir MUITO devagar."
+- 🎨 *Página de gibi (Recife de Cristal). BLENNY apontando 3 pontinhos de luz fracos (FAÍSCAS bebês) numa rocha viva; BRENO sério e atento (crescido), MELISSA concordando. Balões: "Só três Faíscas, e bebês!" / "Mundo novo, poucas Faíscas... tem que ir MUITO devagar."*
 
 **Pg 4 — O sonho da Flor-Abrigo**
 - Painel onírico: Floco sonha com a Flor-Abrigo (anêmona), o lar macio que um dia o abraçará.
@@ -75,9 +73,9 @@ bebês. Azul profundo, mágico e um tiquinho frágil.*
 - 🎨 *Página de gibi (Recife de Cristal). Mãos gigantes soltando TRÊS peixinhos novos ao mesmo tempo; FLOCO pulando de alegria; BRENO pequenino gritando para as mãos, aflito, MELISSA ao lado. Balões: "AMIGOS! Muitos de uma vez!" / "NÃO! Muitos não! Espera!"*
 
 **Pg 6 — Sem alcançar as mãos**
-- 2 painéis: os gritos das crianças não chegam ao Gigante lá em cima; só Breninho e Brócolis franzem a testa; as 3 Faíscas tremem.
+- 2 painéis: os gritos das crianças não chegam ao Gigante lá em cima; só Blenny e Brócolis franzem a testa; as 3 Faíscas tremem.
 - 💬 Melissa: "Ele não escuta a gente daqui..." · 💬 Brócolis: "As Faíscas não vão dar conta."
-- 🎨 *Página de gibi (Recife de Cristal). MELISSA e BRENO minúsculos acenando em vão para as mãos gigantes que já se afastam; BRENINHO e BRÓCOLIS (ficha) preocupados; as 3 FAÍSCAS bebês tremendo. Balões: "Ele não escuta a gente daqui..." / "As Faíscas não vão dar conta."*
+- 🎨 *Página de gibi (Recife de Cristal). MELISSA e BRENO minúsculos acenando em vão para as mãos gigantes que já se afastam; BLENNY e BRÓCOLIS (ficha) preocupados; as 3 FAÍSCAS bebês tremendo. Balões: "Ele não escuta a gente daqui..." / "As Faíscas não vão dar conta."*
 
 **Pg 7 — A água pesa**
 - 2 painéis: de dia a festa continua; Estrela sente a água pesar; Floco, feliz, não percebe.
@@ -86,7 +84,7 @@ bebês. Azul profundo, mágico e um tiquinho frágil.*
 
 **Pg 8 — A noite mais escura**
 - Painel: a luz azul se apaga; as 3 Faíscas quase apagam; a NÉVOA se junta, a mais densa de todas.
-- 💬 Breninho: "Segura firme, pessoal. Essa vai ser braba."
+- 💬 Blenny: "Segura firme, pessoal. Essa vai ser braba."
 - 🎨 *Página de gibi (Recife de Cristal, luz caindo). O recife escurecendo; as 3 FAÍSCAS bebês quase apagando; a NÉVOA (ficha) formando-se espessa, maior que nas outras histórias; MELISSA e BRENO se aproximando de Floco. Balão: "Segura firme, pessoal. Essa vai ser braba."*
 
 ---
@@ -99,9 +97,9 @@ bebês. Azul profundo, mágico e um tiquinho frágil.*
 - 🎨 *Página de gibi (Recife de Cristal, noite). A NÉVOA densíssima tomando todo o recife; peixes e as crianças ofegantes em pânico, bolhas; as 3 FAÍSCAS encobertas. Dramático, sem horror. Balões: "Tá pior que nos outros mundos!" / "As Faíscas sumiram!"*
 
 **Pg 10 — Guiando para o ar**
-- 2 painéis: Melissa e Breno (que já viveram isso duas vezes) guiam Floco, Estrela e os novatos para cima; Breninho aguenta firme.
-- 💬 Breno: "Pra cima! Perto do ar, igual nos outros mundos!" · 💬 Breninho: "Eu aguento a maré, vão!"
-- 🎨 *Página de gibi (Recife de Cristal, névoa). MELISSA e BRENO liderando FLOCO, ESTRELA e novatos rumo à superfície; BRENINHO firme numa rocha resistindo. Balões: "Pra cima! Perto do ar!" / "Eu aguento a maré, vão!"*
+- 2 painéis: Melissa e Breno (que já viveram isso duas vezes) guiam Floco, Estrela e os novatos para cima; Blenny aguenta firme.
+- 💬 Breno: "Pra cima! Perto do ar, igual nos outros mundos!" · 💬 Blenny: "Eu aguento a maré, vão!"
+- 🎨 *Página de gibi (Recife de Cristal, névoa). MELISSA e BRENO liderando FLOCO, ESTRELA e novatos rumo à superfície; BLENNY firme numa rocha resistindo. Balões: "Pra cima! Perto do ar!" / "Eu aguento a maré, vão!"*
 
 **Pg 11 — O plot twist mais triste**
 - Painel: Floco entende a verdade cruel — a festa alegre chamou a Névoa.
@@ -124,9 +122,9 @@ bebês. Azul profundo, mágico e um tiquinho frágil.*
 - 🎨 *Página de gibi (Recife de Cristal). ESTRELA se aquietando junto à superfície; FLOCO abraçado a ela chamando, olhos marejados; MELISSA abraçando BRENO. Emocionante e delicado, sem horror. Balões: "Estrela?! ESTRELA!" / "Não..."*
 
 **Pg 15 — Estrela vira estrela**
-- 2 painéis: Estrela se aquieta e sobe como uma luz prateada — uma estrela. Floco fica arrasado; Breninho e as crianças o cercam.
-- 💬 Breninho (sem gracinha): "Eu tô aqui, Floco." · 💬 Melissa: "A gente também. Ninguém vai te deixar sozinho."
-- 🎨 *Página de gibi (Recife de Cristal). ESTRELA virando um gentil ponto de luz prateado que sobe além da água (poético); FLOCO olhando para cima; BRENINHO, MELISSA e BRENO chegando de mansinho para ficar ao lado dele. Comovente. Balões: "Eu tô aqui, Floco." / "A gente também. Ninguém vai te deixar sozinho."*
+- 2 painéis: Estrela se aquieta e sobe como uma luz prateada — uma estrela. Floco fica arrasado; Blenny e as crianças o cercam.
+- 💬 Blenny (sem gracinha): "Eu tô aqui, Floco." · 💬 Melissa: "A gente também. Ninguém vai te deixar sozinho."
+- 🎨 *Página de gibi (Recife de Cristal). ESTRELA virando um gentil ponto de luz prateado que sobe além da água (poético); FLOCO olhando para cima; BLENNY, MELISSA e BRENO chegando de mansinho para ficar ao lado dele. Comovente. Balões: "Eu tô aqui, Floco." / "A gente também. Ninguém vai te deixar sozinho."*
 
 **Pg 16 — O Gigante entende (enfim)**
 - Painel: os olhos do GIGANTE — os mais tristes da trilogia — veem tudo. A ficha cai.
@@ -140,7 +138,7 @@ bebês. Azul profundo, mágico e um tiquinho frágil.*
 **Pg 17 — A madrugada da saudade**
 - Painel: a luz volta, a Névoa recua; Floco sozinho onde Estrela subiu; os amigos e as crianças em volta, em silêncio.
 - 💬 Floco (baixinho): "Eu só queria... amigos demais, rápido demais."
-- 🎨 *Página de gibi (Recife de Cristal, primeira luz azul suave). FLOCO cabisbaixo no ponto onde ESTRELA partiu; BRENINHO, TURBO, PAGURO, BRÓCOLIS, MELISSA e BRENO ao redor em silêncio solidário. Balão: "Eu só queria... amigos demais, rápido demais."*
+- 🎨 *Página de gibi (Recife de Cristal, primeira luz azul suave). FLOCO cabisbaixo no ponto onde ESTRELA partiu; BLENNY, TURBO, PAGURO, BRÓCOLIS, MELISSA e BRENO ao redor em silêncio solidário. Balão: "Eu só queria... amigos demais, rápido demais."*
 
 **Pg 18 — Cuidar é fazer menos**
 - 2 painéis: o Gigante NÃO traz ninguém novo — espera. E retira a Máquina Barulhenta, confiando nas Faíscas e na calma. As crianças entendem.
