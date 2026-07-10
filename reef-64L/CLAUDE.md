@@ -1,12 +1,85 @@
 # Projeto: Reef Nano 64L
 
 ## Sobre o projeto
-Aquário marinho nano reef de 64 litros, foco em corais LPS.
+Aquário marinho nano reef de 64 litros — foco em ANÊMONA + corais moles (manejo mínimo; era LPS). POVOADO desde 10/07/2026 (casal de Ocellaris + 8 corais).
 Tanque: Ocean Tech 64L, sem sump. Filtração interna YBF-500. Skimmer AquaExcel 50D REMOVIDO 04/07 (skimmerless — ver Situação 04/07).
 Proprietário: André Luis, Botucatu SP.
 
 ## Status atual
-Fase de recuperação pós-crise. Atualizado 04/07/2026.
+POVOADO (10/07/2026): casal de Ocellaris formado + 8 corais + fundo preto instalado. Fase de
+OBSERVAÇÃO da aclimatação. Nenhum sinal de alarme. Atualizado 10/07/2026.
+
+## Situação 10/07/2026 — ★ POVOAMENTO + os testes de amônia marinha DESCARTADOS ★
+Decisão fundamentada (não impulsiva): parâmetros firmes, frags MUITO pequenos (bioload/competição
+baixos), todos com Reef Dip (2ml/1,5L) + aclimatados, e a compreensão de que a "crise de amônia"
+era FANTASMA (ver abaixo). +2 pedras novas para os alastradores.
+
+**PEIXE — casal de Ocellaris formado:** +1 Ocellaris preto-e-branco (menor) junto ao residente
+Snowflake (maior). Disputa inicial → tensão perto da superfície com ensaio de salto → TELA
+improvisada instalada na hora → 3h depois nadando juntos, sem agressão; o Snowflake abandonou o
+território antigo p/ seguir o novo = CASAL. Snowflake (maior) tende a fêmea; novo (menor) a macho.
+⚠ MANTER A TELA por precaução alguns dias. Casal + futura anêmona = simbiose-alvo.
+
+**8 CORAIS adicionados:** Duncan, GSP, Xenia pompom, Pagoda, Zoanthus, Leather, Blastomussa, Trumpet.
+Aclimatação — cedo p/ avaliar; esperar tendência de abertura em 1–2 semanas (fechado = normal;
+derretendo = problema). **Pagoda** = a mais exigente do lote (LPS intermediário) → atenção especial.
+**Duncan** = das mais fáceis/tolerantes.
+
+**✅ FUNDO PRETO instalado** (era pendência estética — feito).
+
+**✅ GSP × blênio RESOLVIDO:** o blênio (*Ophioblennius trinitatis*) tomou a pedra que era do GSP
+como poleiro e o chutou de lá (territorialidade típica). Solução aplicada (10/07): **GSP colado na
+PARTE DA FRENTE da pedra e o resto deixado para o blênio** — dividiram a pedra. GSP encrusta bem;
+fica contido nessa pedra (não vai p/ a rocha principal, senão perde a contenção).
+
+### A descoberta da amônia (CORREÇÃO GRANDE — supersede os registros de 27–30/06)
+**Os DOIS testes de amônia dão FALSO-POSITIVO em água salgada:**
+- Labcon líquido: dá esverdeado (não amarelo) mesmo em RO/DI PURO e em água salgada NOVA →
+  interferência da matriz salina, não amônia.
+- Ammonia Alert (disco): ficava cinza no marinho; PROVOU que funciona (foi ao amarelo overnight no
+  tanque DOCE com neons). O controle final — disco em água salgada NOVA (zero amônia) por 10h = CINZA
+  — provou que o cinza no marinho é zero-deslocado pela matriz salina, NÃO NH₃ real.
+→ A "crise de amônia" foi FANTASMA: mais de uma semana dosando Prime à toa, enganado por testes que
+falham em marinho. Os ANIMAIS sempre disseram a verdade (peixes ativos, paguro recuperado).
+**Monitorar amônia no marinho = comportamento dos animais + NITRITO (teste cruzado que funciona) +
+NITRATO.** PRIME SUSPENSO. Química: NH₃⇌NH₄⁺ é equilíbrio instantâneo por pH (a pH 8 ≈ 95% NH₄⁺ /
+5% NH₃), ambos descem juntos, sem "resíduo tóxico isolado"; nitrito é bem menos tóxico em salgada.
+
+### Equipamento / química (mudanças)
+- **⚠ PURIGEN REMOVIDO** (p/ LIBERAR nutriente — agora o objetivo é SUBIR nutriente, não baixar).
+  Correção do registro de 04/07 (que havia integrado ~120g de Purigen no filtro): **saiu**.
+- Mídia Matrix (antiga + 30g nova) + acelerador bacteriano. Inkbird, temp **25°C** cravada.
+- **Parâmetros firmes:** pH **8,0** · KH **8–9** · Salinidade **1.026** · Temp **25°C** · Ca e Mg
+  SUBINDO semana a semana (migração VeroSal Peixes → Ocean Tech corrige o déficit de Ca/Mg).
+- **TPA de 32L (~50%) feita** — corrigiu Ca/Mg/KH e salinidade (1.023→1.026). Daqui pra frente TPA de
+  manutenção MODESTA (~10–15%) p/ não derrubar o nutriente que se quer subir. Alimentar 2×/dia em
+  porções pequenas p/ subir nutriente. All for Reef só quando houver LPS calcificando + KH caindo.
+- **FURO de instrumentação:** falta teste de FOSFATO low-range (Salifert/Red Sea; Hanna ULR é caro/
+  desnecessário e mede P, não PO₄).
+
+### Iluminação (mapas PAR oficiais ForFish NanoReef — 42W, 8 LEDs, a 20cm da lâmina)
+Luminária MUITO mais capaz que o wattage sugere. 20cm de ar + 30cm de água = gradiente de luz por
+ALTURA: topo/rocha suspensa PAR alto (~150–200 → Leather/anêmona) → meia-água médio (~100–150 →
+Euphyllia/zoas/LPS) → base/sombra baixo (~60–100 → Ricordea/moles). Decisões: luz NUNCA foi limitação
+(risco = excesso); NÃO baixar a luminária (preserva o gradiente); anêmona rainbow NÃO precisa de
+upgrade de luz; não mexer nos canais agora (RB+UV+V 45% / Ocean Blue 40% / Cool White 37% / Warm Red
+15%; fotoperíodo ~11h, 8h pico). Ajuste futuro por POSIÇÃO/altura, não canal (canal só em passos de 5%,
+priorizando azul). Warm Red 15% sustenta a macroalga sem favorecer alga ruim.
+
+### Layout / seleção
+Zonas: rocha vertical direita (luz alta), horizontal esquerda (média), pedras isoladas p/ alastradores,
+**rocha suspensa reservada só p/ a anêmona rainbow futura** (trono — grade obrigatória na bomba quando
+ela entrar; anêmona anda e, sugada pelo rotor, morre e envenena). Alastradores: cada um em pedra isolada
+cercada de areia; **NÃO juntar Xenia + GSP na mesma pedra** (não se contêm, se somam). **Erros de vendedor
+pegos por foto:** "Forest Fire" era Montipora (SPS) e "Leather Ora Farm" era Goniopora (LPS difícil) →
+ambos DESCARTADOS (sem SPS; Goniopora = mortalidade alta, exige tanque muito maduro).
+
+### Próximos dias / rumo aos 14
+Monitorar: NITRITO (biofiltro absorve o bioload novo? provável zero — Matrix + bioativador), abertura
+progressiva dos corais, estabilidade do casal (quando tirar a tela), **Pagoda** (maior risco),
+alimentação enxuta. Entraram 8 corais; faltam ~6 vagas: Euphyllia **Hammer** e depois **Torch**
+(separados por alelopatia), **anêmona rainbow** (fase final, tanque maduro), possíveis Ricordea Yuma e
+Cloves/Clavularia. Pendências: teste de fosfato low-range; diagrama definitivo dos 14.
 
 ## Situação 04/07/2026 — skimmer REMOVIDO (skimmerless) + turbidez do BIO Active
 André DESINSTALOU o skimmer AquaExcel 50D (vai reaproveitar num projeto maior futuro) e decidiu
