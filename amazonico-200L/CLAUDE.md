@@ -11,6 +11,22 @@ Proprietário: André Luis, Botucatu SP.
 - Iluminação: 2× NewPet NPW33009 24W — **(desde 24/06)** fotoperíodo definido 6h, 10:50→~16:50, full spectrum 80%, rampa de entrada/saída (platô efetivo ~4–4,5h). Antes: ciclo 24h em rampa 06:00–23:00 (~8h efetivas). A NewPet tem modo de fotoperíodo configurável (duração+intensidade+espectro), mais capaz do que se documentava
 
 ## Status atual
+10/07/2026: 🔴 MORTO o Acará-bandeira KOI MARBLE (o original, centro do tanque) — SEM causa
+aparente e SEM sinais externos; André mediu NH₃ e NO₂ = ZERO. Escalares 3 → 2 (restam os 2
+médios de 26/06). Água zerada + sem sintoma → provável causa INDIVIDUAL/interna (infecção
+interna, falência de órgão, idade), NÃO sistêmica.
+⚠ + ANCISTRUS (cascudo) SUMIDO há 4 dias (~desde 06/07), nunca mais visto. NH₃/NO₂ zerados é um
+BOM sinal p/ ele: se estivesse morto e apodrecendo, a amônia tenderia a subir → pode estar VIVO
+e escondido (Ancistrus é CAMPEÃO de esconderijo: tocas, dentro/atrás do tronco, sob pedras, sump —
+lembrar da Kuhli que foi parar no sump). AÇÕES: TPA de precaução; PROCURAR (sump, cavernas, tronco,
+à noite com lanterna — é noturno); vigiar NH₃/NO₂ nos próximos dias (se subir, o corpo está em
+algum lugar → busca mais agressiva + TPA maior). Padrão do tanque: desaparecido = tratar como morto,
+mas o Ancistrus merece o benefício da dúvida por mais alguns dias.
+
+04/07/2026: 🔴 MORTO 1 Otocinclus (6→5) — encontrado em decomposição, tamanho de
+uma Coridora; todas as 6 Cory Schwartzi conferidas e VIVAS. Oto cresceu muito além
+do padrão. Protocolo: TPA de precaução + conferir NH₃/NO₂.
+
 01/07/2026: 🔴 MORTO o Ramirezi Electric Blue sobrevivente por agressão crônica do
 Ouro Véu. Em 30/06 André viu o EB sendo perseguido; em 01/07 sumiu → desligou a bomba,
 procurou e achou morto. Suspeita: adoeceu por estresse. Correção de hipótese: achava que
@@ -51,7 +67,7 @@ Isso ULTRAPASSA o limite de 145L que o guia (`aquario_guia.html`) definia como
   tufo). Ver aquario_guia.html, seção "Protocolo Carbon Mbreda" (Dia 1 = dose de
   carga 14,5ml no sump). Cuidado com fauna sensível (Kuhli, Oto, Garra).
 
-## Fauna atual (~30 animais)
+## Fauna atual (~28 animais)
 - 0 Tetra Rodóstomo / Rummynose — CARDUME EXTINTO. Colapso total em 24/06 (~36 → 0,
   sem sobreviventes). Possível reposição futura: +15 Rummynose quando André se recuperar
   emocionalmente da perda.
@@ -63,13 +79,13 @@ Isso ULTRAPASSA o limite de 145L que o guia (`aquario_guia.html`) definia como
 - 6 Cory Schwartzi (Corydoras schwartzi)
 - 1 Ramirezi (só Ouro Véu) — Koi morto (anterior) e AMBOS Electric Blue mortos por
   agressão do Ouro (1º EB 23/06; EB sobrevivente 01/07). Ouro é o agressor. Espécie descontinuada.
-- 3 Escalares (1 Koi Marble original + 2 médios novos — 26/06)
+- 2 Escalares (2 médios novos — 26/06) — **Koi Marble original MORTO 10/07** (sem causa, água zerada)
 - 1 Papagaio Azul (26/06)
 - 1 SAE (Siamese Algae Eater)
-- 1 Ancistrus
+- 1 Ancistrus — ⚠ **SUMIDO há 4 dias** (~06/07), não visto; água zerada (pode estar escondido/vivo — vigiar NH₃/NO₂; procurar sump/tocas/tronco à noite)
 - 3–4 Garra (1 morte 29/06 de identidade incerta — reconferir; pode ser Rodóstomo antigo)
 - 3 Kuhli Loach
-- 6 Otocinclus
+- 5 Otocinclus (1 morte 04/07)
 - 5 Neritina
 - 1 Characidium fasciatum ("mocinha") — adicionado 22/06 (André comprou 2: 1 aqui,
   1 no 72L). Decisão apesar do bioload acima de 145L e fundo lotado; vigiar alimentação.
