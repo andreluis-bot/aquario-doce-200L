@@ -17,11 +17,20 @@ médios de 26/06). Água zerada + sem sintoma → provável causa INDIVIDUAL/int
 interna, falência de órgão, idade), NÃO sistêmica.
 ⚠ + ANCISTRUS (cascudo) SUMIDO há 4 dias (~desde 06/07), nunca mais visto. NH₃/NO₂ zerados é um
 BOM sinal p/ ele: se estivesse morto e apodrecendo, a amônia tenderia a subir → pode estar VIVO
-e escondido (Ancistrus é CAMPEÃO de esconderijo: tocas, dentro/atrás do tronco, sob pedras, sump —
-lembrar da Kuhli que foi parar no sump). AÇÕES: TPA de precaução; PROCURAR (sump, cavernas, tronco,
-à noite com lanterna — é noturno); vigiar NH₃/NO₂ nos próximos dias (se subir, o corpo está em
-algum lugar → busca mais agressiva + TPA maior). Padrão do tanque: desaparecido = tratar como morto,
-mas o Ancistrus merece o benefício da dúvida por mais alguns dias.
+e escondido, OU já processado pelo sistema. André buscou o corpo pelo aquário TODO e não achou — e
+o Ancistrus é GRANDE (NÃO cabe no sump como a Kuhli; essa pista não vale). Duas hipóteses que batem
+com 'sem corpo + amônia zero': (a) morreu ENTALADO numa fresta inacessível do hardscape (plecos
+grandes se encaixam em cavernas e não conseguem sair), ou (b) morreu e foi CONSUMIDO pela fauna
+limpadora/microfauna (num plantado maduro um peixe some em dias sem picar a amônia). CAUSAS possíveis
+de morte de um Ancistrus 'resistente' (água boa protege da química, NÃO disto): desnutrição lenta
+(precisa de vegetal/madeira além do biofilme), O₂ baixo à noite em tanque quente/plantado, entalar-se,
+problema interno/idade (~5–6 anos), ou empanzinamento por comida rica. ⚠ AÇÕES: TPA de precaução;
+NÃO desmontar o hardscape p/ procurar (risco > benefício — foi desmontar tudo que colapsou o
+Rodóstomo); deixar NH₃/NO₂ serem o MONITOR — se subirem, há corpo apodrecendo → busca direcionada +
+TPA; se ficarem zero por ~1 semana, o sistema processou (nada a fazer). Padrão: sumido = tratar como
+morto, sem tear-down.
+NOTA (do próprio André): hardscape cheio de galhos/plantas/pedras/frestas = ótimo p/ os bichos
+(cavernas reduzem estresse dos cave-dwellers), péssimo p/ achar algo — é tradeoff assumido, não erro.
 
 04/07/2026: 🔴 MORTO 1 Otocinclus (6→5) — encontrado em decomposição, tamanho de
 uma Coridora; todas as 6 Cory Schwartzi conferidas e VIVAS. Oto cresceu muito além
