@@ -1,7 +1,7 @@
 # Projeto: Reef Nano 64L
 
 ## Sobre o projeto
-Aquário marinho nano reef de 64 litros — foco em ANÊMONA + corais moles (manejo mínimo; era LPS). POVOADO desde 10/07/2026 (casal de Ocellaris + 8 corais).
+Aquário marinho nano reef de 64 litros — foco em ANÊMONA + corais moles (manejo mínimo; era LPS). POVOADO desde 10/07/2026 (1 Ocellaris Snowflake + 8 corais; o 2º palhaço morreu em 11/07).
 Tanque: Ocean Tech 64L, sem sump. Filtração interna YBF-500. Skimmer AquaExcel 50D REMOVIDO 04/07 (skimmerless — ver Situação 04/07).
 Proprietário: André Luis, Botucatu SP.
 
