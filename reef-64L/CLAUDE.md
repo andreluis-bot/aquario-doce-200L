@@ -9,6 +9,37 @@ Proprietário: André Luis, Botucatu SP.
 1 Ocellaris (Snowflake) + 8 corais + Blênio + CUC. Sem reposição do 2º palhaço planejada.
 Atualizado 11/07/2026.
 
+## Log de testes (Labcon) — reef 64L (ciclagem iniciada 06/06)
+> ⚠ Coluna **Amônia = teste Labcon, que dá FALSO-POSITIVO em água salgada** (estoura até em RO/DI com o
+> sal Ocean Tech — anotado pelo André). **IGNORAR o valor**; monitorar por comportamento + NO₂ + NO₃.
+
+| Data | Temp aq | Sal | pH | Amônia (Labcon)* | KH | NO₃ | NO₂ | Ca | Mg | CO₂(calc) | TPA |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 06/06 | 22,0 | 1.015 | — | — | — | — | — | — | — | — | — |
+| 12/06 | 24,1 | 1.040 | — | — | — | — | — | — | — | — | 20L |
+| 14/06 | 25,9 | 1.026 | 8,0 | 0,25 (tóx 0,014) | 5 | 0 | 0 | 225 | 1200 | 1,47 | — |
+| 20/06 | 24,8 | 1.026 | 8,0 | 0 | 7 | 0 | 0 | — | — | 2,1 | — |
+| 29/06 | 25,0 | 1.023 | 8,0–8,2 | 0,5 (tóx 0,042) → Prime 2ml | — | — | — | — | — | — | 15L |
+| 01/07 | — | — | — | 0,5→0,25 → Prime 3ml | — | — | — | — | — | — | — |
+| 02/07 | 25,0 | 1.025 | 8,0–8,2 | 0,5→0,26 → Prime 2ml | — | — | — | — | — | — | — |
+| 08/07 | 25,0 | 1.023 | — | (Prime 1ml) | 8 | — | — | — | — | — | 32L |
+| **14/07** | 24,8 | 1.026 | **7,6** | **3\*** (falso+) | **9–10** | **5** | **0,25** | **390** | **1000** | **~7** | *(antes da TPA)* |
+| 16/07 | — | — | — | — | — | — | — | — | — | — | 10L |
+
+**Leitura do 14/07 (1º teste completo pós-povoamento de 10/07):**
+- **Amônia 3 = IGNORAR** — Labcon falso-positivo em salgada (confirmado; estoura até em RO/DI).
+- **pH 7,6** (caiu de 8,0–8,2) com KH 9–10 → **CO₂ dissolvido alto (~7 ppm calc.,** vs 1,5–2 antes**)**.
+  Causa: skimmerless + tanque POVOADO (mais respiração) + pouca agitação de superfície + casa fechada
+  no frio (amb. 11°C → CO₂ ambiente alto). Teste foi 09:30 (perto do mínimo diário de pH).
+  **Ação: aumentar agitação de superfície / airstone** (desgaseifica CO₂ → pH sobe); medir pH à tarde p/
+  ver o swing. Não é emergência (7,6 é vivível; estabilidade > valor absoluto).
+- **NO₂ 0,25** (era 0) → **mini-ciclo esperado** do bioload novo (8 corais + 2 pedras, 10/07); biofiltro
+  absorvendo. Nitrito é pouco tóxico em salgada. A TPA ajuda; deve voltar a 0.
+- **NO₃ 5** baixo/ok. **Ca 225→390** subindo ✓. **KH 5→9–10** subiu ✓. **Mg 1200→1000** CAIU (vigiar;
+  p/ anêmona/moles não é crítico, mas Mg baixo atrapalha Ca/KH).
+- **TPA de 10L (16/07):** boa e modesta (~18%) — dilui o NO₂, repõe Mg com sal novo, e água nova aerada
+  (pH ~8,2) empurra o pH pra cima. Não derruba nutriente (ao contrário da de 32L).
+
 ## Situação 11/07/2026 — morte do 2º Ocellaris
 O Ocellaris preto-e-branco adicionado em 10/07 (o menor, que formaria o par) morreu após ~24h.
 Comportamento antes da morte muito semelhante ao que matou os Ramirezi no Amazônico: estresse por
