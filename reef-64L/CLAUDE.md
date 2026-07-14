@@ -6,8 +6,16 @@ Tanque: Ocean Tech 64L, sem sump. Filtração interna YBF-500. Skimmer AquaExcel
 Proprietário: André Luis, Botucatu SP.
 
 ## Status atual
-POVOADO (10/07/2026): casal de Ocellaris formado + 8 corais + fundo preto instalado. Fase de
-OBSERVAÇÃO da aclimatação. Nenhum sinal de alarme. Atualizado 10/07/2026.
+1 Ocellaris (Snowflake) + 8 corais + Blênio + CUC. Sem reposição do 2º palhaço planejada.
+Atualizado 11/07/2026.
+
+## Situação 11/07/2026 — morte do 2º Ocellaris
+O Ocellaris preto-e-branco adicionado em 10/07 (o menor, que formaria o par) morreu após ~24h.
+Comportamento antes da morte muito semelhante ao que matou os Ramirezi no Amazônico: estresse por
+agressão/territorialismo do residente (Snowflake, maior, estabelecido). Parâmetros da água ok.
+**Decisão: sem reposição.** O casal não será tentado novamente. O tanque segue com 1 Ocellaris
+(Snowflake), 8 corais, Blênio e CUC. A anêmona BTA pode ser hospedada pelo Ocellaris solitário —
+isso é comum. Pausa no acréscimo de fauna; André precisa de um período sem perdas.
 
 ## Situação 10/07/2026 — ★ POVOAMENTO + os testes de amônia marinha DESCARTADOS ★
 Decisão fundamentada (não impulsiva): parâmetros firmes, frags MUITO pequenos (bioload/competição
