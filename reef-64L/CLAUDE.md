@@ -37,6 +37,15 @@ Atualizado 11/07/2026.
   absorvendo. Nitrito é pouco tóxico em salgada. A TPA ajuda; deve voltar a 0.
 - **NO₃ 5** baixo/ok. **Ca 225→390** subindo ✓. **KH 5→9–10** subiu ✓. **Mg ~1000** (André confirma: a leitura de 1200 em 14/06 foi ERRO de teste; Mg esteve ~1000 o
   tempo todo — baixo-ish. P/ anêmona/moles não é crítico; ideal ~1250–1350, dá p/ subir devagar).
+- **Transição do sal (VeroSal Peixes → Ocean Tech) — projeção do André, correta:** Ca/Mg sobem a cada
+  TPA porque é DILUIÇÃO sucessiva — cada TPA troca uma fração da água velha (pobre em Ca/Mg) por Ocean
+  Tech; Ca/Mg sobem rumo aos valores do sal novo de forma ASSINTÓTICA (cada TPA faz menos que a anterior).
+  Fórmula: valor_n ≈ alvo − (alvo − atual)·(1−f)^n, f = fração trocada por TPA. Nº de TPAs depende do
+  TAMANHO: com 10L (~18%) leva ~8–10 p/ trocar quase tudo; com TPAs grandes, ~3–4. **Ca já quase lá**
+  (390; alvo ~420–440 → 2–3 TPAs pequenas). **Mg é o que mais demora** (1000→~1300; com 18% chega a
+  ~1165 em 4 TPAs, ~1240 em 8). ⚠ Mas p/ anêmona/moles NÃO precisa correr — 1000/390 é utilizável;
+  deixar subir sozinho nas TPAs de rotina é o ideal (forçar TPA grande só p/ isso derrubaria o nutriente).
+  Se um dia quiser Mg no alvo sem TPA grande, aí sim um suplemento de Mg — desnecessário nesta direção.
 - **TPA de 10L (16/07):** boa e modesta (~18%) — dilui o NO₂, repõe Mg com sal novo, e água nova aerada
   (pH ~8,2) empurra o pH pra cima. Não derruba nutriente (ao contrário da de 32L).
 - **⚠ CORAIS ESTRESSADOS (14/07):** ~nenhum abriu e **1 BRANQUEOU** — é a preocupação central agora.
