@@ -35,10 +35,25 @@ Atualizado 11/07/2026.
   ver o swing. Não é emergência (7,6 é vivível; estabilidade > valor absoluto).
 - **NO₂ 0,25** (era 0) → **mini-ciclo esperado** do bioload novo (8 corais + 2 pedras, 10/07); biofiltro
   absorvendo. Nitrito é pouco tóxico em salgada. A TPA ajuda; deve voltar a 0.
-- **NO₃ 5** baixo/ok. **Ca 225→390** subindo ✓. **KH 5→9–10** subiu ✓. **Mg 1200→1000** CAIU (vigiar;
-  p/ anêmona/moles não é crítico, mas Mg baixo atrapalha Ca/KH).
+- **NO₃ 5** baixo/ok. **Ca 225→390** subindo ✓. **KH 5→9–10** subiu ✓. **Mg ~1000** (André confirma: a leitura de 1200 em 14/06 foi ERRO de teste; Mg esteve ~1000 o
+  tempo todo — baixo-ish. P/ anêmona/moles não é crítico; ideal ~1250–1350, dá p/ subir devagar).
 - **TPA de 10L (16/07):** boa e modesta (~18%) — dilui o NO₂, repõe Mg com sal novo, e água nova aerada
   (pH ~8,2) empurra o pH pra cima. Não derruba nutriente (ao contrário da de 32L).
+- **⚠ CORAIS ESTRESSADOS (14/07):** ~nenhum abriu e **1 BRANQUEOU** — é a preocupação central agora.
+  Contexto: 10/07 entraram DE UMA VEZ 8 corais + 3 rochas novas + 2º peixe = carga grande simultânea
+  (o "muitos de uma vez"). Fechados na 1ª–2ª semana = NORMAL (aclimatação). O **branqueamento é o
+  sinal real** → causa mais provável: **choque de LUZ** (a ForFish é forte; coral novo no topo/zona
+  PAR 150–200 branqueia) + instabilidade somada (pH 7,6, NO₂, rochas novas). AÇÕES p/ os corais:
+  (1) reduzir estresse de LUZ nas semanas de aclimatação — baixar fotoperíodo/intensidade OU pôr os
+  novos (sobretudo o branqueado) BAIXO/na sombra, fora do topo; (2) ESTABILIDADE — fazer a TPA, ligar
+  agitação de superfície (pH + O₂), fluxo suave nos corais; (3) NÃO perseguir o NO₂ com Prime (não
+  ajuda coral); (4) não alimentar pesado nem adicionar mais nada (tanque em mini-ciclo). Branqueado ≠
+  morto: se o tecido segue na peça, recupera as zooxantelas em semanas SE estabilizar. **Se o branqueado
+  for o Leather, pode ser só a "muda" periódica dele** (fecha e solta uma película — normal). Ver QUAL peça.
+- **Ammonia Alert cinza (entre amarelo/verde):** NÃO é leitura confiável em salgada (o controle provou —
+  disco fica cinza até em salgada NOVA, zero amônia). NÃO dosar Prime com base nele. O NO₂ 0,25 é real
+  mas BAIXO e pouco tóxico em salgada; um micro-Prime como ponte é ok, mas o problema dos corais **não é
+  amônia — é luz/estabilidade**. Deixar biofiltro + TPA zerarem o NO₂.
 
 ## Situação 11/07/2026 — morte do 2º Ocellaris
 O Ocellaris preto-e-branco adicionado em 10/07 (o menor, que formaria o par) morreu após ~24h.
