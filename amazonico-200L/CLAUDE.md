@@ -10,6 +10,59 @@ Proprietário: André Luis, Botucatu SP.
 - Mídia biológica: Seachem Matrix
 - Iluminação: 2× NewPet NPW33009 24W — **(desde 24/06)** fotoperíodo definido 6h, 10:50→~16:50, full spectrum 80%, rampa de entrada/saída (platô efetivo ~4–4,5h). Antes: ciclo 24h em rampa 06:00–23:00 (~8h efetivas). A NewPet tem modo de fotoperíodo configurável (duração+intensidade+espectro), mais capaz do que se documentava
 
+## Atualização (~22/07/2026) — Cargon (carbono líquido) funcionando + ampulária em avaliação
+**✅ MBREDA CARBON, 10ml/dose — ótimo resultado (André).** Mbreda Carbon = **carbono líquido** (glutaraldeído),
+"CO₂ sem gás" p/ low-tech: (1) fonte de carbono → plantas saudáveis/vigorosas; (2) biocida de contato →
+matou a **alga peteca/staghorn**. Tanque com aparência limpa. **Registrar como ferramenta de carbono/alga
+do 200L.** Cuidados: não overdosar (biocida — estressa peixe/planta sensível: Vallisneria/musgo/Anubias);
+10ml/200L é dose de manutenção ok.
+**Ampulária amarela — ADIADA p/ um FUTURO tanque de neocarídinas (decisão do André, boa).** Motivo: água
+de camarário é mais dura/mineralizada = certa p/ a concha (evita a corrosão que teria na água amazônica
+mole/ácida do 200L); ampulária + neocarídina convivem bem; e sem risco pro scape do 200L. Lembrar na hora:
+espécie **Pomacea diffusa/bridgesii (spixi), NÃO come planta** (evitar P. canaliculata, come-scape); e a
+ampulária NÃO controla ramshorn de qualquer forma (apple snail não come caramujo).
+
+## Atualização (~22/07/2026) — boom de caramujos (sintoma de sobra de comida)
+André notou os caramujos **reproduzindo bastante**, principalmente um **cinza-azulado** ("horn/horshell",
+nome incerto). Leitura:
+- **São 2 tipos só (André):** a **nerite = menor e mais marrom** (e NÃO procria — nerite não se reproduz
+  em doce). O que BOMBA é **a outra, maior e cinza-azulada.** A palavra dele "horn/chifre" + cor + tamanho
+  → quase certo **ramshorn/chifre-de-carneiro, morfo grande azulado (*Planorbarius corneus*)**. Distinguir:
+  concha espiral ACHATADA (chifre) + ovos em **massinha de gelatina transparente no vidro/planta, SOB água**
+  = ramshorn; concha cônica/torre = Melanoides; redonda grande c/ opérculo + ovo rosa FORA d'água = apple/
+  mystery azul. Confirmar por foto. **Dica ramshorn:** raspar as massinhas de ovo do vidro corta a geração.
+- **Boom de caramujo = SINTOMA de excesso de comida/nutriente**, não de luz. Eles se multiplicam até onde
+  há alimento. Fontes prováveis aqui: ração não consumida/detrito + **carga orgânica das mortes recentes**
+  (Koi Marble 10/07, Ancistrus sumido) alimentando a população.
+- **Manejo:** NÃO exterminar (caramujo morto → amônia; e são úteis: comem detrito/sobra/alga, Melanoides
+  areja o substrato). Corrigir na ENTRADA: **alimentar mais enxuto + exportar mais** (sifonar detrito, TPA)
+  → a população se autolimita. Se incomodar: armadilha manual (vegetal escaldado à noite) ou caramujo-
+  assassino (Clea helena). Fio comum com o 72L (alga): ambos = sobra de nutriente → comer menos/exportar.
+- **⚠ Recomendaram "3 peixes mocinha" p/ os ramshorn — NÃO é solução (André já perdeu 1 mocinha).**
+  "Mocinha" = o **Characidium** dele (bentônico insetívoro, "canivete"), que **NÃO come caramujo** (no
+  máximo belisca um ovo) — 3 num 200L não controlam boom. E é peixe **delicado, exige O₂ alto**, e uma já
+  morreu → ferramenta errada + risco de mais perdas (contra o "não quero perdas"). Controle biológico real
+  de ramshorn = **Clea helena** (caramujo-assassino; ⚠ pode atacar a nerite ocasionalmente) — mas só
+  administra; a raiz é comida. Recomendação: aceitar população modesta (faxineiros úteis) + comida enxuta
+  + raspar ovos; NÃO adicionar bicho.
+- **"Algum PEIXE come ramshorn?" — existe, mas nenhum encaixa limpo aqui.** Botias/loaches são os
+  comedores clássicos: botia palhaço/Yoyo/Zebra comem bem mas são grandes (8–12cm)/agitados → pesados
+  p/ os tetras pequenos; **botia-anã (*Ambastaia sidthimunki*)** é a mais community-safe (come caramujo
+  pequeno+ovos) MAS (1) quebra o biótopo amazônico (asiática), (2) precisa grupo 6+ = mais bioload
+  (alimenta a raiz), (3) só belisca pequenos/ovos (ramshorn adulto/*Planorbarius* tem concha dura demais).
+  Baiacu-anão ama caramujo mas NÃO é community-safe (❌). **Os Kuhlis que ele já tem NÃO comem caramujo.**
+  Conclusão: peixe não é a solução limpa; alvo real = Clea helena, raiz = comida/exportar. Botia-anã só se
+  for por gosto próprio, não como dedetização.
+- **CONCLUSÃO (André, ~22/07): melhor NÃO fazer nada = manejo mínimo.** Correções do quadro: os grayish-blue
+  foram **INTENCIONAIS** (André pôs **2**, agora **~4** = dobrou) — crescimento MODESTO e autolimitado, NÃO
+  boom; e estão **inofensivos** (ramshorn = detritívoro, não destrói planta saudável). Num 200L a população
+  **estabiliza sozinha** no que a comida sustenta. **Clea helena vira praga? Improvável** (sexos separados,
+  1 ovo por vez, desenvolvimento lento, autolimita quando acaba a presa) — risco bem menor que caramujo-
+  praga, MAS seria predador p/ um NÃO-problema (contra o manejo mínimo — lição do 200L de junho). Decisão:
+  **não adicionar Clea nem peixe; alimentação enxuta e deixar equilibrar.** Só monitorar: se explodir E
+  faltar comida, o *Planorbarius* grande pode beliscar folha mole — está longe disso. Tirar na mão só se
+  incomodar visualmente.
+
 ## Status atual
 10/07/2026: 🔴 MORTO o Acará-bandeira KOI MARBLE (o original, centro do tanque) — SEM causa
 aparente e SEM sinais externos; André mediu NH₃ e NO₂ = ZERO. Escalares 3 → 2 (restam os 2

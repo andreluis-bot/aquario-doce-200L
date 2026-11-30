@@ -6,8 +6,103 @@ Tanque: Ocean Tech 64L, sem sump. Filtração interna YBF-500. Skimmer AquaExcel
 Proprietário: André Luis, Botucatu SP.
 
 ## Status atual
-1 Ocellaris (Snowflake) + 8 corais + Blênio + CUC. Sem reposição do 2º palhaço planejada.
-Atualizado 11/07/2026.
+**1 Ocellaris (Snowflake) + Blênio + CUC. SEM CORAIS.**
+Todos os 8 corais morreram (confirmado 15/08/2026). Próxima tentativa: **meados de outubro/2026**.
+Fotoperíodo em vigor: **10:00–17:00** (envelope 7h · pico 11:00–16:00 · canais 35/30/10/5).
+Atualizado 15/08/2026.
+
+## Atualização (15/08/2026) — parâmetros pós-TPA e plano de manutenção até outubro
+- **TPA de 10L feita hoje.** Intervalo atual: 15 dias.
+- **Ca 350** (medido após TPA) — provavelmente real; era baixo porque LPS consumiam Ca com TPA a cada 15 dias. **Com tanque sem corais, Ca sobe naturalmente nas próximas TPAs com Ocean Tech** (sem consumo para segurar).
+- **Mg 800** (medido após TPA) — **quase certo erro de teste (undershoot de titulação)**. Calculando 3 ciclos de 15 dias com Ocean Tech a partir de Mg 1000 (14/07), valor esperado hoje é ~1130–1145. Reteste com controle de água nova antes de agir.
+- **All for Reef: NÃO usar agora.** Sem corais calcificando, não há consumo de Ca/Mg/KH para repor — dosando sem âncora de consumo a química sobe descontrolada. All for Reef entra em outubro, após a entrada dos novos corais e somente se a TPA não acompanhar o consumo.
+- **Manutenção até outubro:** TPA de 10L a cada 15 dias com Ocean Tech. Isso eleva Ca gradualmente ao alvo (~430) e Mg se confirmar que está baixo. Nenhum suplemento necessário.
+- **⚠ PENDÊNCIA — próxima TPA (~30/08): protocolo de diagnóstico do Mg**
+  O Mg 800 de hoje (medido 2×, dentro da escala) é incompatível com a progressão esperada de TPAs com Ocean Tech (que deveria ter elevado de 1000 → ~1134). Causa possível: o sal entrega Mg bem abaixo do prometido. Na próxima TPA, testar **três amostras em sequência**:
+  1. **Antes da TPA** — água do tanque (baseline)
+  2. **Água nova do Ocean Tech** — antes de despejar (controle do sal)
+  3. **Após a TPA** — tanque homogeneizado
+  Se o Ocean Tech der ~800 = o sal é o problema; Mg real e o tanque segue o sal. Se der ~1300 = o sal está ok; retestar tanque com atenção ao viraje da titulação.
+
+## Atualização (06/08/2026) — fotoperíodo REAL do perfil `Reef_Peixes`
+Lido **na tela do app ForFish** (não estimado, não deduzido do arquivo `.forfish`):
+
+| | rampa ↑ | pico | rampa ↓ | envelope | C1 RB+UV+V | C2 Ocean Blue | C3 Cool White | C4 Warm Red |
+|---|---|---|---|---|---|---|---|---|
+| **06/08 (em vigor)** | 10:00→11:00 | **11:00–16:00** (5h) | 16:00→17:00 | **7h** | **35** | **30** | **10** | **5** |
+| 22/07 (anterior) | 09:00→11:00 | 11:00–17:00 (6h) | 17:00→19:00 | 10h | 45 | 40 | 30 | 25 |
+
+Sem moonlight nos dois. Mudanças: envelope 10h→7h, rampas 2h→1h, pico 6h→5h, **Cool White 30→10**
+e **Warm Red 25→5** (os cortes fortes).
+
+**Leitura:** vai na direção certa para corais saindo de branqueamento — a regra já registrada aqui é
+*"a alavanca na aclimatação é INTENSIDADE, não cortar horas"*, e a intensidade caiu. Dois pontos a vigiar:
+1. **⚠ Atomic Broccoli × Warm Red.** Quem sustenta a macro vermelha é o **C4** (ficoeritrina), não o
+   Cool White — e ele foi de 25 para **5**. O plano histórico trabalhava com ~15% justamente para
+   segurar a macro sem favorecer alga ruim. **Se a macro perder cor ou desintegrar, a primeira alavanca
+   é subir o C4 para ~12–15 (passos de 5%)** — não mexer no resto do perfil.
+2. **⚠ 7h de envelope está no piso.** O recomendado para coral em recuperação são 8–9h com rampas
+   (piso prático ~6h). Não é problema agora; mas **quando os corais abrirem e firmarem, alongar horas
+   ANTES de subir intensidade** — subir PAR cedo demais re-branqueia.
+
+⚠ Isto **supersede** os números da seção "Atualização (~21–22/07)" (09:00–19:00 a [45,40,30,25]) e o
+"45%/40%/37%/15%, fotoperíodo ~11h" citado na seção *Iluminação* de 10/07. Registrado no guia como
+**v3.13** (bloco "o que está programado hoje" + linha ★ EM VIGOR na tabela de fases).
+A tabela "Ciclo de referência Fase 3 · LPS" do guia **continua lá de propósito** — é alvo de projeto,
+não o que roda; ela é ~2× o programado (C1 70 vs 35) num envelope de 12h, coerente com a virada de
+05/07 de LPS para anêmona + moles.
+
+## Guia ilustrado — anatomia dos corais (15/07/2026)
+As **8 anatomias de coral** foram geradas (GPT-image) e inseridas no guia
+`reef_64l_andre.html`, no topo de cada card accordion da seção `id="corais"`
+(Enciclopédia), com `onclick="openZoomReef(this.src)"`:
+`img/coral-01-duncan.png` · `coral-02-gsp` · `coral-03-xenia` · `coral-04-pagoda` ·
+`coral-05-zoanthus` · `coral-06-leather` · `coral-07-blastomussa` · `coral-08-trumpet`.
+Prompts blindados em `prompts-anatomia-corais.md` (paleta azul-actínico, rótulos PT-BR,
+4:3). Todas conferidas 1-a-1 contra o prompt (espécie/rótulos/painéis corretos, sem drift).
+⚠ Pesam ~2,1–2,3 MB cada (~17 MB no total) → se publicar, considerar WebP.
+Registrado no changelog do HTML como **v3.12**; selo do cabeçalho → `15/07/2026 · v3.12`.
+
+## Situação 17/07/2026 — corais fechados + branqueamento: diagnóstico revisado (luz → alelopatia)
+1 semana após a entrada dos 8 corais (10/07→17/07): **ainda fechados e com certo branqueamento**.
+Parâmetros estáveis, sal 1.026, TPAs elevaram Ca/Mg, frags muito pequenos. André pergunta "onde estou
+errando?". **Fotoperíodo atual** (perfil `Reef_Peixes` na NanoReef/ForFish): pico **35 / 30 / 20 / 15%**
+(RB+UV/V · Ocean Blue · Cool White · Warm Red), **platô cheio de 6 h (11h→17h)**, ~10 h de luz total com
+rampas (liga ~09h, desliga ~19h). Já é redução do 45/40/37/15 anterior.
+
+**Fatos que corrigem o 1º palpite (André informou):**
+- **Wavemaker LIGADA desde ~11/07** (após a morte do 2º Ocellaris — o Snowflake solitário já estava
+  adaptado a ela ligada). Ou seja: **fluxo NÃO é baixo.** 2000 L/h em ~55 L ≈ **~36× volume/h = fluxo forte**.
+  (Supersede o registro de 30/06 "wavemaker desligada".) A questão agora é DIREÇÃO, não quantidade.
+- **Todos os corais estão no NÍVEL DO SUBSTRATO** — já na zona de menor PAR (aclimatação). Não há "descer
+  mais" a fazer.
+- **Macroalga Atomic Broccoli precisa de luz branca/quente** → André (com razão) não quer cortar o branco.
+
+**Diagnóstico revisado (honesto):** com os corais já no fundo + água estável + fluxo presente, o "todos
+fechados" a 1 semana é majoritariamente **tempo de aclimatação + ALELOPATIA**, NÃO erro de manejo — André
+está fazendo o principal certo. O único sinal que merece ação é o **branqueamento**, e só depois de confirmar
+que não é muda. **Não é caso de reformar a iluminação.**
+
+**Ações priorizadas:**
+1. **IDENTIFICAR QUAL peça branqueou (portão).** Se for o **Leather**, quase certo que é a **muda cerosa
+   periódica** (fecha, esbranquiça, solta película, reabre) = normal, não fazer nada. Só Duncan/Blasto/Pagoda
+   pálidos = fotoinibição/estresse real.
+2. **Alavanca nº 1 agora = CARVÃO ATIVO** (terpenos: 8 moles — Xenia/GSP/Leather — em 55 L, fluxo forte
+   espalha a guerra química). Inócuo; já previsto no plano da anêmona. **Espaçar as peças** no substrato
+   (moles se tocam e se picam).
+3. **Luz — NÃO cortar o Cool White** (poupar a macroalga). Distinção de canal: quem sustenta a Atomic
+   Broccoli é o **Warm Red 15%**, não o branco frio (macro vermelha não depende de Cool White). **Se** houver
+   branqueamento real, reduzir a DOSE de forma NEUTRA em espectro **encurtando o platô de 6 h → ~4 h**
+   (mantém Warm Red p/ a macro), ou **sombrear só a peça** branqueada com rocha/tela. Não mexer no perfil
+   inteiro por causa de uma peça.
+4. **Fluxo forte + corais no substrato:** apontar a wavemaker p/ **varrer a superfície / atravessar** o
+   tanque, **NÃO jato direto nos frags** (fluxo direto fecha mole + jateia areia/detrito sobre o tecido =
+   irritação). Nenhum coral na boca do jato; fluxo indireto/turbulento.
+5. **Estabilidade:** pH 7,6 (14/07) + KH 5→9–10 (swing das TPAs) são estressores reais — manter agitação de
+   superfície (pH/CO₂) e **TPAs pequenas e regulares, sem saltos de KH**.
+
+**Julgar a TENDÊNCIA em 10–14 dias** com carvão ligado + peças espaçadas + fluxo indireto. Branqueado ≠ morto:
+se o tecido segurar na peça, repigmenta em semanas se estabilizar.
 
 ## Log de testes (Labcon) — reef 64L (ciclagem iniciada 06/06)
 > ⚠ Coluna **Amônia = teste Labcon, que dá FALSO-POSITIVO em água salgada** (estoura até em RO/DI com o
@@ -24,7 +119,9 @@ Atualizado 11/07/2026.
 | 02/07 | 25,0 | 1.025 | 8,0–8,2 | 0,5→0,26 → Prime 2ml | — | — | — | — | — | — | — |
 | 08/07 | 25,0 | 1.023 | — | (Prime 1ml) | 8 | — | — | — | — | — | 32L |
 | **14/07** | 24,8 | 1.026 | **7,6** | **3\*** (falso+) | **9–10** | **5** | **0,25** | **390** | **1000** | **~7** | *(antes da TPA)* |
-| 16/07 | — | — | — | — | — | — | — | — | — | — | 10L |
+| **15/07** | — | 1.026 | — | — | — | — | — | — | — | — | **11L** |
+| **21/07** | 25 | 1.026 | **7,6–7,8** | — | **11** | — | — | **350** | **2800 ⚠erro** | **~7–8** | *(2ª medição completa; 13:36)* |
+| 22/07 | — | — | — | — | — | — | — | — | — | — | 10L (planejada) |
 
 **Leitura do 14/07 (1º teste completo pós-povoamento de 10/07):**
 - **Amônia 3 = IGNORAR** — Labcon falso-positivo em salgada (confirmado; estoura até em RO/DI).
@@ -46,8 +143,39 @@ Atualizado 11/07/2026.
   ~1165 em 4 TPAs, ~1240 em 8). ⚠ Mas p/ anêmona/moles NÃO precisa correr — 1000/390 é utilizável;
   deixar subir sozinho nas TPAs de rotina é o ideal (forçar TPA grande só p/ isso derrubaria o nutriente).
   Se um dia quiser Mg no alvo sem TPA grande, aí sim um suplemento de Mg — desnecessário nesta direção.
-- **TPA de 10L (16/07):** boa e modesta (~18%) — dilui o NO₂, repõe Mg com sal novo, e água nova aerada
-  (pH ~8,2) empurra o pH pra cima. Não derruba nutriente (ao contrário da de 32L).
+- **⚠ VOLUME REAL ~55L (não os 64L nominais):** o deslocamento de 5kg de substrato + 5kg de rocha + 2
+  rochas extras + a peça de resina da anêmona tira volume de água. Estimativa do André (otimista): **55–57L,
+  provavelmente menos**. ⇒ **recalcular TODA % de TPA sobre ~55L**, não 64L. Corrige p/ cima os percentuais
+  antigos do log (as "TPA ~18%" de 10L eram na verdade ~18–20%). Não muda a conduta, mas alinha a leitura.
+- **TPA de 11L FEITA (15/07, ~17h):** **~20%** (sobre o volume real ~55L) — modesta e correta. André: com
+  ~20%/TPA, ~4–5 trocas renovam a maior parte da água e devem melhorar sensivelmente os parâmetros
+  (lembrar: Ca converge rápido, **Mg é o lento** — gap de 1000→~1300). **Medição completa agendada p/
+  terça ou quarta da semana que vem (21–22/07)** p/ ver o quanto Ca/Mg/KH subiram. Dilui o NO₂, repõe Ca/Mg com Ocean Tech
+  (subida ASSINTÓTICA, sem forçar), água nova aerada (pH ~8,2) empurra o pH pra cima (ataca o CO₂ alto do
+  14/07) e promove limpeza. **BIO Active (Ocean Tech) misturado no sal novo a 1.026** — ok: a água nova
+  entra logo no tanque (exposição breve), então a bactéria não se perde como se perderia num balde aerando
+  por horas. Não derruba nutriente (ao contrário da de 32L). **Feita às 17h com pouco fotoperíodo restante
+  → sem reação visível dos corais hoje é ESPERADO** (não julgar abertura à noite).
+- **⚠ Corais ainda TOTALMENTE retraídos (15/07), MAS estáveis — não pioraram.** Estabilidade pós-estresse
+  é bom sinal (não está derretendo/declinando); fechamento total na 1ª–2ª semana pós-entrada (10/07) segue
+  dentro do normal de aclimatação. O que importa é a TENDÊNCIA nos próximos dias com a água mais estável.
+- **Prime (15/07) — decisão de NÃO dosar hoje = correta.** Última dose 2ml em **segunda 13/07, 20h**.
+  André não vai dosar hoje (confessa medo, pela história de perdas) e **não vai alimentar os 2 peixes à
+  noite**. Por que não dosar é o certo: (1) o problema dos corais é LUZ/estabilidade, não amônia — Prime não
+  ajuda coral; (2) a amônia é FANTASMA no salgado (Labcon falso-positivo); e a pH 7,6 o equilíbrio
+  NH₃⇌NH₄⁺ está ainda MAIS deslocado p/ NH₄⁺ (não-tóxico) do que a pH 8,2 — ou seja, pH baixo joga A FAVOR
+  na questão amônia; (3) a TPA de 11L de hoje já diluiu tudo; (4) não alimentar à noite corta a entrada de
+  amônia. **O risco noturno real é O₂, não amônia** — e está coberto: **bastante movimento de superfície
+  p/ oxigenar** (foi O₂ baixo de madrugada que matou o 1º Ocellaris em 27/06; agora está mitigado).
+  Conferência de madrugada planejada. **Gatilho objetivo:** se de madrugada um peixe estiver ofegante/
+  parado na superfície = O₂ → reforçar aeração (airstone), NÃO Prime. Manter o Prime à mão como seguro,
+  dosar só diante de um sintoma concreto (não por medo). Dosar hoje seria repetir o erro do "Prime à toa".
+- **✅ ACHADO — esgotamento pela VÁLVULA DE EXPURGO do YBF-500 (sem abrir o filtro):** a TPA de hoje puxou
+  bastante resíduo de dentro do filtro pela válvula de expurgo. Ou seja, dá p/ exportar o detrito acumulado
+  drenando pela válvula, SEM desmontar/abrir o YBF-500 (ao contrário da abertura de 04/07). Muito melhor:
+  não revolve a biomídia nem perturba os nitrificantes. **Adotar como rotina junto de cada TPA** — cobre em
+  boa parte a manutenção-dos-30-dias (lembrete 03/08); só abrir de fato se, mesmo com o expurgo, estiver
+  muito sujo dentro.
 - **⚠ CORAIS ESTRESSADOS (14/07):** ~nenhum abriu e **1 BRANQUEOU** — é a preocupação central agora.
   Contexto: 10/07 entraram DE UMA VEZ 8 corais + 3 rochas novas + 2º peixe = carga grande simultânea
   (o "muitos de uma vez"). Fechados na 1ª–2ª semana = NORMAL (aclimatação). O **branqueamento é o
@@ -63,6 +191,83 @@ Atualizado 11/07/2026.
   disco fica cinza até em salgada NOVA, zero amônia). NÃO dosar Prime com base nele. O NO₂ 0,25 é real
   mas BAIXO e pouco tóxico em salgada; um micro-Prime como ponte é ok, mas o problema dos corais **não é
   amônia — é luz/estabilidade**. Deixar biofiltro + TPA zerarem o NO₂.
+
+**Leitura do 21/07 (2ª medição completa; 13:36, perto do pico diário de pH):**
+- **⚠ Mg 2800 = DESCARTAR — erro de teste (o próprio André marcou "fora da escala, testado 2×").** É
+  FISICAMENTE IMPOSSÍVEL: a água natural do mar tem Mg ~1280–1350 e o sal Ocean Tech mira nessa faixa;
+  **TPA só move o Mg RUMO ao valor do sal (~1300), nunca para 2800** — não há mecanismo que dobre o Mg
+  num tanque. **Amostra do teste Labcon Mg = 5ml (confirmado pelo André).** Se usou 5ml corretamente, o
+  erro NÃO é o volume — é a titulação: **2800 ≈ 2× o esperado (~1300–1400)**, e num teste gota×fator o
+  dobro costuma ser (1) **overshoot do viraje** — no Mg a virada de cor é gradual/sutil, fácil passar do
+  ponto e contar gotas demais [MAIS PROVÁVEL]; (2) contagem/fator dobrado; (3) reagente velho/seringa
+  imprecisa. **Mg real hoje provavelmente ~1100–1300** (subindo devagar do 1000 de 14/07 via as TPAs).
+  AÇÃO — reteste limpo: medir 5ml com SERINGA; perto do fim pingar 1 gota por vez girando o frasco e
+  **parar na PRIMEIRA mudança de cor estável**; rodar um CONTROLE (água salgada NOVA, só sal+RO/DI, na
+  mesma densidade) — se o controle também der ~2× alto = kit/fator; se der ~1300 = foi overshoot na
+  amostra. Até lá, ignorar o 2800.
+- **⚠ Ca 350 (caiu de 390 em 14/07) — suspeito, provável ruído da MESMA sessão problemática.** Dois
+  indícios de que a leitura de Ca desta sessão não é confiável: (1) veio junto do Mg 2800 (claramente
+  furado); (2) **não casa com o KH 11** — Ca e KH costumam andar juntos, e KH subindo enquanto Ca "cai"
+  com TPAs de Ocean Tech (que ADICIONA Ca) é contraditório. A resolução do Labcon é ±20–40 ppm, então um
+  "delta" de 40 pode ser só ruído. Se o consumo fosse real (LPS calcificando + coralina), com os corais
+  RETRAÍDOS o consumo é baixo. AÇÃO: **retestar Ca junto do Mg**; não tratar o 350 como queda real ainda.
+- **KH 11 — subiu (era 9–10):** vindo do sal Ocean Tech, esperado. Levemente acima do alvo 8–9, mas SEM
+  problema p/ moles/anêmona (firmeza > número). É a única leitura de "dureza" confiável desta sessão.
+- **pH 7,6–7,8 — persiste baixo apesar da agitação de superfície.** Medido 13:36 (perto do pico diário) e
+  ainda 7,6–7,8, vs baseline 8,0–8,2 → **CO₂ dissolvido ainda alto** (calc ~7–8 ppm, igual ao 14/07). A
+  agitação ajudou um pouco (topo chegou a 7,8), mas não resolveu. Não é emergência (estabilidade > valor),
+  porém p/ subir o pH: **airstone dedicado à noite** (desgaseifica CO₂ no vale noturno) e casa arejada
+  quando possível. KH 11 + pH 7,6 = assinatura clássica de CO₂, não de falta de alcalinidade.
+- **Resumo acionável do 21/07:** KH subiu ✓; **a sessão de Ca/Mg está contaminada por erro → RETESTAR
+  Ca e Mg antes de qualquer conclusão**; pH/CO₂ segue sendo o ponto a trabalhar (troca gasosa). TPA de
+  10L (~18%) planejada p/ 22/07 continua o programa de reposição gradual.
+- **PLANO DO PONTO DE CONTROLE (22/07, junto da TPA) — desenho do André, correto:** medir a **água nova
+  da TPA ANTES** de despejar (= o "alvo" que o sal Ocean Tech entrega, e o controle do teste) e o **tanque
+  DEPOIS** de diluir. Cuidados p/ valer: (1) sal **totalmente dissolvido/aerado** (horas, ideal overnight)
+  antes de ler — salmoura recém-batida lê Ca/Mg/KH errado; (2) casar **1.026 + temperatura** na amostra
+  nova; (3) ler o tanque um tempo APÓS a TPA (deixar o wavemaker homogeneizar). Interpretação: cada TPA
+  ~20% move o tanque só ~20% rumo ao valor da água nova (ASSINTÓTICO) → "sobe devagar" é o esperado p/
+  Ca/Mg. **⚠ KH:** o tanque está em 11 e o Ocean Tech mira ~8–9 → se a água nova der KH 8–9, as TPAs
+  **puxam o KH levemente PARA BAIXO** rumo a ~9 (desejável), não para cima; não estranhar se o KH ceder.
+  O controle também valida o teste: água nova com Mg ~1300 = teste ok (2800 foi overshoot); água nova
+  ~2800 = problema no kit/método.
+- **A MISTURA DE SAIS explica a "estranheza geral", mas NÃO o Mg 2800 (pergunta do André).** O blend em
+  transição (resíduo de VeroSal pobre em Mg + Ocean Tech) produz valores INTERMEDIÁRIOS que não batem com
+  a ficha de nenhum dos dois sais → Ca 350–390 e ratios tortos são plausíveis, não irreais. MAS misturar
+  duas águas dá sempre **média ponderada LIMITADA pelos inputs**: se VeroSal faz Mg ~1000 e Ocean Tech
+  ~1300, nenhuma proporção chega a 1400, quanto menos 2800. Conservação de massa (Mg é Mg; misturar não
+  cria íon) + a única interação real ao misturar é PRECIPITAÇÃO (Ca+carbonato→CaCO₃, que ABAIXA Ca/KH,
+  nunca dobra Mg). ⇒ o 2800 não tem caminho físico = erro de teste; o resto do painel = blend legítimo.
+
+## Atualização (~21–22/07) — corais SAINDO do branqueamento (marrom = recuperação) + fotoperíodo
+**André observou:** corais ainda majoritariamente FECHADOS, mas saíram da fase de branqueamento e estão
+**ficando marrons** — perguntou se é necrose/morte. **Resposta: quase certo que é RECUPERAÇÃO, não necrose.**
+- Ciclo de coral branqueado: **branco → marrom/bege → (com estabilidade) volta a cor.** O marrom = as
+  **zooxantelas repovoando o tecido** (elas são douradas-marrons). Coral carregando zooxantelas p/ voltar a
+  fotossintetizar = tecido VIVO. Fechado + marrom = energia indo p/ sobreviver (algas), não p/ esticar o
+  pólipo; a abertura vem depois.
+- **Necrose (RTN/STN) é o OPOSTO:** esqueleto branco NU aparecendo, tecido descolando/desfiando, brown
+  jelly/muco, cheiro de podre, peça ENCOLHENDO. Necrose = PERDER tecido e expor esqueleto; marrom = GANHAR
+  zooxantelas. Se não há esqueleto nu nem tecido derretendo/fedendo → não é necrose. (Leather morto vira
+  mingau; zoa morta "derrete" — escurecer uniforme não é isso.)
+- **Fotoperíodo (recuperação):** piso prático **~6h**; recomendado **8–9h** total com rampas suaves
+  (30–60 min entrada/saída), **pico ~6h**, horário CONSISTENTE. Abaixo de ~6h "passa fome" o coral. **A
+  alavanca na aclimatação é INTENSIDADE, não cortar horas.** ⚠ NÃO aumentar intensidade agora p/ "colorir"
+  — pode RE-BRANQUEAR; quem devolve cor é estabilidade + luz moderada constante. Peças já no substrato
+  (PAR baixo) → manter. Subir PAR só semanas depois, por POSIÇÃO (não canal), com corais abertos/firmes.
+  Timer sugerido (casa com o atual): liga 10:50 → rampa 60' → pico até ~16:50 → rampa 60' → desliga ~17:50 (~8h).
+- **Programa ForFish REAL (arquivo `Reef_Peixes.forfish`, Downloads):** 09:00→11:00 rampa de subida (2h) →
+  **pico 6h (11:00–17:00) a canais [45,40,30,25]** (RB / Ocean Blue / Cool White / Warm Red) → 17:00→19:00
+  rampa de descida (2h) → desligado. **Envelope 10h, pico 6h.** ⇒ NÃO está "no mínimo"; está no/acima do
+  recomendado. **Decisão: NÃO aumentar duração/intensidade agora** (risco de re-branquear na recuperação);
+  só subir semanas depois, por POSIÇÃO, com corais abertos/firmes. ⚠ Pontos do pico estavam `is_sent:false`
+  (não enviados à luminária) → **sincronizar o programa** senão roda um antigo. Sugerido: **baixar Warm Red
+  25→15** (o resto igual) — mais azul, menos alga; alinha com o plano (warm red ~15% sustenta a macroalga
+  sem favorecer alga ruim). O 45/40/37/15 citado na seção "Iluminação" do guia era a versão anterior.
+- **✅ PROGRAMA ENVIADO E ATIVO:** André reenviou o `.forfish` — todos os 6 pontos agora `is_sent:true`
+  (os pontos 3/4/5 do pico estavam pendentes). O esquema 09:00–19:00 (envelope 10h, pico 6h a [45,40,30,25])
+  está de fato rodando na luminária. André optou por **manter Warm Red em 25** (não baixou p/ 15) — ajuste
+  fino opcional, não atrapalha a recuperação; só vigiar alga se aparecer.
 
 ## Situação 11/07/2026 — morte do 2º Ocellaris
 O Ocellaris preto-e-branco adicionado em 10/07 (o menor, que formaria o par) morreu após ~24h.
